@@ -1,0 +1,42 @@
+# «Будильник»: GitHub сам запускает бота по расписанию
+name: Price monitor
+
+on:
+  schedule:
+    - cron: "0 3 * * *"      # каждый день в 03:00 UTC = 09:00 по Бишкеку
+  workflow_dispatch:          # кнопка «Run workflow» для ручного запуска
+
+permissions:
+  contents: write             # чтобы сохранить state.json обратно в репозиторий
+
+concurrency:
+  group: price-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Check prices
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+        run: python bot.py
+
+      - name: Save state
+        run: |
+          git config user.name "price-bot"
+          git config user.email "price-bot@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "prices $(date -u +%F)"
+          git push
