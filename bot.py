@@ -26,8 +26,14 @@ from bs4 import BeautifulSoup
 
 CHANNELS = [c.strip() for c in os.getenv(
     "CHANNELS", "mostovoyshopp,INNOVAtechnologykg").split(",") if c.strip()]
-BOT_TOKEN = os.getenv("BOT_TOKEN", "")
-CHAT_ID = os.getenv("CHAT_ID", "")
+def _clean_token(raw):
+    """Достаём токен вида 123456:ABC… даже если вставили весь URL, «bot…» или пробелы."""
+    m = re.search(r"(\d{6,}:[A-Za-z0-9_-]{30,})", raw or "")
+    return m.group(1) if m else (raw or "").strip()
+
+
+BOT_TOKEN = _clean_token(os.getenv("BOT_TOKEN", ""))
+CHAT_ID = re.sub(r"[^\d-]", "", os.getenv("CHAT_ID", ""))
 STATE_FILE = os.getenv("STATE_FILE", "state.json")
 MAX_PAGES = int(os.getenv("MAX_PAGES", "6"))          # 1 страница ≈ 20 постов
 SEND_NO_CHANGES = os.getenv("SEND_NO_CHANGES", "true").lower() == "true"
@@ -327,4 +333,11 @@ def run(fetch=fetch_posts):
 if __name__ == "__main__":
     if not DRY_RUN and (not BOT_TOKEN or not CHAT_ID):
         sys.exit("Нужны переменные BOT_TOKEN и CHAT_ID (или DRY_RUN=true)")
+    if not DRY_RUN:  # понятная ошибка, если токен неверный
+        me = requests.get(f"https://api.telegram.org/bot{BOT_TOKEN}/getMe", timeout=30)
+        if not me.ok:
+            sys.exit(f"Telegram не принял BOT_TOKEN (код {me.status_code}). "
+                     f"Проверьте секрет: формат 1234567890:AAH… без слова bot и без пробелов. "
+                     f"Длина того, что вставлено: {len(BOT_TOKEN)} символов, есть двоеточие: {':' in BOT_TOKEN}")
+        print("Бот:", "@" + me.json()["result"]["username"], "| CHAT_ID:", CHAT_ID)
     run()
