@@ -1,0 +1,66 @@
+/**
+ * «Мост» между ботом на GitHub и Google Таблицами.
+ * Вставляется в таблицу «Цены конкурентов»: Расширения → Apps Script.
+ *
+ *   GET  ?key=…        → бот получает наш ассортимент (боевая таблица, B и E)
+ *                        и ручные сопоставления с листа «Позиции конкурентов»
+ *   POST {key, sheet…} → бот записывает свежие данные на листы этой таблицы
+ *
+ * Боевую таблицу скрипт только ЧИТАЕТ.
+ */
+const SECRET = 'ЗАМЕНИТЕ_НА_СЕКРЕТ';                         // тот же, что в секрете GitHub SHEETS_KEY
+const MAIN_ID = '1SrW_pUVhyOGwTLUJeJApySRn0cpUKHeeX4QFiS-uN1s'; // боевая «Ассортимент Optima Market»
+const MAIN_SHEET = 'Конкурентный анализ';
+const POSITIONS = 'Позиции конкурентов';
+const MANUAL_COL = 9;   // столбец I на листе «Позиции конкурентов» — ручная привязка
+const KEY_COL = 12;     // столбец L — технический ключ товара (канал|ключ)
+
+function json_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function doGet(e) {
+  if (!e || e.parameter.key !== SECRET) return json_({ error: 'forbidden' });
+  const main = SpreadsheetApp.openById(MAIN_ID).getSheetByName(MAIN_SHEET);
+  const rate = Number(String(main.getRange('D1').getValue()).replace(',', '.')) || 88;
+  const data = main.getRange(4, 1, main.getLastRow() - 3, 7).getDisplayValues();
+  const ours = data.map((r, i) => ({
+    row: i + 4, sku: r[0].trim(), name: r[1].trim(),
+    price: Number(String(r[4]).replace(/[^\d.,]/g, '').replace(',', '.')) || null,
+  })).filter(o => o.name);
+
+  const overrides = {};
+  const pos = SpreadsheetApp.getActive().getSheetByName(POSITIONS);
+  if (pos && pos.getLastRow() > 1) {
+    const vals = pos.getRange(2, 1, pos.getLastRow() - 1, KEY_COL).getDisplayValues();
+    vals.forEach(r => {
+      const manual = String(r[MANUAL_COL - 1]).trim();
+      const key = String(r[KEY_COL - 1]).trim();
+      if (manual && key) overrides[key] = manual;
+    });
+  }
+  return json_({ rate, ours, overrides });
+}
+
+function doPost(e) {
+  const req = JSON.parse(e.postData.contents);
+  if (req.key !== SECRET) return json_({ error: 'forbidden' });
+  const ss = SpreadsheetApp.getActive();
+  (req.writes || []).forEach(w => {
+    let sh = ss.getSheetByName(w.sheet) || ss.insertSheet(w.sheet);
+    const start = w.startRow || 1;
+    if (w.clear && sh.getLastRow() >= start) {
+      sh.getRange(start, 1, sh.getLastRow() - start + 1, sh.getMaxColumns()).clearContent();
+    }
+    if (w.values && w.values.length) {
+      const cols = Math.max.apply(null, w.values.map(r => r.length));
+      const rect = w.values.map(r => r.concat(Array(cols - r.length).fill('')));
+      const needRows = start + rect.length - 1;
+      if (sh.getMaxRows() < needRows) sh.insertRowsAfter(sh.getMaxRows(), needRows - sh.getMaxRows());
+      if (sh.getMaxColumns() < cols) sh.insertColumnsAfter(sh.getMaxColumns(), cols - sh.getMaxColumns());
+      sh.getRange(start, w.col || 1, rect.length, cols).setValues(rect);
+    }
+  });
+  return json_({ ok: true });
+}

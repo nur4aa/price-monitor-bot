@@ -31,6 +31,8 @@ jobs:
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
+          SHEETS_URL: ${{ secrets.SHEETS_URL }}   # ссылка на Apps Script (необязательно)
+          SHEETS_KEY: ${{ secrets.SHEETS_KEY }}
         run: python bot.py
 
       - name: Save state

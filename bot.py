@@ -22,6 +22,8 @@ from datetime import datetime, timedelta, timezone
 import requests
 from bs4 import BeautifulSoup
 
+import sheets
+
 # ─────────────────────────── настройки ───────────────────────────
 
 CHANNELS = [c.strip() for c in os.getenv(
@@ -301,23 +303,27 @@ def link(channel, it):
     return f'<a href="https://t.me/{channel}/{it["post"]}">↗</a>'
 
 
-def format_report(channel, ch):
+def format_report(channel, ch, note=None):
+    """note(item) → строка «у нас …» или None (если таблица не подключена)."""
     e = html.escape
+
+    def tail(it):
+        n = note(it) if note else None
+        return f"\n      ↳ <i>{e(n)}</i>" if n else ""
+
     lines = []
-    for it in ch["down"]:
-        d = it["price"] - it["old"]
-        lines.append(f'📉 {e(it["name"])}: {fmt_price(it["old"], it["cur"])} → '
-                     f'<b>{fmt_price(it["price"], it["cur"])}</b> ({d:+,}) {link(channel, it)}'.replace(",", " "))
-    for it in ch["up"]:
-        d = it["price"] - it["old"]
-        lines.append(f'📈 {e(it["name"])}: {fmt_price(it["old"], it["cur"])} → '
-                     f'<b>{fmt_price(it["price"], it["cur"])}</b> ({d:+,}) {link(channel, it)}'.replace(",", " "))
+    for kind, icon in (("down", "📉"), ("up", "📈")):
+        for it in ch[kind]:
+            d = it["price"] - it["old"]
+            lines.append(f'{icon} {e(it["name"])}: {fmt_price(it["old"], it["cur"])} → '
+                         f'<b>{fmt_price(it["price"], it["cur"])}</b> ({d:+,}) {link(channel, it)}'
+                         .replace(",", " ") + tail(it))
     for it in ch["new"]:
-        lines.append(f'🆕 {e(it["name"])}: {fmt_price(it["price"], it["cur"])} {link(channel, it)}')
+        lines.append(f'🆕 {e(it["name"])}: {fmt_price(it["price"], it["cur"])} {link(channel, it)}' + tail(it))
     for it in ch["out"]:
         lines.append(f'🚫 нет в наличии: {e(it["name"])} {link(channel, it)}')
     for it in ch["back"]:
-        lines.append(f'✅ снова в наличии: {e(it["name"])} {link(channel, it)}')
+        lines.append(f'✅ снова в наличии: {e(it["name"])} {link(channel, it)}' + tail(it))
     for it in ch["gone"]:
         lines.append(f'🗑 убрали из прайса: {e(it["name"])} ({fmt_price(it["price"], it["cur"])})')
     return lines
@@ -370,6 +376,13 @@ def run(fetch=fetch_posts):
     today = datetime.now(BISHKEK).strftime("%d.%m.%Y")
     reparse = state.get("_meta", {}).get("parser") != PARSER_VERSION and \
         any(k != "_meta" for k in state)
+    table, all_links = None, {}
+    if sheets.enabled():
+        try:
+            table = sheets.load()
+            print(f"Таблица: {len(table['ours'])} наших позиций, ручных привязок: {len(table.get('overrides', {}))}")
+        except Exception as ex:
+            print("Не смог прочитать Google-таблицу:", ex, file=sys.stderr)
     for channel in CHANNELS:
         try:
             got = fetch(channel)
@@ -379,6 +392,14 @@ def run(fetch=fetch_posts):
         posts, cats = got if isinstance(got, tuple) else (got, {})
         current = parse_channel(posts, cats)
         previous = state.get(channel)
+        note = None
+        if table:
+            links = sheets.link_items({channel: current}, table)
+            all_links.update(links)
+            key_of = {id(v): k for k, v in current.items()}
+            note = lambda it: sheets.ours_note(
+                it, links.get((channel, key_of.get(id(it)) or _key_by_name(current, it)), []),
+                table.get("rate") or 88)
 
         if previous is not None and reparse:
             # разбор улучшился → названия поменялись; пересчитываем базу молча,
@@ -390,7 +411,7 @@ def run(fetch=fetch_posts):
                  f"Изменения пришлю со следующей проверки.")
         else:
             ch = diff(previous, current, set(posts))
-            lines = format_report(channel, ch)
+            lines = format_report(channel, ch, note)
             if lines:
                 send(f"📊 <b>@{channel}</b> — изменения за {today}\n\n" + "\n".join(lines))
             elif SEND_NO_CHANGES:
@@ -400,6 +421,20 @@ def run(fetch=fetch_posts):
             state[channel] = current
     state["_meta"] = {"parser": PARSER_VERSION}
     save_state(state)
+    if table:
+        try:
+            n = sheets.sync({k: v for k, v in state.items() if k in CHANNELS}, table, all_links)
+            print(f"Google-таблица обновлена: {n} строк в «Сравнении»")
+        except Exception as ex:
+            send(f"⚠️ Не смог обновить Google-таблицу: {html.escape(str(ex))[:300]}")
+
+
+def _key_by_name(items, it):
+    """В отчёт попадают копии товаров (с полем old) — ищем ключ по названию и посту."""
+    for k, v in items.items():
+        if v["name"] == it["name"] and v["post"] == it["post"]:
+            return k
+    return None
 
 
 if __name__ == "__main__":
