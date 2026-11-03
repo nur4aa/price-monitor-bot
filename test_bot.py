@@ -159,3 +159,60 @@ html_page = """<div class="tgme_widget_message" data-post="mostovoyshopp/447">
 posts = bot.extract_posts(html_page)
 assert posts == {447: "18 pro 256gb e sim\n Burgundy 1400$\n Black 1380$"}, posts
 print("HTML-разбор: OK")
+
+
+# ── v2: реальные трудные посты ──
+GARMIN_M = """05.10.26
+⌚️оригинальная продукция Garmin
+
+Venu 4 / 41m - 460$👱🏻‍♀️
+silver , black
+Venu 4 / 41m 470$ gold
+•••••••••••••••••••••••••••••
+Garmin Fenix 8 Pro series ⬇️
+47m Amoled/Sapphire - 940$
+Gray titanium , blk gray
+
+47m Amoled/Sapphire - 1100$
+(2-Ремешка Кожа + Силикон)
+•••••••••••••••••••••••••••••
+⬇️GARMIN MARQ (Gen-2)
+Golfer - 1770$"""
+AIRPODS_M = """🎧AirPods 4 - 119$
+
+🎧AirPods Max 2 - 470$
+
+🎧Beats
+Studio Pro - 220$"""
+MAC_M = """Air mac 15.2 m4 16/256gb 1100$
+Air mac 15.2 m5 16/512gb
+Все цвета 1600$
+Air Mac 15.2 m5 16/1tb
+все цвета 1900$"""
+CANON_I = """Популярная камера
+Canon PowerShot G7 X Mark III 📸
+
+Цена - 1220$"""
+JUNK_I = """Смартфон работает на новом чипе A19 с 16-ядерным Neural Engine. Он намного быстрее, всё за 19 с"""
+
+def names(t):
+    return [(i["name"], i["price"]) for i in bot.parse_post(t)]
+
+g = names(GARMIN_M)
+print("\n=== v2 Garmin ===", *g, sep="\n  ")
+assert ("Venu 4 / 41m silver , black", 460) in g
+assert ("Garmin Fenix 8 Pro series · 47m Amoled/Sapphire (2-Ремешка Кожа + Силикон)", 1100) in g
+assert ("GARMIN MARQ (Gen-2) · Golfer", 1770) in g
+a = names(AIRPODS_M); print("=== v2 AirPods ===", *a, sep="\n  ")
+assert ("AirPods 4", 119) in a and ("AirPods Max 2", 470) in a and ("Beats · Studio Pro", 220) in a
+m = names(MAC_M); print("=== v2 Mac ===", *m, sep="\n  ")
+assert ("Air mac 15.2 m5 16/512gb · Все цвета", 1600) in m
+c = names(CANON_I); print("=== v2 Canon ===", *c, sep="\n  ")
+assert c == [("Популярная камера · Canon PowerShot G7 X Mark III", 1220)]
+assert names(JUNK_I) == []
+# категория из оглавления
+cats = {}
+bot.extract_posts('<div class="tgme_widget_message" data-post="m/450"><div class="tgme_widget_message_text">'
+                  '<a href="https://t.me/mostovoyshopp/438">Цены на Apple Watch</a></div></div>', cats)
+assert cats[438][1] == "Apple Watch", cats
+print("v2: OK")

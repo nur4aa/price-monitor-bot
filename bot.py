@@ -54,12 +54,28 @@ def fetch_page(channel, before=None):
     return r.text
 
 
-def extract_posts(page_html):
-    """Из HTML страницы достаём посты: {id: текст}."""
+LINK_RE = re.compile(r"t\.me/[\w]+/(\d+)")
+
+
+def extract_posts(page_html, cats=None):
+    """
+    Из HTML страницы достаём посты: {id: текст}.
+    Попутно собираем «оглавление»: ссылки вида t.me/канал/447 с подписью
+    «Цены на Apple Watch» → cats[447] = «Apple Watch». Так бот знает категорию поста.
+    """
     soup = BeautifulSoup(page_html, "html.parser")
     posts = {}
     for msg in soup.select("div.tgme_widget_message[data-post]"):
         post_id = int(msg["data-post"].split("/")[-1])
+        if cats is not None:  # ссылки в тексте и кнопки под постом
+            for a in msg.select("a[href]"):
+                m = LINK_RE.search(a["href"])
+                label = clean_name(a.get_text(" "))
+                label = re.sub(r"^(цены|прайс)\s+на\s+", "", label, flags=re.I).strip()
+                if m and label and int(m.group(1)) != post_id and len(label) < 40:
+                    cats.setdefault(int(m.group(1)), (post_id, label))
+                    if cats[int(m.group(1))][0] < post_id:   # свежее оглавление важнее
+                        cats[int(m.group(1))] = (post_id, label)
         text_el = msg.select_one("div.tgme_widget_message_text")
         if not text_el:
             continue
@@ -70,31 +86,37 @@ def extract_posts(page_html):
 
 
 def fetch_posts(channel):
-    """Скачиваем последние MAX_PAGES страниц канала (новые → старые)."""
-    posts, before = {}, None
+    """Скачиваем последние MAX_PAGES страниц канала (новые → старые).
+    Возвращает (посты, категории постов)."""
+    posts, cats, before = {}, {}, None
     for _ in range(MAX_PAGES):
-        page = extract_posts(fetch_page(channel, before))
+        page = extract_posts(fetch_page(channel, before), cats)
         new = {k: v for k, v in page.items() if k not in posts}
         if not new:
             break
         posts.update(new)
         before = min(new)
         time.sleep(1)  # вежливая пауза
-    return posts
+    return posts, {k: v[1] for k, v in cats.items()}
 
 # ─────────────────────────── 2. разбор цен ───────────────────────────
 
-# число: 1330 | 45.000 | 47 000 | 3,400  + валюта: $ | сом | с | c
+PARSER_VERSION = 2  # меняется при доработке разбора → база пересчитывается без спама
+
+# Доллары: 1330$ | 1,330$ (пробел как разделитель НЕ допускаем: «AirPods 4 120$» ≠ 4120$)
+USD_RE = re.compile(r"(?<![\d.,])(\d{1,3}(?:[.,]\d{3})+|\d+)\s*\$")
+# Сомы: 45.000с | 47 000c | 39.900 сом | 3,400 сом
+SOM_RE = re.compile(r"(?<![\d.,])(\d{1,3}(?:[ ., ]\d{3})+|\d+)\s*(сом\b|с(?![а-яё])|c(?![a-z]))",
+                    re.IGNORECASE)
 NUM = r"(\d{1,3}(?:[ ., ]\d{3})+|\d+)"
-PRICE_RE = re.compile(
-    NUM + r"\s*(\$|сом\b|с(?![а-яё])|c(?![a-z]))", re.IGNORECASE)
-PRICE_PREFIX_RE = re.compile(r"\$\s*" + NUM)                     # $1330
+PRICE_PREFIX_RE = re.compile(r"\$\s*(\d{1,3}(?:[.,]\d{3})+|\d+)")    # $1330
 TRAILING_NUM_RE = re.compile(r"[-–—]\s*" + NUM + r"\s*$")        # «GTA 5 - 2.400»
+MIN_PRICE = {"$": 5, "сом": 500}   # ниже — это не цена, а цифры из описания
 DATE_RE = re.compile(r"^\s*\d{1,2}\.\d{1,2}\.\d{2,4}\s*$")
 SEPARATOR_RE = re.compile(r"^[\s•·—–\-_=⠀]{5,}$")
 OUT_OF_STOCK_RE = re.compile(r"\b(нету|нет в наличии|нет)\b", re.IGNORECASE)
-SKIP_RE = re.compile(r"wa\.me|whatsapp|уточняйте|доставка|рассрочк|https?://",
-                     re.IGNORECASE)
+SKIP_RE = re.compile(r"wa\.me|whatsapp|уточняйте|доставка|рассрочк|https?://|оригинальн|"
+                     r"гаранти|mostovoyshop|innova|актуальн|технологии|под заказ", re.IGNORECASE)
 
 # Эмодзи, которые несут смысл (цвет товара) — их оставляем в ключе
 MEANINGFUL_EMOJI = set("🧡💙🤍🖤💜💚💛❤🩶🩷🤎🔴🟠🟡🟢🔵🟣⚫⚪🟤")
@@ -112,7 +134,7 @@ def is_emoji(ch):
 
 def clean_name(s):
     """Убираем мусор вокруг названия, оставляя смысловые эмодзи."""
-    s = s.replace(" ", " ")
+    s = re.sub(r"[\u00a0*]", " ", s)
     s = "".join(ch for ch in s if not is_emoji(ch) or ch in MEANINGFUL_EMOJI)
     s = re.sub(r"\s+", " ", s)
     s = re.sub(r"\s[-–—]+\s", " ", f" {s} ")        # «iPhone 17 256 - SiM» → без тире
@@ -133,10 +155,10 @@ def make_key(name):
 
 def find_price(line):
     """Ищем цену в строке. Возвращает (цена, валюта, строка_без_цены) или None."""
-    matches = list(PRICE_RE.finditer(line))
+    matches = [(m, "$") for m in USD_RE.finditer(line)] + \
+              [(m, "сом") for m in SOM_RE.finditer(line)]
     if matches:
-        m = matches[-1]
-        cur = "$" if m.group(2) == "$" else "сом"
+        m, cur = max(matches, key=lambda x: x[0].end())   # самая правая цена
         price = to_number(m.group(1))
         rest = line[:m.start()] + " " + line[m.end():]
         return price, cur, rest
@@ -149,50 +171,92 @@ def find_price(line):
     return None
 
 
+def _standalone(name):
+    """«Venu 4 / 41m gold» — самостоятельное название; «Все цвета», «Black» — нет."""
+    return bool(re.search(r"\d", name)) and len(name.split()) >= 2
+
+
 def parse_post(text):
     """
-    Разбиваем пост на блоки (по пустым строкам и разделителям ••••).
-    В каждом блоке строки без цены ДО первой цены — это «заголовок»
-    (например «18 pro 256gb e sim»), его приклеиваем к строкам с ценой
-    («Burgundy 1330$» → «18 pro 256gb e sim Burgundy»).
+    Пост делится на блоки пустыми строками. Три уровня контекста:
+      • раздел  — строка со стрелкой ⬇️ («Garmin Fenix 8 Pro series ⬇️») или блок
+                  без цен («Физическая СИМ + е сим»). Действует до разделителя ••••;
+      • заголовок блока — строки без цены в начале блока («18 pro 256gb e sim»);
+      • промежуточная строка без цены внутри блока: если следующая цена без модели
+        («Все цвета 1600$») — это её заголовок; если с моделью — уточнение
+        к предыдущему товару («silver , black»).
     """
     items = []
-    header, seen_price = [], False
-    for raw in text.split("\n"):
+    section, block_header, pending = [], [], []
+    block_items_start = 0
+
+    def end_block():
+        nonlocal block_header, pending, section, block_items_start
+        if block_header and len(items) == block_items_start:   # блок без цен → раздел
+            section = block_header[-2:]
+        if pending and len(items) > block_items_start:          # хвост блока → уточнение
+            items[-1]["name"] += " " + " ".join(pending)
+        block_header, pending = [], []
+        block_items_start = len(items)
+
+    for raw in text.split("\n") + [""]:
         line = raw.strip()
-        if not line or SEPARATOR_RE.match(line):
-            header, seen_price = [], False
+        if not line:
+            end_block()
+            continue
+        if SEPARATOR_RE.match(line):
+            end_block()
+            section = []
             continue
         if DATE_RE.match(line) or SKIP_RE.search(line):
             continue
         found = find_price(line)
-        if not found or found[0] is None or found[0] == 0:
-            # «(2-Ремешка Кожа+Силикон)» под строкой с ценой — уточнение к ней
-            if seen_price and items and line.startswith("(") and len(line) < 60:
-                items[-1]["name"] += " " + clean_name(line)
+        if not found or not found[0] or found[0] < MIN_PRICE[found[1]]:
+            h = clean_name(line)
+            if not h:
                 continue
-            if not seen_price:
-                h = clean_name(line)
-                if h:
-                    header.append(h)
+            if "⬇" in raw:                                      # явный раздел
+                section, block_header, pending = [h], [], []
+                continue
+            in_block = len(items) > block_items_start
+            if in_block and line.startswith("(") and len(line) < 60:
+                items[-1]["name"] += " " + h                    # «(2 ремешка …)»
+            elif in_block:
+                pending.append(h)
+            else:
+                block_header.append(h)
             continue
+
         price, cur, rest = found
-        seen_price = True
         available = not OUT_OF_STOCK_RE.search(rest)
-        rest = OUT_OF_STOCK_RE.sub(" ", rest)
-        name = clean_name(rest)
-        full = " · ".join(header + ([name] if name else []))
-        if not full:
+        name = clean_name(OUT_OF_STOCK_RE.sub(" ", rest))
+        if name.lower() in ("цена", "price", "стоимость"):
+            name = ""
+        if len(name) > 70:                                      # рекламный текст
             continue
-        items.append({"name": full, "price": price, "cur": cur, "avail": available})
+        prefix = []
+        if pending:
+            if _standalone(name) and len(items) > block_items_start:
+                items[-1]["name"] += " " + " ".join(pending)    # уточнение к прошлому
+            else:
+                prefix = pending
+            pending = []
+        parts = section + block_header + prefix + ([name] if name else [])
+        if not parts:
+            continue
+        items.append({"name": " · ".join(parts), "price": price, "cur": cur,
+                      "avail": available})
     return items
 
 
-def parse_channel(posts):
-    """Все товары канала: {ключ: {...}}. Одинаковые ключи нумеруем (#2, #3)."""
-    result = {}
+def parse_channel(posts, cats=None):
+    """Все товары канала: {ключ: {...}}. Одинаковые ключи нумеруем (#2, #3).
+    cats — категория поста из оглавления («Apple Watch»), кладём в поле cat."""
+    result, cats = {}, cats or {}
     for post_id in sorted(posts):
         for it in parse_post(posts[post_id]):
+            if post_id in cats:
+                it["cat"] = cats[post_id]
             key = make_key(it["name"])
             base, n = key, 2
             while key in result:
@@ -304,16 +368,23 @@ def save_state(state):
 def run(fetch=fetch_posts):
     state = load_state()
     today = datetime.now(BISHKEK).strftime("%d.%m.%Y")
+    reparse = state.get("_meta", {}).get("parser") != PARSER_VERSION and \
+        any(k != "_meta" for k in state)
     for channel in CHANNELS:
         try:
-            posts = fetch(channel)
+            got = fetch(channel)
         except Exception as ex:  # канал недоступен — не ломаем всё
             send(f"⚠️ Не смог открыть @{html.escape(channel)}: {html.escape(str(ex))}")
             continue
-        current = parse_channel(posts)
+        posts, cats = got if isinstance(got, tuple) else (got, {})
+        current = parse_channel(posts, cats)
         previous = state.get(channel)
 
-        if previous is None:
+        if previous is not None and reparse:
+            # разбор улучшился → названия поменялись; пересчитываем базу молча,
+            # иначе бот прислал бы «всё новое / всё убрали»
+            print(f"{channel}: парсер обновлён до v{PARSER_VERSION}, база пересчитана")
+        elif previous is None:
             send(f"👀 Начинаю следить за <b>@{channel}</b>\n"
                  f"Нашёл {len(current)} позиций в {len({i['post'] for i in current.values()})} прайс-постах. "
                  f"Изменения пришлю со следующей проверки.")
@@ -327,6 +398,7 @@ def run(fetch=fetch_posts):
 
         if current:  # пустой результат (сбой парсинга) не затирает память
             state[channel] = current
+    state["_meta"] = {"parser": PARSER_VERSION}
     save_state(state)
 
 
