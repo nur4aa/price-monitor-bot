@@ -37,6 +37,7 @@ def load():
         raise RuntimeError(
             f"ответ не JSON: HTTP {r.status_code}, адрес {r.url.split('?')[0][:60]}…, "
             f"заголовок страницы: {title.group(1).strip()[:80] if title else r.text[:120]!r}; "
+            f"текст: {_re.sub(r'\\s+', ' ', _re.sub(r'<[^>]+>', ' ', _re.sub(r'(?s)<(script|style).*?</\\1>', '', r.text)))[:400]}; "
             f"URL кончается на /exec: {SHEETS_URL.rstrip('/').endswith('/exec')}, длина URL {len(SHEETS_URL)}")
     if "error" in data:
         raise RuntimeError(f"Apps Script: {data['error']}")
