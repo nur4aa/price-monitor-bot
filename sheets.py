@@ -37,11 +37,20 @@ def load():
         raise RuntimeError(
             f"ответ не JSON: HTTP {r.status_code}, адрес {r.url.split('?')[0][:60]}…, "
             f"заголовок страницы: {title.group(1).strip()[:80] if title else r.text[:120]!r}; "
-            f"текст: {_re.sub(r'\\s+', ' ', _re.sub(r'<[^>]+>', ' ', _re.sub(r'(?s)<(script|style).*?</\\1>', '', r.text)))[:400]}; "
+            f"сообщение скрипта: {_err_text(r.text)}; "
             f"URL кончается на /exec: {SHEETS_URL.rstrip('/').endswith('/exec')}, длина URL {len(SHEETS_URL)}")
     if "error" in data:
         raise RuntimeError(f"Apps Script: {data['error']}")
     return data
+
+
+def _err_text(page):
+    """Достаём текст ошибки со страницы Google «Error»."""
+    import re as _re
+    m = _re.search(r'class="errorMessage"[^>]*>(.*?)</div>', page, _re.S)
+    body = m.group(1) if m else page.split("</style>")[-1]
+    txt = _re.sub(r"<[^>]+>", " ", body)
+    return _re.sub(r"\s+", " ", txt).strip()[:400]
 
 
 def usd(it, rate):
