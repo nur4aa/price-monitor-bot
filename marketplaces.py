@@ -255,17 +255,34 @@ def collect(ours, log=print):
     return result
 
 
-def summarize(rec):
-    """Сводка по одному нашему товару: минимум, число предложений, O!Store."""
+PRICE_WINDOW = (0.5, 2.0)   # предложение дешевле половины / дороже двойной нашей цены — чехол, подделка, ошибка
+
+
+def plausible(offers, our_price):
+    if not our_price:
+        return offers
+    lo, hi = PRICE_WINDOW
+    return [x for x in offers if lo * our_price <= x["price"] <= hi * our_price]
+
+
+def summarize(rec, our_price=None):
+    """Сводка по одному нашему товару: минимум, число предложений, O!Store.
+    Минимум — среди точных совпадений; если таких нет — среди вероятных (тогда «проверить»)."""
+    rec = {**rec, "om": plausible(rec["om"], our_price), "mm": plausible(rec["mm"], our_price)}
+    sure_flags = []
+
     def best(offers, pred=lambda x: True):
         xs = [x for x in offers if pred(x)]
         if not xs:
             return None, 0, ""
-        b = min(xs, key=lambda x: x["price"])
+        exact = [x for x in xs if x["conf"] == "точно"]
+        pool = exact or xs
+        sure_flags.append(bool(exact))
+        b = min(pool, key=lambda x: x["price"])
         return b["price"], len(xs), b["link"]
     om_min, om_n, om_link = best(rec["om"])
     os_min, _, os_link = best(rec["om"], lambda x: x.get("ostore"))
     mm_min, mm_n, mm_link = best(rec["mm"])
-    sure = all(x["conf"] == "точно" for x in rec["om"] + rec["mm"])
+    sure = all(sure_flags) if sure_flags else False
     return {"om": om_min, "om_n": om_n, "om_link": om_link, "ostore": os_min, "ostore_link": os_link,
             "mm": mm_min, "mm_n": mm_n, "mm_link": mm_link, "sure": sure}

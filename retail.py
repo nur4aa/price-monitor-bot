@@ -45,7 +45,7 @@ def build(ours, found):
         rec = found.get(o["row"])
         if not rec:
             continue
-        s = mp.summarize(rec)
+        s = mp.summarize(rec, o["sale"])
         prices = [(s[k], name) for k, name in (("om", "O!Market"), ("mm", "MMarket")) if s[k]]
         mn = min(p for p, _ in prices) if prices else None
         where = ", ".join(n for p, n in prices if p == mn) if mn else ""
@@ -61,7 +61,7 @@ def build(ours, found):
                                **{k: s[k] for k, _ in MP}, "om_link": s["om_link"],
                                "mm_link": s["mm_link"], "ostore_link": s["ostore_link"]}
         for key, name in (("om", "O!Market"), ("mm", "MMarket")):
-            for x in sorted(rec[key], key=lambda x: x["price"]):
+            for x in sorted(mp.plausible(rec[key], o["sale"]), key=lambda x: x["price"]):
                 offers_rows.append([o["name"], name, x["name"][:120], x["price"],
                                     "O!Store" if x.get("ostore") else (x.get("author") and f"продавец {x['author']}" or ""),
                                     x["conf"], x["link"]])
