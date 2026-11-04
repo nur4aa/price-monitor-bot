@@ -8,9 +8,10 @@
  *
  * Боевую таблицу скрипт только ЧИТАЕТ.
  */
-const SECRET = 'ЗАМЕНИТЕ_НА_СЕКРЕТ';                         // тот же, что в секрете GitHub SHEETS_KEY
+const SECRET = 'ЗАМЕНИТЕ_НА_СЕКРЕТ';  // ключ из секрета GitHub SHEETS_KEY                         // тот же, что в секрете GitHub SHEETS_KEY
 const MAIN_ID = '1SrW_pUVhyOGwTLUJeJApySRn0cpUKHeeX4QFiS-uN1s'; // боевая «Ассортимент Optima Market»
-const OWN_ID = '1_Cy75Sw0Rtpd7gAOqEhf1hdGYp5VnFEAtEey9-ScI1w';  // «Цены конкурентов» (сюда пишет бот)
+const OWN_ID = '1_Cy75Sw0Rtpd7gAOqEhf1hdGYp5VnFEAtEey9-ScI1w';  // «Цены конкурентов» (опт)
+const RETAIL_ID = '1ISN0jeN88t43wVOBk068imnNTRhTYRBpJEop_Bmbh7w'; // «Розница — Optima Market vs маркетплейсы»
 const MAIN_SHEET = 'Конкурентный анализ';
 const POSITIONS = 'Позиции конкурентов';
 const MANUAL_COL = 9;   // столбец I на листе «Позиции конкурентов» — ручная привязка
@@ -29,6 +30,7 @@ function doGet(e) {
   const ours = data.map((r, i) => ({
     row: i + 4, sku: r[0].trim(), name: r[1].trim(),
     price: Number(String(r[4]).replace(/[^\d.,]/g, '').replace(',', '.')) || null,
+    sale: Number(String(r[6]).replace(/[^\d]/g, '')) || null,   // G — продажная цена, сом
   })).filter(o => o.name);
 
   const overrides = {};
@@ -47,8 +49,9 @@ function doGet(e) {
 function doPost(e) {
   const req = JSON.parse(e.postData.contents);
   if (req.key !== SECRET) return json_({ error: 'forbidden' });
-  const ss = SpreadsheetApp.openById(OWN_ID);
+  const files = { own: SpreadsheetApp.openById(OWN_ID), retail: SpreadsheetApp.openById(RETAIL_ID) };
   (req.writes || []).forEach(w => {
+    const ss = files[w.file || 'own'];
     let sh = ss.getSheetByName(w.sheet) || ss.insertSheet(w.sheet);
     const start = w.startRow || 1;
     if (w.clear && sh.getLastRow() >= start) {
