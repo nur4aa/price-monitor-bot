@@ -23,7 +23,9 @@ COLORS = {
     "gold": ["золот", "gold", "💛", "desert"],
     "pink": ["розов", "pink"],
     "lavender": ["лаванд", "lavender"],
-    "purple": ["фиолет", "purple", "лилов", "💜"],
+    "purple": ["фиолет", "purple", "лилов", "lilac", "violet", "💜"],
+    "red": ["красн", "product red", "(red)", "❤"],
+    "beige": ["беж", "beige", "cream", "крем"],
     "green": ["зелен", "зелён", "green", "изумруд", "💚"],
     "turquoise": ["бирюз", "turquoise"],
 }
@@ -34,6 +36,7 @@ def colors_of(text):
     t = text.lower().replace("ё", "е")
     t = re.sub(r"\bwh\b", " white ", t)
     t = re.sub(r"\bblk\b", " black ", t)
+    t = re.sub(r"\bred\b", " красн ", t)                 # «red», но не «Redmi»
     found = []
     for c, keys in COLORS.items():
         for k in keys:
