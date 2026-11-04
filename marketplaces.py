@@ -170,8 +170,11 @@ def om_attrs(url):
     return attrs
 
 
-def om_search(q, pages=2):
-    out = []
+def om_search(q, pages=5, keep=None):
+    """Поиск на O!Market. Выдача глубокая (O!Store бывает на 4-й странице), поэтому
+    листаем до `pages` страниц, но останавливаемся после 2 страниц подряд без
+    подходящих предложений (keep — функция грубой проверки названия)."""
+    out, empty_streak = [], 0
     for p in range(1, pages + 1):
         def call():
             r = _http().post(OM_API, json={"category_filters": [], "page": p, "main_filters": {
@@ -179,6 +182,7 @@ def om_search(q, pages=2):
             r.raise_for_status()
             return r.json()["result"]
         res = _retry(call)
+        useful = 0
         for x in res.get("results", []):
             if x.get("status") != "active" or x.get("contract_price"):
                 continue
@@ -189,10 +193,14 @@ def om_search(q, pages=2):
                 continue
             if price <= 0:
                 continue
-            out.append({"title": x["title"], "price": price, "uuid": x["uuid"], "url": x["url"],
-                        "modified": x.get("modified_at"), "author": str(x.get("author_id")),
-                        "link": OM_WEB + x["url"]})
-        if not res.get("next"):
+            item = {"title": x["title"], "price": price, "uuid": x["uuid"], "url": x["url"],
+                    "modified": x.get("modified_at"), "author": str(x.get("author_id")),
+                    "link": OM_WEB + x["url"]}
+            if keep is None or keep(item["title"]):
+                useful += 1
+                out.append(item)
+        empty_streak = empty_streak + 1 if useful == 0 else 0
+        if not res.get("next") or (p >= 2 and empty_streak >= 2):
             break
     return out
 
@@ -230,9 +238,10 @@ def collect(ours, log=print):
         except Exception as ex:
             rec["mm_err"] = str(ex)[:120]
         try:
-            offers = om_search(q)
-            # грубый фильтр по короткому названию, чтобы не качать лишние страницы
-            cand = [x for x in offers if _ok(x["title"], o)][:12]
+            # грубый фильтр по короткому названию, чтобы не качать лишние страницы товара
+            offers = om_search(q, keep=lambda t: bool(_ok(t, o)))
+            offers.sort(key=lambda x: (x["author"] not in OSTORE_IDS, x["price"]))
+            cand = offers[:20]
             for x in cand:
                 full = om_full_name(x, cache)
                 conf = _ok(full, o, final=True)
