@@ -216,3 +216,11 @@ bot.extract_posts('<div class="tgme_widget_message" data-post="m/450"><div class
                   '<a href="https://t.me/mostovoyshopp/438">Цены на Apple Watch</a></div></div>', cats)
 assert cats[438][1] == "Apple Watch", cats
 print("v2: OK")
+
+# ── v3: пост переоформили (убрали заголовок) — это не «убрали/новый» ──
+old = bot.parse_channel({447: "Физическая СИМ + е сим\n\n18 PM 256GB Black 1500$\n18pm 1tb silver 2300$"})
+new = bot.parse_channel({447: "18 PM 256GB Black 1480$\n18 PM 1tb silver 2300$"})
+ch = bot.diff(old, new, {447})
+assert not ch["gone"] and not ch["new"], ch
+assert [(i["old"], i["price"]) for i in ch["down"]] == [(1500, 1480)], ch
+print("v3 переименования: OK")

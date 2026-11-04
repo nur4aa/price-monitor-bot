@@ -40,6 +40,7 @@ STATE_FILE = os.getenv("STATE_FILE", "state.json")
 MAX_PAGES = int(os.getenv("MAX_PAGES", "6"))          # 1 страница ≈ 20 постов
 SEND_NO_CHANGES = os.getenv("SEND_NO_CHANGES", "true").lower() == "true"
 DRY_RUN = os.getenv("DRY_RUN", "").lower() == "true"  # печатать вместо отправки
+QUIET = os.getenv("QUIET", "").lower() == "true"      # тестовый запуск: ничего не слать в группу
 BISHKEK = timezone(timedelta(hours=6))
 
 # ─────────────────────────── 1. загрузка ───────────────────────────
@@ -103,7 +104,7 @@ def fetch_posts(channel):
 
 # ─────────────────────────── 2. разбор цен ───────────────────────────
 
-PARSER_VERSION = 2  # меняется при доработке разбора → база пересчитывается без спама
+PARSER_VERSION = 3  # меняется при доработке разбора → база пересчитывается без спама
 
 # Доллары: 1330$ | 1,330$ (пробел как разделитель НЕ допускаем: «AirPods 4 120$» ≠ 4120$)
 USD_RE = re.compile(r"(?<![\d.,])(\d{1,3}(?:[.,]\d{3})+|\d+)\s*\$")
@@ -137,11 +138,12 @@ def is_emoji(ch):
 def clean_name(s):
     """Убираем мусор вокруг названия, оставляя смысловые эмодзи."""
     s = re.sub(r"[\u00a0*]", " ", s)
+    s = re.sub(r"\b\d{1,2}\.\d{1,2}\.\d{2,4}\b", " ", s)       # даты «02.11.26» меняются каждый день
     s = "".join(ch for ch in s if not is_emoji(ch) or ch in MEANINGFUL_EMOJI)
     s = re.sub(r"\s+", " ", s)
     s = re.sub(r"\s[-–—]+\s", " ", f" {s} ")        # «iPhone 17 256 - SiM» → без тире
     s = re.sub(r"\s+(от|from)\s*$", "", s.strip(), flags=re.IGNORECASE)
-    s = s.strip(" -–—:.,*|/")
+    s = s.strip(" -–—:.,*|/·")
     if s.count("(") > s.count(")"):                  # «( eSIM» → «( eSIM)»
         s += ")"
     s = re.sub(r"\(\s*", "(", re.sub(r"\s*\)", ")", s))
@@ -271,10 +273,58 @@ def parse_channel(posts, cats=None):
 # ─────────────────────────── 3. сравнение ───────────────────────────
 
 
+def _core(name, n):
+    """Последние n частей названия: «Физическая СИМ + е сим · 18 PM 256GB Black» → «18 pm 256gb black»."""
+    segs = [s for s in name.split(" · ") if not re.fullmatch(r"[\d.]+", s.strip())]
+    return make_key(" · ".join(segs[-n:])).replace(" ", "") if len(segs) >= n else None
+
+
+def pair_renamed(old, new):
+    """
+    Магазин переоформил пост (поменял/убрал заголовок раздела) → названия у бота
+    сменились, хотя товар тот же. Сшиваем «пропавший» и «появившийся» товар,
+    если они в одном посте и совпадает ядро названия (без заголовков) — однозначно.
+    Возвращает {новый_ключ: старый_ключ}.
+    """
+    gone = [k for k in old if k not in new]
+    born = [k for k in new if k not in old]
+    pairs = {}
+    for n in (1, 2, 3):
+        idx_old, idx_new = {}, {}
+        for k in gone:
+            if k in pairs.values():
+                continue
+            c = _core(old[k]["name"], n)
+            if c:
+                idx_old.setdefault((old[k]["post"], c), []).append(k)
+        for k in born:
+            if k in pairs:
+                continue
+            c = _core(new[k]["name"], n)
+            if c:
+                idx_new.setdefault((new[k]["post"], c), []).append(k)
+        # «18 pm 256gb black» без заголовка ↔ «Физическая СИМ + е сим · 18 PM 256GB Black»
+        for k in born:
+            if k in pairs:
+                continue
+            full = make_key(" · ".join(s for s in new[k]["name"].split(" · ")
+                                       if not re.fullmatch(r"[\d.]+", s.strip()))).replace(" ", "")
+            for (post, c), ks in idx_old.items():
+                if post == new[k]["post"] and c == full and len(ks) == 1 and ks[0] not in pairs.values():
+                    pairs[k] = ks[0]
+        for key, ks_new in idx_new.items():
+            ks_old = idx_old.get(key, [])
+            if len(ks_new) == 1 and len(ks_old) == 1 and ks_new[0] not in pairs \
+                    and ks_old[0] not in pairs.values():
+                pairs[ks_new[0]] = ks_old[0]
+    return pairs
+
+
 def diff(old, new, fetched_posts):
     changes = {"down": [], "up": [], "new": [], "gone": [], "out": [], "back": []}
+    renamed = pair_renamed(old, new)
     for key, it in new.items():
-        prev = old.get(key)
+        prev = old.get(key) or old.get(renamed.get(key))
         if prev is None:
             changes["new"].append(it)
             continue
@@ -287,7 +337,7 @@ def diff(old, new, fetched_posts):
             changes["back"].append(it)
     for key, prev in old.items():
         # «убрали» — только если пост, где был товар, мы скачали и его там нет
-        if key not in new and prev.get("post") in fetched_posts:
+        if key not in new and key not in renamed.values() and prev.get("post") in fetched_posts:
             changes["gone"].append(prev)
     return changes
 
@@ -330,6 +380,9 @@ def format_report(channel, ch, note=None):
 
 
 def send(text):
+    if QUIET:
+        print("──── (тихий запуск, в группу не отправлено) ────\n" + text + "\n")
+        return
     if DRY_RUN or not BOT_TOKEN:
         print("──── сообщение ────\n" + text + "\n")
         return
@@ -376,7 +429,7 @@ def run(fetch=fetch_posts):
     today = datetime.now(BISHKEK).strftime("%d.%m.%Y")
     reparse = state.get("_meta", {}).get("parser") != PARSER_VERSION and \
         any(k != "_meta" for k in state)
-    table, all_links = None, {}
+    table, all_links, quiet_channels = None, {}, []
     if sheets.enabled():
         try:
             table = sheets.load()
@@ -414,11 +467,13 @@ def run(fetch=fetch_posts):
             lines = format_report(channel, ch, note)
             if lines:
                 send(f"📊 <b>@{channel}</b> — изменения за {today}\n\n" + "\n".join(lines))
-            elif SEND_NO_CHANGES:
-                send(f"✔️ <b>@{channel}</b> — без изменений ({today})")
+            else:
+                quiet_channels.append(channel)
 
         if current:  # пустой результат (сбой парсинга) не затирает память
             state[channel] = current
+    if quiet_channels and SEND_NO_CHANGES:   # одно сообщение на все каналы
+        send("✔️ Без изменений: " + ", ".join(f"@{c}" for c in quiet_channels) + f" ({today})")
     state["_meta"] = {"parser": PARSER_VERSION}
     save_state(state)
     if table:
