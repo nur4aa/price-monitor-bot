@@ -30,7 +30,7 @@ MM_API = "https://m-market.kg/api/aq/search/"
 MM_WEB = "https://m-market.kg/product/"
 CACHE_FILE = os.getenv("OM_CACHE", "omarket_cache.json")
 # ID продавцов O!Store на O!Market (author_id) — через запятую
-OSTORE_IDS = {s.strip() for s in os.getenv("OSTORE_IDS", "").split(",") if s.strip()}
+OSTORE_IDS = {s.strip() for s in (os.getenv("OSTORE_IDS") or "5319046").split(",") if s.strip()}
 WORKERS = int(os.getenv("MP_WORKERS", "4"))
 
 _session = threading.local()
