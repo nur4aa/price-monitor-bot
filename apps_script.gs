@@ -10,6 +10,7 @@
  */
 const SECRET = 'ЗАМЕНИТЕ_НА_СЕКРЕТ';                         // тот же, что в секрете GitHub SHEETS_KEY
 const MAIN_ID = '1SrW_pUVhyOGwTLUJeJApySRn0cpUKHeeX4QFiS-uN1s'; // боевая «Ассортимент Optima Market»
+const OWN_ID = '1_Cy75Sw0Rtpd7gAOqEhf1hdGYp5VnFEAtEey9-ScI1w';  // «Цены конкурентов» (сюда пишет бот)
 const MAIN_SHEET = 'Конкурентный анализ';
 const POSITIONS = 'Позиции конкурентов';
 const MANUAL_COL = 9;   // столбец I на листе «Позиции конкурентов» — ручная привязка
@@ -31,7 +32,7 @@ function doGet(e) {
   })).filter(o => o.name);
 
   const overrides = {};
-  const pos = SpreadsheetApp.getActive().getSheetByName(POSITIONS);
+  const pos = SpreadsheetApp.openById(OWN_ID).getSheetByName(POSITIONS);
   if (pos && pos.getLastRow() > 1) {
     const vals = pos.getRange(2, 1, pos.getLastRow() - 1, KEY_COL).getDisplayValues();
     vals.forEach(r => {
@@ -46,7 +47,7 @@ function doGet(e) {
 function doPost(e) {
   const req = JSON.parse(e.postData.contents);
   if (req.key !== SECRET) return json_({ error: 'forbidden' });
-  const ss = SpreadsheetApp.getActive();
+  const ss = SpreadsheetApp.openById(OWN_ID);
   (req.writes || []).forEach(w => {
     let sh = ss.getSheetByName(w.sheet) || ss.insertSheet(w.sheet);
     const start = w.startRow || 1;
