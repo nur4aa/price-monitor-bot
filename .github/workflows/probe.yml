@@ -1,0 +1,24 @@
+name: Probe marketplaces
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import requests, json
+          H={"User-Agent":"Mozilla/5.0 (price-monitor bot)","Accept":"application/json"}
+          r=requests.get("https://m-market.kg/api/aq/search/",params={"query":"iPhone 17 Pro"},headers=H,timeout=30)
+          print("MMARKET",r.status_code, r.text[:200].replace("\n"," "))
+          try:
+              j=r.json(); print("MMARKET count",j.get("count"), "page_count", j.get("page_count"), [ (x["name"],x["discount_price"]) for x in j["results"][:3]])
+          except Exception as e: print("MMARKET json err", e)
+          r=requests.post("https://market.o.kg/api/market-filter/v1/protected/ads/filter/",json={"category_filters":[],"main_filters":{"q":"iPhone 17 Pro","user_ad_filter_type":"partner_ad"},"page":1},headers=H,timeout=30)
+          print("OMARKET",r.status_code, r.text[:200].replace("\n"," "))
+          try:
+              res=r.json()["result"]; print("OMARKET count",res["count"], [(x["title"],x["price"],x["url"]) for x in res["results"][:2]])
+              u="https://market.o.kg/ru/"+res["results"][0]["url"]
+              h=requests.get(u,headers={"User-Agent":H["User-Agent"]},timeout=30)
+              print("OMARKET page",h.status_code,len(h.text),"__NEXT_DATA__" in h.text, "Объем памяти" in h.text)
+          except Exception as e: print("OMARKET err", e)
+          PY
