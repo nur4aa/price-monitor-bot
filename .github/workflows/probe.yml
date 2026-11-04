@@ -10,13 +10,20 @@ jobs:
           H={"User-Agent":"Mozilla/5.0 (price-monitor bot)","Accept":"application/json"}
           U="https://market.o.kg/api/market-filter/v1/protected/ads/filter/"
           target="c4af6424-df92-4611-8ef7-cd8c331cdd9e"
-          for t in [None,"partner_ad","shop_ad","official","store","business","all","user_ad","company_ad"]:
-              mf={"q":"Redmi 17 4G"}
-              if t: mf["user_ad_filter_type"]=t
+          base={"q":"Redmi 17 4G"}
+          for extra in [{}, {"author_id":5319046},{"author":5319046},{"user_id":5319046},{"user":5319046},{"author_ids":[5319046]},{"ordering":"price"},{"sort":"price"},{"sort_by":"price_asc"}]:
+              mf=dict(base, **extra)
               try:
                   r=requests.post(U,json={"category_filters":[],"main_filters":mf,"page":1},headers=H,timeout=30)
                   j=r.json(); res=(j.get("result") or {}).get("results",[])
                   hit=[x for x in res if x["uuid"]==target]
-                  print("TYPE",t,r.status_code,"count",(j.get("result") or {}).get("count"),"types",dict(collections.Counter(x.get("type") for x in res)),"authors",dict(collections.Counter(str(x.get("author_id")) for x in res)),"HIT",[(h["type"],h["author_id"],h["title"]) for h in hit], str(j.get("message") or j.get("details"))[:120])
-              except Exception as e: print("TYPE",t,"ERR",e)
+                  print("EXTRA",extra,r.status_code,"count",(j.get("result") or {}).get("count"),"authors",dict(collections.Counter(str(x.get("author_id")) for x in res)),"prices",[round(float(x["price"])) for x in res][:6],"HIT",bool(hit))
+              except Exception as e: print("EXTRA",extra,"ERR",e)
+          n=0
+          for p in range(1,20):
+              r=requests.post(U,json={"category_filters":[],"main_filters":base,"page":p},headers=H,timeout=30).json()["result"]
+              for i,x in enumerate(r["results"]):
+                  if str(x["author_id"])=="5319046": print("OSTORE found page",p,"pos",i,x["title"],x["price"]); n+=1
+              if not r.get("next"): break
+          print("OSTORE total in first pages",n)
           PY
