@@ -161,7 +161,7 @@
  },
  "129": {
   "mm": 23800,
-  "mm_link": "https://m-market.kg/product/beats-studio-pro-bezhevyi/",
+  "mm_link": "https://m-market.kg/product/beats-studio-pro-korichnevyi/",
   "name": "Beats Studio Pro white",
   "om": 23800,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/naushniki-i-garnitury/product/5296dae2-9567-4c84-b5ed-c701f4e352d2/naushniki-beats-studio-pro-korichnevyj",
@@ -693,8 +693,8 @@
   "mm": 92950,
   "mm_link": "https://m-market.kg/product/ipad-air7-m3-11-256gb-wi-fi-space-gray/",
   "name": "IPAD AIR 11\" M3 WIFI 256GB SPACE GRAY (MCA1)",
-  "om": 70752,
-  "om_link": "https://market.o.kg/ru/bishkek/planshety-i-aksessuary/планшеты-61070/product/4ccf8e6f-d3f0-4f57-9f4f-b08282f2ba4a/ipad-air-11-m3-wi-fi-256-gb-bezhevyj",
+  "om": null,
+  "om_link": "",
   "ostore": null,
   "ostore_link": "",
   "sale": 66035
@@ -850,8 +850,8 @@
   "sale": 55176
  },
  "223": {
-  "mm": 38500,
-  "mm_link": "https://m-market.kg/product/stailer-dyson-hs08-airwrap-long-hs08-vinca-blue-10/",
+  "mm": 53400,
+  "mm_link": "https://m-market.kg/product/dyson-airwrap-stailer-hs08-bt-long-vinca-blue-2/",
   "name": "Dyson Airwrap Стайлер HS08 BT vinca blue",
   "om": 55000,
   "om_link": "https://market.o.kg/ru/bishkek/bytovaja-tehnika/tehnika-i-oborudovanie-dlja-krasoty/product/00ad97fa-3f5b-45b2-b4ee-4662ab119932/stajler-dyson-airwrap-hs08-vinca-blue",
@@ -999,6 +999,16 @@
   "ostore_link": "",
   "sale": 83512
  },
+ "238": {
+  "mm": 28800,
+  "mm_link": "https://m-market.kg/product/garmin-cirqa-smart-band-l-xl/",
+  "name": "Garmin CIRQA Smart Band L black",
+  "om": null,
+  "om_link": "",
+  "ostore": null,
+  "ostore_link": "",
+  "sale": 21067
+ },
  "239": {
   "mm": 28800,
   "mm_link": "https://m-market.kg/product/garmin-cirqa-smart-band-l-xl/",
@@ -1130,11 +1140,11 @@
   "sale": 140043
  },
  "260": {
-  "mm": 31100,
-  "mm_link": "https://m-market.kg/product/iandeks-stantsiia-maks-zigbee-bezhevyi-1/",
+  "mm": 36700,
+  "mm_link": "https://m-market.kg/product/iandeks-stantsiia-maks-s-alisoi-zelenyi/",
   "name": "Яндекс станция Макс изумрудный",
-  "om": 36300,
-  "om_link": "https://market.o.kg/ru/bishkek/audiotehnika/умные-колонки-60944/product/defb115c-4fb1-45a6-8639-b84f9b8ab548/jandeks-stantsija-maks-zigbee-bezhevyj",
+  "om": null,
+  "om_link": "",
   "ostore": null,
   "ostore_link": "",
   "sale": 35112
@@ -2041,7 +2051,7 @@
  },
  "417": {
   "mm": 48000,
-  "mm_link": "https://m-market.kg/product/televizor-yasin-65q90-qled-4k-ultrahd/",
+  "mm_link": "https://m-market.kg/product/televizor-yasin-65q90-qled-4k-ultrahd-1/",
   "name": "YASIN 65Q90M QLED 4k",
   "om": null,
   "om_link": "",
@@ -2098,16 +2108,6 @@
   "ostore": null,
   "ostore_link": "",
   "sale": 55176
- },
- "437": {
-  "mm": 69960,
-  "mm_link": "https://m-market.kg/product/televizor-tcl-65a400m-65/",
-  "name": "TCL 65A400M",
-  "om": null,
-  "om_link": "",
-  "ostore": null,
-  "ostore_link": "",
-  "sale": 66211
  },
  "439": {
   "mm": 103847,
@@ -2241,7 +2241,7 @@
  },
  "529": {
   "mm": 12299,
-  "mm_link": "https://m-market.kg/product/google-fitbit-air-black/",
+  "mm_link": "https://m-market.kg/product/google-fitbit-air-fog/",
   "name": "Google Fitbit Air красный",
   "om": 16400,
   "om_link": "https://market.o.kg/ru/bishkek/gadzhety/фитнес-браслеты-7055/product/b2235893-5a4d-44d9-977a-ae98691df48a/fitnes-braslet-google-fitbit-air-krasnyj",
@@ -2459,16 +2459,6 @@
   "ostore_link": "",
   "sale": 104755
  },
- "592": {
-  "mm": 123523,
-  "mm_link": "https://m-market.kg/product/televizor-lg-65qned86a-65/",
-  "name": "LG 65QNED86A",
-  "om": null,
-  "om_link": "",
-  "ostore": null,
-  "ostore_link": "",
-  "sale": 127670
- },
  "593": {
   "mm": 102754,
   "mm_link": "https://m-market.kg/product/televizor-lg-75nu900b6a-75/",
@@ -2559,6 +2549,16 @@
   "ostore_link": "",
   "sale": 79658
  },
+ "604": {
+  "mm": 114778,
+  "mm_link": "https://m-market.kg/product/televizor-samsung-qe55qn85f-55/",
+  "name": "Samsung QE55QN85F",
+  "om": null,
+  "om_link": "",
+  "ostore": null,
+  "ostore_link": "",
+  "sale": 109349
+ },
  "605": {
   "mm": 71053,
   "mm_link": "https://m-market.kg/product/televizor-samsung-ue65u8000f-65/",
@@ -2608,16 +2608,6 @@
   "ostore": null,
   "ostore_link": "",
   "sale": 95304
- },
- "61": {
-  "mm": 172300,
-  "mm_link": "https://m-market.kg/product/iphone-18-pro-512-gb-nanosimesim-krasnyi-2/",
-  "name": "iPhone 18 Pro 512 gb белый",
-  "om": null,
-  "om_link": "",
-  "ostore": null,
-  "ostore_link": "",
-  "sale": 162105
  },
  "610": {
   "mm": 148665,
@@ -2878,6 +2868,16 @@
   "ostore": null,
   "ostore_link": "",
   "sale": 81259
+ },
+ "636": {
+  "mm": 92916,
+  "mm_link": "https://m-market.kg/product/televizor-tcl-75a400-75/",
+  "name": "TCL 75A400",
+  "om": null,
+  "om_link": "",
+  "ostore": null,
+  "ostore_link": "",
+  "sale": 90288
  },
  "638": {
   "mm": 94000,
