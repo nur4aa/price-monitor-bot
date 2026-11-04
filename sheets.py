@@ -29,7 +29,15 @@ def enabled():
 def load():
     r = requests.get(SHEETS_URL, params={"key": SHEETS_KEY}, timeout=60)
     r.raise_for_status()
-    data = r.json()
+    try:
+        data = r.json()
+    except ValueError:
+        import re as _re
+        title = _re.search(r"<title>(.*?)</title>", r.text, _re.S)
+        raise RuntimeError(
+            f"ответ не JSON: HTTP {r.status_code}, адрес {r.url.split('?')[0][:60]}…, "
+            f"заголовок страницы: {title.group(1).strip()[:80] if title else r.text[:120]!r}; "
+            f"URL кончается на /exec: {SHEETS_URL.rstrip('/').endswith('/exec')}, длина URL {len(SHEETS_URL)}")
     if "error" in data:
         raise RuntimeError(f"Apps Script: {data['error']}")
     return data
