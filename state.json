@@ -664,37 +664,21 @@
    "post": 335,
    "price": 37500
   },
-  "meta ray ban wayfarar gen 2 оправа transparent gray линзы transition sapphire размер 50": {
+  "meta ray ban wayfarar gen 3 оправа shiny black линзы transition gray размер 50": {
    "avail": true,
    "cat": "Meta Очки Ray•Ban / Oakley",
    "cur": "сом",
-   "name": "Meta Ray•Ban Wayfarar Gen 2 · Оправа : Transparent Gray · Линзы : Transition Sapphire · Размер 50",
+   "name": "Meta Ray•Ban Wayfarar Gen 3 · Оправа : Shiny Black · Линзы : Transition Gray · Размер 50",
    "post": 335,
-   "price": 39500
+   "price": 48500
   },
-  "meta ray ban wayfarar gen 2 оправа transparent gray линзы transition sapphire размер 53": {
+  "meta ray ban wayfarar gen 3 оправа transparent black линзы transition aquamarine размер 53": {
    "avail": true,
    "cat": "Meta Очки Ray•Ban / Oakley",
    "cur": "сом",
-   "name": "Meta Ray•Ban Wayfarar Gen 2 · Оправа : Transparent Gray · Линзы : Transition Sapphire · Размер 53",
+   "name": "Meta Ray•Ban Wayfarar Gen 3 · Оправа : Transparent Black · Линзы : Transition Aquamarine · Размер 53",
    "post": 335,
-   "price": 39500
-  },
-  "meta ray ban wayfarer gen 1 оправа matte black линзы transitions graphite размер 50": {
-   "avail": true,
-   "cat": "Meta Очки Ray•Ban / Oakley",
-   "cur": "сом",
-   "name": "Meta Ray•Ban Wayfarer Gen 1 · Оправа : Matte Black · Линзы : Transitions Graphite · Размер 50",
-   "post": 335,
-   "price": 30000
-  },
-  "meta ray ban wayfarer gen 1 оправа matte black линзы transitions graphite размер 53": {
-   "avail": true,
-   "cat": "Meta Очки Ray•Ban / Oakley",
-   "cur": "сом",
-   "name": "Meta Ray•Ban Wayfarer Gen 1 · Оправа : Matte Black · Линзы : Transitions Graphite · Размер 53",
-   "post": 335,
-   "price": 30000
+   "price": 48500
   },
   "meta starfire kylie edition оправа classic black линзы black": {
    "avail": true,
@@ -1078,7 +1062,7 @@
    "cur": "сом",
    "name": "Sony PlayStation · PS 5 PRO 2 TB",
    "post": 340,
-   "price": 109400
+   "price": 109900
   },
   "sony playstation ps 5 slim 1 tb disc": {
    "avail": true,
@@ -1086,7 +1070,7 @@
    "cur": "сом",
    "name": "Sony PlayStation · PS 5 Slim 1 TB Disc",
    "post": 340,
-   "price": 67900
+   "price": 65900
   },
   "sony wh 1000xm6": {
    "avail": true,
@@ -1451,7 +1435,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 256 · Black",
    "post": 351,
-   "price": 1370
+   "price": 1340
   },
   "электронная esim + esim iphone 18 pro 256 burgundy": {
    "avail": true,
@@ -1459,7 +1443,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 256 · Burgundy",
    "post": 351,
-   "price": 1370
+   "price": 1340
   },
   "электронная esim + esim iphone 18 pro 256 glacier": {
    "avail": true,
@@ -1467,7 +1451,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 256 · Glacier",
    "post": 351,
-   "price": 1360
+   "price": 1340
   },
   "электронная esim + esim iphone 18 pro 256 silver": {
    "avail": true,
@@ -1475,7 +1459,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 256 · Silver",
    "post": 351,
-   "price": 1350
+   "price": 1340
   },
   "электронная esim + esim iphone 18 pro 512 black": {
    "avail": true,
@@ -1483,7 +1467,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 512 · Black",
    "post": 351,
-   "price": 1540
+   "price": 1550
   },
   "электронная esim + esim iphone 18 pro 512 burgundy": {
    "avail": true,
@@ -1491,7 +1475,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 512 · Burgundy",
    "post": 351,
-   "price": 1540
+   "price": 1550
   },
   "электронная esim + esim iphone 18 pro 512 glacier": {
    "avail": true,
@@ -1499,7 +1483,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 512 · Glacier",
    "post": 351,
-   "price": 1540
+   "price": 1550
   },
   "электронная esim + esim iphone 18 pro 512 silver": {
    "avail": true,
@@ -1507,7 +1491,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 512 · Silver",
    "post": 351,
-   "price": 1540
+   "price": 1550
   },
   "электронная esim + esim iphone 18 pro max 256 black": {
    "avail": true,
@@ -1523,7 +1507,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Burgundy",
    "post": 351,
-   "price": 1510
+   "price": 1500
   },
   "электронная esim + esim iphone 18 pro max 256 glacier": {
    "avail": true,
@@ -1531,7 +1515,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Glacier",
    "post": 351,
-   "price": 1490
+   "price": 1480
   },
   "электронная esim + esim iphone 18 pro max 256 silver": {
    "avail": true,
@@ -1555,7 +1539,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 512 · Burgundy",
    "post": 351,
-   "price": 1740
+   "price": 1730
   },
   "электронная esim + esim iphone 18 pro max 512 glacier": {
    "avail": true,
@@ -1744,7 +1728,7 @@
    "cur": "$",
    "name": "18 PM 2TB · Duo 1TB",
    "post": 447,
-   "price": 3550
+   "price": 3450
   },
   "18 pm 2tb duo 256gb": {
    "avail": true,
@@ -1752,7 +1736,7 @@
    "cur": "$",
    "name": "18 PM 2TB · Duo 256gb",
    "post": 447,
-   "price": 2450
+   "price": 2400
   },
   "18 pm 2tb duo 512gb": {
    "avail": true,
@@ -1760,7 +1744,7 @@
    "cur": "$",
    "name": "18 PM 2TB · Duo 512gb",
    "post": 447,
-   "price": 2850
+   "price": 2750
   },
   "18 pm 512gb black": {
    "avail": true,
