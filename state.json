@@ -736,14 +736,6 @@
    "post": 332,
    "price": 37800
   },
-  "poco x8 pro max 12+512": {
-   "avail": true,
-   "cat": "Xiaomi Redmi",
-   "cur": "сом",
-   "name": "Poco X8 Pro Max 12+512",
-   "post": 332,
-   "price": 48400
-  },
   "ps 5 dual sense джойстик": {
    "avail": true,
    "cat": "Sony PlayStation 5 / 5 Pro",
@@ -1792,7 +1784,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Black",
    "post": 447,
-   "price": 1340
+   "price": 1330
   },
   "18 pro 256gb e sim burgundy": {
    "avail": true,
@@ -1800,7 +1792,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Burgundy",
    "post": 447,
-   "price": 1340
+   "price": 1330
   },
   "18 pro 256gb e sim glacier": {
    "avail": false,
@@ -1808,7 +1800,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Glacier",
    "post": 447,
-   "price": 1340
+   "price": 1330
   },
   "18 pro 256gb e sim silver": {
    "avail": true,
@@ -1816,7 +1808,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Silver",
    "post": 447,
-   "price": 1340
+   "price": 1330
   },
   "18 pro 512gb black": {
    "avail": true,
@@ -1888,7 +1880,7 @@
    "cur": "$",
    "name": "18 pro max 1tb e-sim · Burgundy",
    "post": 447,
-   "price": 2250
+   "price": 2220
   },
   "18 pro max 256gb e sim black": {
    "avail": true,
@@ -2322,6 +2314,14 @@
    "post": 444,
    "price": 910
   },
+  "iphone 17e 256gb e sim": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "iPhone 17e 256gb e sim",
+   "post": 444,
+   "price": 750
+  },
   "iphone air 256gb": {
    "avail": true,
    "cat": "iPhone",
@@ -2370,19 +2370,11 @@
    "post": 440,
    "price": 1320
   },
-  "macbook air mac 15.2 m4 16/256gb": {
+  "macbook air mac 15.2 m5 16/512gb air mac 15.2 m5 16/1tb все цвета": {
    "avail": true,
    "cat": "MacBook",
    "cur": "$",
-   "name": "MacBook · Air mac 15.2 m4 16/256gb",
-   "post": 440,
-   "price": 1000
-  },
-  "macbook air mac 15.2 m5 16/1tb все цвета": {
-   "avail": true,
-   "cat": "MacBook",
-   "cur": "$",
-   "name": "MacBook · Air Mac 15.2 m5 16/1tb · Все цвета",
+   "name": "MacBook · Air mac 15.2 m5 16/512gb · Air Mac 15.2 m5 16/1tb · Все цвета",
    "post": 440,
    "price": 1820
   },
