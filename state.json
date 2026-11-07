@@ -1664,7 +1664,7 @@
    "cur": "$",
    "name": "18 PM 1tb Burgundy",
    "post": 447,
-   "price": 2380
+   "price": 2360
   },
   "18 pm 1tb glacier": {
    "avail": true,
@@ -1784,7 +1784,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Black",
    "post": 447,
-   "price": 1330
+   "price": 1320
   },
   "18 pro 256gb e sim burgundy": {
    "avail": true,
@@ -1792,15 +1792,15 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Burgundy",
    "post": 447,
-   "price": 1330
+   "price": 1320
   },
   "18 pro 256gb e sim glacier": {
-   "avail": false,
+   "avail": true,
    "cat": "iPhone 18",
    "cur": "$",
    "name": "18 pro 256gb e sim · Glacier",
    "post": 447,
-   "price": 1330
+   "price": 1320
   },
   "18 pro 256gb e sim silver": {
    "avail": true,
@@ -1808,7 +1808,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Silver",
    "post": 447,
-   "price": 1330
+   "price": 1320
   },
   "18 pro 512gb black": {
    "avail": true,
@@ -1832,7 +1832,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Black",
    "post": 447,
-   "price": 1550
+   "price": 1540
   },
   "18 pro 512gb e sim burgundy": {
    "avail": true,
@@ -1840,7 +1840,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Burgundy",
    "post": 447,
-   "price": 1550
+   "price": 1540
   },
   "18 pro 512gb e sim glacier": {
    "avail": true,
@@ -1848,7 +1848,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Glacier",
    "post": 447,
-   "price": 1550
+   "price": 1540
   },
   "18 pro 512gb e sim silver": {
    "avail": true,
@@ -1856,7 +1856,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Silver",
    "post": 447,
-   "price": 1550
+   "price": 1540
   },
   "18 pro 512gb glacier": {
    "avail": true,
@@ -2080,7 +2080,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 Pro series · 47m Amoled/Sapphire (2-Ремешка Кожа + Силикон)",
    "post": 437,
-   "price": 1060
+   "price": 1050
   },
   "garmin fenix 8 pro series 47m amoled/sapphire gray titanium blk gray": {
    "avail": true,
@@ -2096,7 +2096,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 Pro series · 51m Amoled/Sapphire (2-Ремешка Кожа + Силикон)",
    "post": 437,
-   "price": 1070
+   "price": 1050
   },
   "garmin fenix 8 pro series 51m amoled/sapphire gray titanium blk gray": {
    "avail": true,
@@ -2112,7 +2112,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 series · 43 Amoled/sapphire 💛",
    "post": 437,
-   "price": 840
+   "price": 830
   },
   "garmin fenix 8 series 43m amoled/sapphire 💛 два ремешка кожа + силикон": {
    "avail": true,
@@ -2120,7 +2120,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 series · 43m Amoled/Sapphire 💛 (Два ремешка Кожа + Силикон)",
    "post": 437,
-   "price": 980
+   "price": 970
   },
   "garmin fenix 8 series 47m amoled/sapphire silver gray": {
    "avail": true,
@@ -2128,7 +2128,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 series · 47m Amoled/Sapphire Silver , gray",
    "post": 437,
-   "price": 840
+   "price": 830
   },
   "garmin fenix 8 series 47m amoled/sapphire два ремешка титан + силикон": {
    "avail": true,
@@ -2136,7 +2136,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 series · 47m Amoled/Sapphire (Два ремешка Титан + Силикон)",
    "post": 437,
-   "price": 1050
+   "price": 1030
   },
   "garmin fenix 8 series 51m amoled/sapphire gray titanium orange": {
    "avail": true,
@@ -2152,7 +2152,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 series · 51m Amoled/Sapphire (Два ремешка кожа+силикон)",
    "post": 437,
-   "price": 1000
+   "price": 980
   },
   "garmin fenix 9 9 pro 9 43 silver": {
    "avail": true,
@@ -2168,7 +2168,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 silver",
    "post": 437,
-   "price": 1150
+   "price": 1140
   },
   "garmin fenix 9 9 pro 9 pro 47 silver силикон + кожа ремешки": {
    "avail": true,
@@ -2177,6 +2177,14 @@
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 silver (силикон + кожа , ремешки)",
    "post": 437,
    "price": 1250
+  },
+  "garmin fenix 9 9 pro 9 pro 47 silverband": {
+   "avail": true,
+   "cat": "GARMIN",
+   "cur": "$",
+   "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 silverband",
+   "post": 437,
+   "price": 1190
   },
   "garmin fenix 9 9 pro 9pro 43 silver": {
    "avail": true,
@@ -2200,7 +2208,7 @@
    "cur": "$",
    "name": "GARMIN MARQ (Gen-2) · Carbon Golfer",
    "post": 437,
-   "price": 2320
+   "price": 2300
   },
   "garmin marq gen 2 golfer": {
    "avail": true,
