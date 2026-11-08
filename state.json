@@ -1664,7 +1664,7 @@
    "cur": "$",
    "name": "18 PM 1tb Burgundy",
    "post": 447,
-   "price": 2360
+   "price": 2330
   },
   "18 pm 1tb glacier": {
    "avail": true,
@@ -1688,7 +1688,7 @@
    "cur": "$",
    "name": "18 PM 256GB Black",
    "post": 447,
-   "price": 1500
+   "price": 1510
   },
   "18 pm 256gb burgundy": {
    "avail": true,
@@ -1696,7 +1696,7 @@
    "cur": "$",
    "name": "18 PM 256GB Burgundy",
    "post": 447,
-   "price": 1580
+   "price": 1590
   },
   "18 pm 256gb glacier": {
    "avail": true,
@@ -1704,7 +1704,7 @@
    "cur": "$",
    "name": "18 PM 256GB Glacier",
    "post": 447,
-   "price": 1520
+   "price": 1510
   },
   "18 pm 256gb silver": {
    "avail": true,
@@ -1720,7 +1720,7 @@
    "cur": "$",
    "name": "18 PM 2TB · Duo 1TB",
    "post": 447,
-   "price": 3450
+   "price": 3400
   },
   "18 pm 2tb duo 256gb": {
    "avail": true,
@@ -1784,7 +1784,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Black",
    "post": 447,
-   "price": 1320
+   "price": 1300
   },
   "18 pro 256gb e sim burgundy": {
    "avail": true,
@@ -1792,7 +1792,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Burgundy",
    "post": 447,
-   "price": 1320
+   "price": 1300
   },
   "18 pro 256gb e sim glacier": {
    "avail": true,
@@ -1800,7 +1800,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Glacier",
    "post": 447,
-   "price": 1320
+   "price": 1300
   },
   "18 pro 256gb e sim silver": {
    "avail": true,
@@ -1808,7 +1808,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Silver",
    "post": 447,
-   "price": 1320
+   "price": 1300
   },
   "18 pro 512gb black": {
    "avail": true,
@@ -1880,7 +1880,7 @@
    "cur": "$",
    "name": "18 pro max 1tb e-sim · Burgundy",
    "post": 447,
-   "price": 2220
+   "price": 2200
   },
   "18 pro max 256gb e sim black": {
    "avail": true,
@@ -1888,7 +1888,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Black",
    "post": 447,
-   "price": 1480
+   "price": 1470
   },
   "18 pro max 256gb e sim burgundy": {
    "avail": true,
@@ -1896,7 +1896,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Burgundy",
    "post": 447,
-   "price": 1500
+   "price": 1490
   },
   "18 pro max 256gb e sim glacier": {
    "avail": true,
@@ -1904,7 +1904,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Glacier",
    "post": 447,
-   "price": 1480
+   "price": 1470
   },
   "18 pro max 256gb e sim silver": {
    "avail": true,
@@ -1920,7 +1920,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Black",
    "post": 447,
-   "price": 1730
+   "price": 1690
   },
   "18 pro max 512gb e sim burgundy": {
    "avail": true,
@@ -1928,7 +1928,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Burgundy",
    "post": 447,
-   "price": 1730
+   "price": 1700
   },
   "18 pro max 512gb e sim glacier": {
    "avail": true,
@@ -1936,7 +1936,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Glacier",
    "post": 447,
-   "price": 1740
+   "price": 1690
   },
   "18 pro max 512gb e sim silver": {
    "avail": true,
@@ -1944,7 +1944,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · silver",
    "post": 447,
-   "price": 1730
+   "price": 1690
   },
   "airpods 4": {
    "avail": true,
