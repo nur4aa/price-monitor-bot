@@ -1205,6 +1205,14 @@
    "post": 317,
    "price": 1220
   },
+  "прайс на продукцию dyson dyson очиститель воздуха hepa big+quiet formaldehyde bp06": {
+   "avail": true,
+   "cat": "Dyson",
+   "cur": "$",
+   "name": "Прайс на продукцию Dyson · Dyson Очиститель воздуха · hepa big+quiet formaldehyde BP06",
+   "post": 337,
+   "price": 920
+  },
   "прайс на продукцию dyson пылесос dyson sv50 pencil vac": {
    "avail": true,
    "cat": "Dyson",
@@ -1427,7 +1435,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 256 · Black",
    "post": 351,
-   "price": 1340
+   "price": 1300
   },
   "электронная esim + esim iphone 18 pro 256 burgundy": {
    "avail": true,
@@ -1435,7 +1443,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 256 · Burgundy",
    "post": 351,
-   "price": 1340
+   "price": 1300
   },
   "электронная esim + esim iphone 18 pro 256 glacier": {
    "avail": true,
@@ -1443,7 +1451,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 256 · Glacier",
    "post": 351,
-   "price": 1340
+   "price": 1300
   },
   "электронная esim + esim iphone 18 pro 256 silver": {
    "avail": true,
@@ -1451,7 +1459,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 256 · Silver",
    "post": 351,
-   "price": 1340
+   "price": 1300
   },
   "электронная esim + esim iphone 18 pro 512 black": {
    "avail": true,
@@ -1459,7 +1467,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 512 · Black",
    "post": 351,
-   "price": 1550
+   "price": 1540
   },
   "электронная esim + esim iphone 18 pro 512 burgundy": {
    "avail": true,
@@ -1467,7 +1475,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 512 · Burgundy",
    "post": 351,
-   "price": 1550
+   "price": 1540
   },
   "электронная esim + esim iphone 18 pro 512 glacier": {
    "avail": true,
@@ -1475,7 +1483,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 512 · Glacier",
    "post": 351,
-   "price": 1550
+   "price": 1540
   },
   "электронная esim + esim iphone 18 pro 512 silver": {
    "avail": true,
@@ -1483,7 +1491,15 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 512 · Silver",
    "post": 351,
-   "price": 1550
+   "price": 1540
+  },
+  "электронная esim + esim iphone 18 pro max 1tb burgundy": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 1TB · Burgundy",
+   "post": 351,
+   "price": 2200
   },
   "электронная esim + esim iphone 18 pro max 256 black": {
    "avail": true,
@@ -1491,7 +1507,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Black",
    "post": 351,
-   "price": 1480
+   "price": 1470
   },
   "электронная esim + esim iphone 18 pro max 256 burgundy": {
    "avail": true,
@@ -1499,7 +1515,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Burgundy",
    "post": 351,
-   "price": 1500
+   "price": 1490
   },
   "электронная esim + esim iphone 18 pro max 256 glacier": {
    "avail": true,
@@ -1507,7 +1523,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Glacier",
    "post": 351,
-   "price": 1480
+   "price": 1470
   },
   "электронная esim + esim iphone 18 pro max 256 silver": {
    "avail": true,
@@ -1523,7 +1539,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 512 · Black",
    "post": 351,
-   "price": 1730
+   "price": 1690
   },
   "электронная esim + esim iphone 18 pro max 512 burgundy": {
    "avail": true,
@@ -1531,7 +1547,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 512 · Burgundy",
    "post": 351,
-   "price": 1730
+   "price": 1700
   },
   "электронная esim + esim iphone 18 pro max 512 glacier": {
    "avail": true,
@@ -1539,7 +1555,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 512 · Glacier",
    "post": 351,
-   "price": 1740
+   "price": 1690
   },
   "электронная esim + esim iphone 18 pro max 512 silver": {
    "avail": true,
@@ -1547,7 +1563,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 512 · Silver",
    "post": 351,
-   "price": 1730
+   "price": 1690
   },
   "электронная esim + esim iphone air 256gb": {
    "avail": true,
@@ -1586,45 +1602,13 @@
    "post": 438,
    "price": 450
   },
-  "17 pro 512 🧡": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "17 pro 512 🧡",
-   "post": 444,
-   "price": 1300
-  },
   "17 pro 512gb 🤍": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
    "name": "17 pro 512gb 🤍",
    "post": 444,
-   "price": 1370
-  },
-  "17 pro max 1tb 💙": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "17 pro max 1tb 💙",
-   "post": 444,
-   "price": 1650
-  },
-  "17 pro max 1tb 💙 #2": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "17 pro max 1tb 💙",
-   "post": 444,
-   "price": 1800
-  },
-  "17 pro max 256gb orange": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "17 Pro Max 256GB · Orange",
-   "post": 444,
-   "price": 1190
+   "price": 1360
   },
   "17 pro max 512gb 💙": {
    "avail": true,
@@ -1640,7 +1624,7 @@
    "cur": "$",
    "name": "17 pro max 512gb 💙",
    "post": 444,
-   "price": 1530
+   "price": 1540
   },
   "17 pro max 512gb 🤍": {
    "avail": true,
@@ -2304,7 +2288,7 @@
    "cur": "$",
    "name": "iphone 17 256gb e sim",
    "post": 444,
-   "price": 900
+   "price": 895
   },
   "iphone 17 256gb актив": {
    "avail": true,
@@ -2336,7 +2320,7 @@
    "cur": "$",
    "name": "Iphone Air 256gb",
    "post": 444,
-   "price": 910
+   "price": 900
   },
   "iphone аir 512gb": {
    "avail": true,
@@ -3217,11 +3201,11 @@
    "post": 435,
    "price": 600
   },
-  "одна физ сим + esim 17 pro 256gb 💙🧡": {
+  "одна физ сим + esim 17 pro 256gb 💙": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "Одна физ сим + eSIM · 17 pro 256gb 💙🧡",
+   "name": "Одна физ сим + eSIM · 17 pro 256gb 💙",
    "post": 444,
    "price": 1220
   },
@@ -3233,13 +3217,13 @@
    "post": 444,
    "price": 1240
   },
-  "одна физ сим + esim 17 pro max 256g 💙🧡": {
+  "одна физ сим + esim 17 pro 256gb 🧡": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "Одна физ сим + eSIM · 17 pro max 256g 💙🧡",
+   "name": "Одна физ сим + eSIM · 17 pro 256gb 🧡",
    "post": 444,
-   "price": 1310
+   "price": 1200
   },
   "одна физ сим + esim 17 pro max 256g 🤍": {
    "avail": true,
@@ -3248,6 +3232,14 @@
    "name": "Одна физ сим + eSIM · 17 pro max 256g 🤍",
    "post": 444,
    "price": 1350
+  },
+  "одна физ сим + esim 17 pro max 256g 🧡": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "Одна физ сим + eSIM · 17 pro max 256g 🧡",
+   "post": 444,
+   "price": 1310
   },
   "пылесос dyson sv50 pencil vac": {
    "avail": true,
@@ -3415,7 +3407,7 @@
    "cur": "$",
    "name": "электронные сим (eSIM) · 17 pro max 256gb 💙",
    "post": 444,
-   "price": 1220
+   "price": 1210
   },
   "электронные сим esim 17 pro max 256gb 🤍": {
    "avail": true,
@@ -3423,7 +3415,7 @@
    "cur": "$",
    "name": "электронные сим (eSIM) · 17 pro max 256gb 🤍",
    "post": 444,
-   "price": 1250
+   "price": 1240
   },
   "электронные сим esim 17 pro max 256gb 🧡": {
    "avail": true,
@@ -3431,7 +3423,7 @@
    "cur": "$",
    "name": "электронные сим (eSIM) · 17 pro max 256gb 🧡",
    "post": 444,
-   "price": 1220
+   "price": 1210
   },
   "яндекс дуо макс зеленый": {
    "avail": true,
