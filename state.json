@@ -136,6 +136,14 @@
    "post": 348,
    "price": 19400
   },
+  "dji osmo 360 gen 2 adventure combo": {
+   "avail": true,
+   "cat": "DJI Mic / DJI Osmo Pocket",
+   "cur": "сом",
+   "name": "DJI Osmo 360 gen-2 · Adventure Combo",
+   "post": 333,
+   "price": 47900
+  },
   "galaxy s25 ultra 256gb 2sim black": {
    "avail": true,
    "cat": "Samsung",
@@ -526,7 +534,7 @@
    "cur": "$",
    "name": "MacBook · MacBook Air 13.6 inch · M5 16/512 Все Цвета",
    "post": 350,
-   "price": 1340
+   "price": 1320
   },
   "macbook macbook air 15.2 inch m5 16/512 все цвета": {
    "avail": true,
@@ -1110,7 +1118,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Osmo Pocket 4p · Standard",
    "post": 333,
-   "price": 51000
+   "price": 48500
   },
   "камера dji pokcet dji osmo pocket 4p vlog combo": {
    "avail": true,
@@ -1118,7 +1126,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Osmo Pocket 4p · Vlog Combo",
    "post": 333,
-   "price": 59000
+   "price": 57500
   },
   "камера dji pokcet dji pocket 3 creator combo": {
    "avail": true,
@@ -1126,7 +1134,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Pocket 3 · Creator Combo",
    "post": 333,
-   "price": 37000
+   "price": 35900
   },
   "камера dji pokcet dji pocket 3 standart": {
    "avail": true,
@@ -1142,7 +1150,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Pocket 4 · Creator Combo",
    "post": 333,
-   "price": 48000
+   "price": 45900
   },
   "камера dji pokcet dji pocket 4 standart": {
    "avail": true,
@@ -1150,7 +1158,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Pocket 4 · Standart",
    "post": 333,
-   "price": 39000
+   "price": 37900
   },
   "микрофонные системы dji dji mic mini 2 dual подключение к телефону type c": {
    "avail": true,
@@ -1166,7 +1174,7 @@
    "cur": "сом",
    "name": "Микрофонные системы DJI · DJI Mic Mini 2 Dual (Подключение Камера+Тел)",
    "post": 333,
-   "price": 9500
+   "price": 9000
   },
   "официально растаможенный и зарегистрированый iphone 17 pro 256 1 sim не актив": {
    "avail": true,
@@ -1640,7 +1648,7 @@
    "cur": "$",
    "name": "18 PM 1tb black",
    "post": 447,
-   "price": 2300
+   "price": 2290
   },
   "18 pm 1tb burgundy": {
    "avail": true,
@@ -1664,7 +1672,7 @@
    "cur": "$",
    "name": "18 PM 1tb silver",
    "post": 447,
-   "price": 2300
+   "price": 2280
   },
   "18 pm 256gb black": {
    "avail": true,
@@ -1672,7 +1680,7 @@
    "cur": "$",
    "name": "18 PM 256GB Black",
    "post": 447,
-   "price": 1510
+   "price": 1500
   },
   "18 pm 256gb burgundy": {
    "avail": true,
@@ -1680,7 +1688,7 @@
    "cur": "$",
    "name": "18 PM 256GB Burgundy",
    "post": 447,
-   "price": 1590
+   "price": 1580
   },
   "18 pm 256gb glacier": {
    "avail": true,
@@ -1720,7 +1728,7 @@
    "cur": "$",
    "name": "18 PM 2TB · Duo 512gb",
    "post": 447,
-   "price": 2750
+   "price": 2700
   },
   "18 pm 512gb black": {
    "avail": true,
@@ -1896,7 +1904,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Silver",
    "post": 447,
-   "price": 1470
+   "price": 1460
   },
   "18 pro max 512gb e sim black": {
    "avail": true,
@@ -2049,6 +2057,86 @@
    "name": "CIRQA MIX COLORS",
    "post": 437,
    "price": 22500
+  },
+  "dji mic mini 2 dual камера+телефон": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "DJI Mic Mini 2 Dual (Камера+Телефон)",
+   "post": 452,
+   "price": 9000
+  },
+  "dji mic mini 2 dual подключение к телефону type c": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "DJI Mic Mini 2 Dual (Подключение к телефону Type-C)",
+   "post": 452,
+   "price": 7500
+  },
+  "dji osmo 360 gen 2 adventure combo": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "DJI Osmo 360 gen-2 · Adventure Combo",
+   "post": 452,
+   "price": 47900
+  },
+  "dji osmo nano 128gb": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "DJI Osmo · Nano 128gb",
+   "post": 452,
+   "price": 28900
+  },
+  "dji osmo pocket 3 creator combo": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Dji Osmo Pocket 3 · Creator Combo",
+   "post": 452,
+   "price": 35900
+  },
+  "dji osmo pocket 3 standart": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Dji Osmo Pocket 3 · Standart",
+   "post": 452,
+   "price": 29000
+  },
+  "dji osmo pocket 4 creator combo": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Dji Osmo Pocket 4 · Creator Combo",
+   "post": 452,
+   "price": 45900
+  },
+  "dji osmo pocket 4 standart": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Dji Osmo Pocket 4 · Standart",
+   "post": 452,
+   "price": 37900
+  },
+  "dji osmo pocket 4p standard": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Dji Osmo Pocket 4p · Standard",
+   "post": 452,
+   "price": 48500
+  },
+  "dji osmo pocket 4p vlog combo": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Dji Osmo Pocket 4p · Vlog Combo",
+   "post": 452,
+   "price": 57500
   },
   "forerunner 970 / 47m 🖤": {
    "avail": true,
@@ -3113,78 +3201,6 @@
    "post": 384,
    "price": 200
   },
-  "камера dji osmo nano 128gb": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Камера DJI Osmo · Nano 128gb",
-   "post": 452,
-   "price": 29500
-  },
-  "камера dji pokcet dji osmo pocket 4p standard": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Камера DJI Pokcet · Dji Osmo Pocket 4p · Standard",
-   "post": 452,
-   "price": 51000
-  },
-  "камера dji pokcet dji osmo pocket 4p vlog combo": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Камера DJI Pokcet · Dji Osmo Pocket 4p · Vlog Combo",
-   "post": 452,
-   "price": 59000
-  },
-  "камера dji pokcet dji pocket 3 creator combo": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Камера DJI Pokcet · Dji Pocket 3 · Creator Combo",
-   "post": 452,
-   "price": 37000
-  },
-  "камера dji pokcet dji pocket 3 standart": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Камера DJI Pokcet · Dji Pocket 3 · Standart",
-   "post": 452,
-   "price": 29000
-  },
-  "камера dji pokcet dji pocket 4 creator combo": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Камера DJI Pokcet · Dji Pocket 4 · Creator Combo",
-   "post": 452,
-   "price": 48000
-  },
-  "камера dji pokcet dji pocket 4 standart": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Камера DJI Pokcet · Dji Pocket 4 · Standart",
-   "post": 452,
-   "price": 39000
-  },
-  "микрофонные системы dji dji mic mini 2 dual подключение к телефону type c": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Микрофонные системы DJI · DJI Mic Mini 2 Dual (Подключение к телефону Type-C)",
-   "post": 452,
-   "price": 7500
-  },
-  "микрофонные системы dji dji mic mini 2 dual подключение камера+тел": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Микрофонные системы DJI · DJI Mic Mini 2 Dual (Подключение Камера+Тел)",
-   "post": 452,
-   "price": 9500
-  },
   "обновленная версия 2026 long ceramic pink дорожная сумка в": {
    "avail": true,
    "cat": "DYSON",
@@ -3273,14 +3289,6 @@
    "post": 435,
    "price": 30
   },
-  "стабилизатор dji osmo osmo mobile 8p creator combo": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Стабилизатор DJI Osmo · Osmo Mobile 8p · Creator Combo",
-   "post": 452,
-   "price": 18500
-  },
   "стайлер hs 08 long ceramic pink": {
    "avail": true,
    "cat": "DYSON",
@@ -3351,7 +3359,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Black",
    "post": 447,
-   "price": 1420
+   "price": 1410
   },
   "физическая сим + е сим 18 pro 256gb burgundy": {
    "avail": true,
@@ -3359,7 +3367,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Burgundy",
    "post": 447,
-   "price": 1440
+   "price": 1435
   },
   "физическая сим + е сим 18 pro 256gb glacier": {
    "avail": true,
