@@ -6,15 +6,7 @@
    "cur": "сом",
    "name": "AirPods 4",
    "post": 348,
-   "price": 10400
-  },
-  "airpods 4 anc": {
-   "avail": true,
-   "cat": "AirPods / Beast / Sony",
-   "cur": "сом",
-   "name": "AirPods 4 ANC",
-   "post": 348,
-   "price": 12000
+   "price": 10000
   },
   "airpods 5 anc": {
    "avail": true,
@@ -22,7 +14,7 @@
    "cur": "сом",
    "name": "AirPods 5 ANC",
    "post": 348,
-   "price": 13000
+   "price": 12500
   },
   "airpods 5 anc wireless": {
    "avail": true,
@@ -30,7 +22,7 @@
    "cur": "сом",
    "name": "AirPods 5 ANC Wireless",
    "post": 348,
-   "price": 14800
+   "price": 14500
   },
   "airpods max 2": {
    "avail": true,
@@ -38,7 +30,7 @@
    "cur": "сом",
    "name": "AirPods Max 2",
    "post": 348,
-   "price": 40500
+   "price": 40000
   },
   "airpods pro 3": {
    "avail": true,
@@ -46,7 +38,7 @@
    "cur": "сом",
    "name": "AirPods Pro 3",
    "post": 348,
-   "price": 18300
+   "price": 18000
   },
   "apple watch 11/42m gold milanesse": {
    "avail": true,
@@ -56,37 +48,13 @@
    "post": 346,
    "price": 64900
   },
-  "apple watch 11/42m gray/black": {
-   "avail": true,
-   "cat": "Apple Watch",
-   "cur": "сом",
-   "name": "Apple Watch · 11/42m Gray/Black",
-   "post": 346,
-   "price": 29500
-  },
-  "apple watch 11/42m rose golg": {
-   "avail": true,
-   "cat": "Apple Watch",
-   "cur": "сом",
-   "name": "Apple Watch · 11/42m Rose Golg",
-   "post": 346,
-   "price": 30000
-  },
-  "apple watch 11/46m все цвета": {
-   "avail": true,
-   "cat": "Apple Watch",
-   "cur": "сом",
-   "name": "Apple Watch · 11/46m Все Цвета",
-   "post": 346,
-   "price": 32000
-  },
   "apple watch 12/42 bronze": {
    "avail": true,
    "cat": "Apple Watch",
    "cur": "сом",
    "name": "Apple Watch · 12/42 Bronze",
    "post": 346,
-   "price": 37900
+   "price": 36100
   },
   "apple watch 12/42 gold": {
    "avail": true,
@@ -94,7 +62,7 @@
    "cur": "сом",
    "name": "Apple Watch · 12/42 Gold",
    "post": 346,
-   "price": 37900
+   "price": 36100
   },
   "apple watch 12/46 black": {
    "avail": true,
@@ -102,7 +70,7 @@
    "cur": "сом",
    "name": "Apple Watch · 12/46 Black",
    "post": 346,
-   "price": 41400
+   "price": 39600
   },
   "apple watch se/3 40m все цвета": {
    "avail": true,
@@ -126,7 +94,7 @@
    "cur": "сом",
    "name": "Apple Watch · Ultra 4/49m Black",
    "post": 346,
-   "price": 73000
+   "price": 70400
   },
   "beats studio pro": {
    "avail": true,
@@ -143,6 +111,22 @@
    "name": "DJI Osmo 360 gen-2 · Adventure Combo",
    "post": 333,
    "price": 47900
+  },
+  "forerunner 570 / 42m": {
+   "avail": true,
+   "cat": "Garmin",
+   "cur": "$",
+   "name": "Forerunner 570 / 42m",
+   "post": 339,
+   "price": 450
+  },
+  "forerunner 970 / 47m": {
+   "avail": true,
+   "cat": "Garmin",
+   "cur": "$",
+   "name": "Forerunner 970 / 47m",
+   "post": 339,
+   "price": 610
   },
   "galaxy s25 ultra 256gb 2sim black": {
    "avail": true,
@@ -214,7 +198,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 · 43m Amoled/Sapphire (1-Ремешок Силикон)",
    "post": 339,
-   "price": 840
+   "price": 830
   },
   "garmin fenix 8 43m amoled/sapphire два ремешка кожа + силикон": {
    "avail": true,
@@ -222,7 +206,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 · 43m Amoled/Sapphire (Два ремешка Кожа + Силикон)",
    "post": 339,
-   "price": 980
+   "price": 970
   },
   "garmin fenix 8 47m amoled/sapphire 1 ремешок силикон": {
    "avail": true,
@@ -230,7 +214,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 · 47m Amoled/Sapphire (1-Ремешок Силикон)",
    "post": 339,
-   "price": 840
+   "price": 830
   },
   "garmin fenix 8 47m amoled/sapphire два ремешка титан + силикон": {
    "avail": true,
@@ -238,7 +222,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 · 47m Amoled/Sapphire (Два ремешка Титан + Силикон)",
    "post": 339,
-   "price": 1050
+   "price": 1030
   },
   "garmin fenix 8 51m amoled/sapphire два ремешка кожа+силикон": {
    "avail": true,
@@ -246,7 +230,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 · 51m Amoled/Sapphire (Два ремешка Кожа+Силикон)",
    "post": 339,
-   "price": 1000
+   "price": 980
   },
   "garmin fenix 8 pro 47m amoled/sapphire 1 ремешок силикон": {
    "avail": true,
@@ -262,47 +246,39 @@
    "cur": "$",
    "name": "GARMIN Fenix 8 Pro · 47m Amoled/Sapphire (2-Ремешка Кожа + Силикон)",
    "post": 339,
-   "price": 1060
+   "price": 1050
   },
-  "garmin fenix 8 pro 51m amoled/sapphire 1 ремешок силикон": {
+  "garmin fenix 9 pro 47m orange lte 1 ремешок силикон": {
    "avail": true,
    "cat": "Garmin",
    "cur": "$",
-   "name": "GARMIN Fenix 8 Pro · 51m Amoled/Sapphire (1-Ремешок Силикон)",
+   "name": "GARMIN Fenix 9 Pro · 47m Orange LTE (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1030
+   "price": 1190
   },
-  "garmin fenix 8 pro 51m amoled/sapphire 2 ремешка кожа + силикон": {
+  "garmin fenix 9 pro 47m silver 1 ремешок силикон": {
    "avail": true,
    "cat": "Garmin",
    "cur": "$",
-   "name": "GARMIN Fenix 8 Pro · 51m Amoled/Sapphire (2-Ремешка Кожа + Силикон)",
+   "name": "GARMIN Fenix 9 Pro · 47m Silver (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1070
+   "price": 1140
   },
-  "garmin fenix 9 pro 47m amoled/sapphire 1 ремешок силикон": {
+  "garmin fenix 9 pro 47m silver lte 1 ремешок силикон": {
    "avail": true,
    "cat": "Garmin",
    "cur": "$",
-   "name": "GARMIN Fenix 9 Pro · 47m Amoled/Sapphire (1-Ремешок Силикон)",
+   "name": "GARMIN Fenix 9 Pro · 47m Silver LTE (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1150
+   "price": 1190
   },
-  "garmin forerunner 570 / 42m": {
+  "garmin fenix 9 pro 47m silver lte 2 ремешок силикон+кожа": {
    "avail": true,
    "cat": "Garmin",
    "cur": "$",
-   "name": "GARMIN · Forerunner 570 / 42m",
+   "name": "GARMIN Fenix 9 Pro · 47m Silver LTE (2-Ремешок Силикон+Кожа)",
    "post": 339,
-   "price": 460
-  },
-  "garmin forerunner 970 / 47m": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN · Forerunner 970 / 47m",
-   "post": 339,
-   "price": 610
+   "price": 1250
   },
   "garmin garmin cirqa работает без подписки": {
    "avail": true,
@@ -312,30 +288,6 @@
    "post": 339,
    "price": 22500
   },
-  "garmin marq gen 2 aviator": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN MARQ (Gen-2) · AViATOR",
-   "post": 339,
-   "price": 1900
-  },
-  "garmin marq gen 2 golfer": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN MARQ (Gen-2) · GOLFER",
-   "post": 339,
-   "price": 1770
-  },
-  "garmin marq gen 2 golfer carbon edition": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN MARQ (Gen-2) · Golfer (CARBON EDITION)",
-   "post": 339,
-   "price": 2300
-  },
   "garmin quatix 8 / 47m amoled/sapphire": {
    "avail": true,
    "cat": "Garmin",
@@ -344,61 +296,21 @@
    "post": 339,
    "price": 900
   },
-  "garmin tactix 8 / 51m cerakote olive drab": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN TACTIX 8 / 51m · (Cerakote) · Olive Drab",
-   "post": 339,
-   "price": 1200
-  },
   "garmin tactix 8 / 51m cerakote slate gray": {
    "avail": true,
    "cat": "Garmin",
    "cur": "$",
-   "name": "GARMIN TACTIX 8 / 51m · (Cerakote) · Slate Gray",
+   "name": "GARMIN TACTIX 8 / 51m · (Cerakote) Slate Gray",
    "post": 339,
    "price": 1200
   },
-  "garmin venu 3s / 41m gold 2 ремешка кожа+силикон": {
+  "garmin зарядка garmin marq gen 2": {
    "avail": true,
    "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN · Venu 3s / 41m Gold (2-Ремешка Кожа+Силикон)",
+   "cur": "сом",
+   "name": "GARMIN · Зарядка : GARMIN · MARQ GEN 2",
    "post": 339,
-   "price": 450
-  },
-  "garmin venu 4 / 41m gold 1 ремешок силикон": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN · Venu 4 / 41m Gold (1-Ремешок Силикон)",
-   "post": 339,
-   "price": 470
-  },
-  "garmin venu 4 / 41m gold 2 ремешка кожа+силикон": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN · Venu 4 / 41m Gold (2-Ремешка Кожа+Силикон)",
-   "post": 339,
-   "price": 500
-  },
-  "garmin venu 4 / 45m black 1 ремешок силикон": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN · Venu 4 / 45m Black (1-Ремешок Силикон)",
-   "post": 339,
-   "price": 450
-  },
-  "garmin venu 4 / 45m black 2 ремешка кожа+силикон": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN · Venu 4 / 45m Black (2-Ремешка Кожа+Силикон)",
-   "post": 339,
-   "price": 500
+   "price": 3400
   },
   "google fitbit air все цвета": {
    "avail": true,
@@ -464,14 +376,6 @@
    "post": 349,
    "price": 1130
   },
-  "ipad ipad pro11 m5 512 wi fi": {
-   "avail": true,
-   "cat": "IPad",
-   "cur": "$",
-   "name": "iPad · iPad Pro11 M5 512 Wi-Fi",
-   "post": 349,
-   "price": 1280
-  },
   "ipad ipad pro13 m5 256 5g": {
    "avail": true,
    "cat": "IPad",
@@ -487,14 +391,6 @@
    "name": "iPad · iPad Pro13 M5 256 Wi-Fi",
    "post": 349,
    "price": 1280
-  },
-  "ipad ipad pro13 m5 512 5g": {
-   "avail": true,
-   "cat": "IPad",
-   "cur": "$",
-   "name": "iPad · iPad Pro13 M5 512 5G",
-   "post": 349,
-   "price": 1520
   },
   "ipad ipad pro13 m5 512 wi fi": {
    "avail": true,
@@ -1096,13 +992,37 @@
    "post": 348,
    "price": 7900
   },
-  "зарядка garmin marq gen 2": {
+  "venu 4 / 41m gold 1 ремешок силикон": {
    "avail": true,
    "cat": "Garmin",
-   "cur": "сом",
-   "name": "Зарядка : GARMIN · MARQ GEN 2",
+   "cur": "$",
+   "name": "Venu 4 / 41m Gold (1-Ремешок Силикон)",
    "post": 339,
-   "price": 3400
+   "price": 470
+  },
+  "venu 4 / 41m gold 2 ремешка кожа+силикон": {
+   "avail": true,
+   "cat": "Garmin",
+   "cur": "$",
+   "name": "Venu 4 / 41m Gold (2-Ремешка Кожа+Силикон)",
+   "post": 339,
+   "price": 500
+  },
+  "venu 4 / 45m black 1 ремешок силикон": {
+   "avail": true,
+   "cat": "Garmin",
+   "cur": "$",
+   "name": "Venu 4 / 45m Black (1-Ремешок Силикон)",
+   "post": 339,
+   "price": 450
+  },
+  "venu 4 / 45m black 2 ремешка кожа+силикон": {
+   "avail": true,
+   "cat": "Garmin",
+   "cur": "$",
+   "name": "Venu 4 / 45m Black (2-Ремешка Кожа+Силикон)",
+   "post": 339,
+   "price": 500
   },
   "камера dji osmo nano 128gb": {
    "avail": true,
@@ -1572,14 +1492,6 @@
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 512 · Silver",
    "post": 351,
    "price": 1690
-  },
-  "электронная esim + esim iphone air 256gb": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone Air 256GB",
-   "post": 351,
-   "price": 910
   }
  },
  "_meta": {
@@ -1632,7 +1544,7 @@
    "cur": "$",
    "name": "17 pro max 512gb 💙",
    "post": 444,
-   "price": 1540
+   "price": 1530
   },
   "17 pro max 512gb 🤍": {
    "avail": true,
@@ -1640,7 +1552,7 @@
    "cur": "$",
    "name": "17 pro max 512gb 🤍",
    "post": 444,
-   "price": 1450
+   "price": 1440
   },
   "18 pm 1tb black": {
    "avail": true,
@@ -1680,7 +1592,7 @@
    "cur": "$",
    "name": "18 PM 256GB Black",
    "post": 447,
-   "price": 1500
+   "price": 1495
   },
   "18 pm 256gb burgundy": {
    "avail": true,
@@ -1688,7 +1600,7 @@
    "cur": "$",
    "name": "18 PM 256GB Burgundy",
    "post": 447,
-   "price": 1580
+   "price": 1570
   },
   "18 pm 256gb glacier": {
    "avail": true,
@@ -1696,7 +1608,7 @@
    "cur": "$",
    "name": "18 PM 256GB Glacier",
    "post": 447,
-   "price": 1510
+   "price": 1520
   },
   "18 pm 256gb silver": {
    "avail": true,
@@ -1736,7 +1648,7 @@
    "cur": "$",
    "name": "18 PM 512GB Black",
    "post": 447,
-   "price": 1780
+   "price": 1770
   },
   "18 pm 512gb burgundy": {
    "avail": true,
@@ -1752,7 +1664,7 @@
    "cur": "$",
    "name": "18 PM 512GB Glacier",
    "post": 447,
-   "price": 1790
+   "price": 1780
   },
   "18 pm 512gb silver": {
    "avail": true,
@@ -1760,7 +1672,7 @@
    "cur": "$",
    "name": "18 PM 512GB Silver",
    "post": 447,
-   "price": 1780
+   "price": 1770
   },
   "18 pro 1tb burgundy": {
    "avail": true,
@@ -1768,7 +1680,7 @@
    "cur": "$",
    "name": "18 pro 1tb burgundy",
    "post": 447,
-   "price": 2080
+   "price": 2100
   },
   "18 pro 256gb e sim black": {
    "avail": true,
@@ -1872,7 +1784,15 @@
    "cur": "$",
    "name": "18 pro max 1tb e-sim · Burgundy",
    "post": 447,
-   "price": 2200
+   "price": 2160
+  },
+  "18 pro max 1tb e sim glacier": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "18 pro max 1tb e-sim · Glacier",
+   "post": 447,
+   "price": 2160
   },
   "18 pro max 256gb e sim black": {
    "avail": true,
@@ -1880,7 +1800,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Black",
    "post": 447,
-   "price": 1470
+   "price": 1465
   },
   "18 pro max 256gb e sim burgundy": {
    "avail": true,
@@ -1888,7 +1808,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Burgundy",
    "post": 447,
-   "price": 1490
+   "price": 1480
   },
   "18 pro max 256gb e sim glacier": {
    "avail": true,
@@ -1896,7 +1816,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Glacier",
    "post": 447,
-   "price": 1470
+   "price": 1465
   },
   "18 pro max 256gb e sim silver": {
    "avail": true,
@@ -1904,7 +1824,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Silver",
    "post": 447,
-   "price": 1460
+   "price": 1450
   },
   "18 pro max 512gb e sim black": {
    "avail": true,
@@ -1928,7 +1848,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Glacier",
    "post": 447,
-   "price": 1690
+   "price": 1685
   },
   "18 pro max 512gb e sim silver": {
    "avail": true,
@@ -2369,14 +2289,6 @@
    "name": "Ipad pro 13 m5 512g wifi",
    "post": 441,
    "price": 1450
-  },
-  "iphone 17 256gb e sim": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "iphone 17 256gb e sim",
-   "post": 444,
-   "price": 895
   },
   "iphone 17 256gb актив": {
    "avail": true,
@@ -3255,7 +3167,7 @@
    "cur": "$",
    "name": "Одна физ сим + eSIM · 17 pro max 256g 🧡",
    "post": 444,
-   "price": 1310
+   "price": 1280
   },
   "пылесос dyson sv50 pencil vac": {
    "avail": true,
@@ -3391,7 +3303,7 @@
    "cur": "$",
    "name": "электронные сим (eSIM) · 17 pro 256g 💙",
    "post": 444,
-   "price": 1140
+   "price": 1150
   },
   "электронные сим esim 17 pro 256g 🤍": {
    "avail": true,
@@ -3401,21 +3313,13 @@
    "post": 444,
    "price": 1150
   },
-  "электронные сим esim 17 pro 256g 🧡": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "электронные сим (eSIM) · 17 pro 256g 🧡",
-   "post": 444,
-   "price": 1120
-  },
   "электронные сим esim 17 pro max 256gb 💙": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
    "name": "электронные сим (eSIM) · 17 pro max 256gb 💙",
    "post": 444,
-   "price": 1210
+   "price": 1190
   },
   "электронные сим esim 17 pro max 256gb 🤍": {
    "avail": true,
@@ -3423,7 +3327,7 @@
    "cur": "$",
    "name": "электронные сим (eSIM) · 17 pro max 256gb 🤍",
    "post": 444,
-   "price": 1240
+   "price": 1220
   },
   "электронные сим esim 17 pro max 256gb 🧡": {
    "avail": true,
@@ -3431,7 +3335,7 @@
    "cur": "$",
    "name": "электронные сим (eSIM) · 17 pro max 256gb 🧡",
    "post": 444,
-   "price": 1210
+   "price": 1190
   },
   "яндекс дуо макс зеленый": {
    "avail": true,
