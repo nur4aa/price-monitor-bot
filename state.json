@@ -1530,6 +1530,14 @@
    "post": 444,
    "price": 1360
   },
+  "17 pro 512gb 🧡": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "17 pro 512gb 🧡",
+   "post": 444,
+   "price": 1290
+  },
   "17 pro max 512gb 💙": {
    "avail": true,
    "cat": "iPhone",
@@ -2160,7 +2168,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 silver",
    "post": 437,
-   "price": 1140
+   "price": 1090
   },
   "garmin fenix 9 9 pro 9 pro 47 silver силикон + кожа ремешки": {
    "avail": true,
@@ -2168,7 +2176,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 silver (силикон + кожа , ремешки)",
    "post": 437,
-   "price": 1250
+   "price": 1230
   },
   "garmin fenix 9 9 pro 9 pro 47 silverband": {
    "avail": true,
@@ -2176,7 +2184,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 silverband",
    "post": 437,
-   "price": 1190
+   "price": 1140
   },
   "garmin fenix 9 9 pro 9pro 43 silver": {
    "avail": true,
@@ -2184,7 +2192,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9pro 43 silver",
    "post": 437,
-   "price": 1100
+   "price": 1070
   },
   "garmin marq gen 2 adventurer": {
    "avail": true,
