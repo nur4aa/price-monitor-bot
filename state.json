@@ -1498,14 +1498,6 @@
   "parser": 3
  },
  "mostovoyshopp": {
-  "11 42 rose gold": {
-   "avail": true,
-   "cat": "Apple Watch",
-   "cur": "$",
-   "name": "11 42 rose gold",
-   "post": 438,
-   "price": 340
-  },
   "12 42 gold": {
    "avail": true,
    "cat": "Apple Watch",
@@ -1880,7 +1872,7 @@
    "cur": "сом",
    "name": "AirPods 5 (Беспроводной з/у + шумоподавления)",
    "post": 439,
-   "price": 14500
+   "price": 14000
   },
   "airpods 5 с шумоподавлением": {
    "avail": true,
@@ -1888,7 +1880,7 @@
    "cur": "сом",
    "name": "AirPods 5 (С Шумоподавлением)",
    "post": 439,
-   "price": 12500
+   "price": 12000
   },
   "airpods airpods 3": {
    "avail": true,
@@ -3074,29 +3066,13 @@
    "post": 437,
    "price": 500
   },
-  "watch ultra 3. black": {
-   "avail": true,
-   "cat": "Apple Watch",
-   "cur": "$",
-   "name": "watch ultra 3. black",
-   "post": 438,
-   "price": 640
-  },
-  "watch ultra 3. natural": {
-   "avail": true,
-   "cat": "Apple Watch",
-   "cur": "$",
-   "name": "Watch ultra 3. natural",
-   "post": 438,
-   "price": 640
-  },
   "watch ultra 4. black": {
    "avail": true,
    "cat": "Apple Watch",
    "cur": "$",
    "name": "Watch ultra 4. black",
    "post": 438,
-   "price": 800
+   "price": 795
   },
   "watch ultra 4. natural": {
    "avail": true,
@@ -3104,7 +3080,7 @@
    "cur": "$",
    "name": "Watch ultra 4. natural",
    "post": 438,
-   "price": 800
+   "price": 795
   },
   "бритвы philips philips one blade x3": {
    "avail": true,
