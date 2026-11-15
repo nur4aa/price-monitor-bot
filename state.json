@@ -14,7 +14,7 @@
    "cur": "сом",
    "name": "AirPods 5 ANC",
    "post": 348,
-   "price": 12500
+   "price": 12000
   },
   "airpods 5 anc wireless": {
    "avail": true,
@@ -22,7 +22,7 @@
    "cur": "сом",
    "name": "AirPods 5 ANC Wireless",
    "post": 348,
-   "price": 14500
+   "price": 14000
   },
   "airpods max 2": {
    "avail": true,
@@ -574,7 +574,7 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarar Gen 3 · Оправа : Shiny Black · Линзы : Transition Gray · Размер 50",
    "post": 335,
-   "price": 48500
+   "price": 47500
   },
   "meta ray ban wayfarar gen 3 оправа transparent black линзы transition aquamarine размер 53": {
    "avail": true,
@@ -582,7 +582,7 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarar Gen 3 · Оправа : Transparent Black · Линзы : Transition Aquamarine · Размер 53",
    "post": 335,
-   "price": 48500
+   "price": 47500
   },
   "meta starfire kylie edition оправа classic black линзы black": {
    "avail": true,
@@ -606,7 +606,7 @@
    "cur": "сом",
    "name": "Note 15 Pro 8+256 Black",
    "post": 332,
-   "price": 25900
+   "price": 27400
   },
   "note 15 pro 8+256 titan": {
    "avail": true,
@@ -614,7 +614,7 @@
    "cur": "сом",
    "name": "Note 15 Pro 8+256 Titan",
    "post": 332,
-   "price": 25900
+   "price": 27400
   },
   "note 17 8+256 black": {
    "avail": true,
@@ -622,7 +622,7 @@
    "cur": "сом",
    "name": "Note 17 8+256 Black",
    "post": 332,
-   "price": 23700
+   "price": 22900
   },
   "note 17 8+256 purple": {
    "avail": true,
@@ -630,7 +630,7 @@
    "cur": "сом",
    "name": "Note 17 8+256 Purple",
    "post": 332,
-   "price": 23700
+   "price": 22900
   },
   "poco x8 pro 8+256": {
    "avail": true,
@@ -638,7 +638,7 @@
    "cur": "сом",
    "name": "Poco X8 Pro 8+256",
    "post": 332,
-   "price": 37800
+   "price": 37100
   },
   "ps 5 dual sense джойстик": {
    "avail": true,
@@ -1118,14 +1118,6 @@
    "post": 332,
    "price": 20500
   },
-  "планшет redmi pad 2 4g 8+256": {
-   "avail": true,
-   "cat": "Xiaomi Redmi",
-   "cur": "сом",
-   "name": "Планшет · Redmi Pad 2 4G 8+256",
-   "post": 332,
-   "price": 22500
-  },
   "популярная камера canon powershot g7 x mark iii": {
    "avail": true,
    "cur": "$",
@@ -1331,7 +1323,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 17 Pro 512",
    "post": 351,
-   "price": 1370
+   "price": 1360
   },
   "электронная esim + esim 17 pro max 256": {
    "avail": true,
@@ -1339,7 +1331,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 17 Pro Max 256",
    "post": 351,
-   "price": 1250
+   "price": 1220
   },
   "электронная esim + esim 17 pro max 512": {
    "avail": true,
@@ -1347,7 +1339,15 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 17 Pro Max 512",
    "post": 351,
-   "price": 1450
+   "price": 1440
+  },
+  "электронная esim + esim 17pro max 256 sim": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 17Pro Max 256 sim",
+   "post": 351,
+   "price": 1350
   },
   "электронная esim + esim iphone 17 256 sim цвета": {
    "avail": true,
@@ -1355,7 +1355,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 17 256 SiM Цвета",
    "post": 351,
-   "price": 910
+   "price": 870
   },
   "электронная esim + esim iphone 18 pro 256 black": {
    "avail": true,
@@ -1403,7 +1403,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 512 · Burgundy",
    "post": 351,
-   "price": 1540
+   "price": 1550
   },
   "электронная esim + esim iphone 18 pro 512 glacier": {
    "avail": true,
@@ -1421,6 +1421,14 @@
    "post": 351,
    "price": 1540
   },
+  "электронная esim + esim iphone 18 pro max 1tb black": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 1TB · Black",
+   "post": 351,
+   "price": 2160
+  },
   "электронная esim + esim iphone 18 pro max 1tb burgundy": {
    "avail": true,
    "cat": "iPhone",
@@ -1435,7 +1443,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Black",
    "post": 351,
-   "price": 1465
+   "price": 1450
   },
   "электронная esim + esim iphone 18 pro max 256 burgundy": {
    "avail": true,
@@ -1443,7 +1451,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Burgundy",
    "post": 351,
-   "price": 1480
+   "price": 1430
   },
   "электронная esim + esim iphone 18 pro max 256 glacier": {
    "avail": true,
@@ -1451,7 +1459,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Glacier",
    "post": 351,
-   "price": 1465
+   "price": 1460
   },
   "электронная esim + esim iphone 18 pro max 256 silver": {
    "avail": true,
@@ -1592,7 +1600,7 @@
    "cur": "$",
    "name": "18 PM 256GB Black",
    "post": 447,
-   "price": 1495
+   "price": 1500
   },
   "18 pm 256gb burgundy": {
    "avail": true,
@@ -1600,7 +1608,7 @@
    "cur": "$",
    "name": "18 PM 256GB Burgundy",
    "post": 447,
-   "price": 1570
+   "price": 1565
   },
   "18 pm 256gb glacier": {
    "avail": true,
@@ -1608,7 +1616,7 @@
    "cur": "$",
    "name": "18 PM 256GB Glacier",
    "post": 447,
-   "price": 1520
+   "price": 1540
   },
   "18 pm 256gb silver": {
    "avail": true,
@@ -1618,29 +1626,21 @@
    "post": 447,
    "price": 1500
   },
-  "18 pm 2tb duo 1tb": {
+  "18 pm 2tb black": {
    "avail": true,
    "cat": "iPhone 18",
    "cur": "$",
-   "name": "18 PM 2TB · Duo 1TB",
+   "name": "18 PM 2TB · Black",
    "post": 447,
-   "price": 3400
+   "price": 2850
   },
-  "18 pm 2tb duo 256gb": {
+  "18 pm 2tb glacier": {
    "avail": true,
    "cat": "iPhone 18",
    "cur": "$",
-   "name": "18 PM 2TB · Duo 256gb",
+   "name": "18 PM 2TB · Glacier",
    "post": 447,
-   "price": 2400
-  },
-  "18 pm 2tb duo 512gb": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 2TB · Duo 512gb",
-   "post": 447,
-   "price": 2700
+   "price": 2850
   },
   "18 pm 512gb black": {
    "avail": true,
@@ -1744,7 +1744,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Burgundy",
    "post": 447,
-   "price": 1540
+   "price": 1550
   },
   "18 pro 512gb e sim glacier": {
    "avail": true,
@@ -1800,7 +1800,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Black",
    "post": 447,
-   "price": 1465
+   "price": 1450
   },
   "18 pro max 256gb e sim burgundy": {
    "avail": true,
@@ -1808,7 +1808,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Burgundy",
    "post": 447,
-   "price": 1480
+   "price": 1430
   },
   "18 pro max 256gb e sim glacier": {
    "avail": true,
@@ -1816,7 +1816,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Glacier",
    "post": 447,
-   "price": 1465
+   "price": 1460
   },
   "18 pro max 256gb e sim silver": {
    "avail": true,
@@ -1840,7 +1840,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Burgundy",
    "post": 447,
-   "price": 1700
+   "price": 1690
   },
   "18 pro max 512gb e sim glacier": {
    "avail": true,
@@ -1848,7 +1848,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Glacier",
    "post": 447,
-   "price": 1685
+   "price": 1690
   },
   "18 pro max 512gb e sim silver": {
    "avail": true,
@@ -2057,6 +2057,30 @@
    "name": "Dji Osmo Pocket 4p · Vlog Combo",
    "post": 452,
    "price": 57500
+  },
+  "duo 1tb": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Duo 1TB",
+   "post": 447,
+   "price": 3400
+  },
+  "duo 256gb": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Duo 256gb",
+   "post": 447,
+   "price": 2400
+  },
+  "duo 512gb": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Duo 512gb",
+   "post": 447,
+   "price": 2700
   },
   "forerunner 970 / 47m 🖤": {
    "avail": true,
@@ -2296,7 +2320,7 @@
    "cur": "$",
    "name": "Iphone 17 256gb актив",
    "post": 444,
-   "price": 875
+   "price": 870
   },
   "iphone 17 256gb сим": {
    "avail": true,
@@ -2304,7 +2328,7 @@
    "cur": "$",
    "name": "iPhone 17 256gb сим",
    "post": 444,
-   "price": 910
+   "price": 900
   },
   "iphone 17e 256gb e sim": {
    "avail": true,
@@ -2880,7 +2904,7 @@
    "cur": "$",
    "name": "Samsung galaxy A- серия · Galaxy A57 8/256gb · все цвета",
    "post": 443,
-   "price": 420
+   "price": 425
   },
   "samsung galaxy s серия galaxy fold 8 ultra сим +е сим 256gb": {
    "avail": true,
@@ -2896,7 +2920,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy fold 8 ultra сим +е сим · 512gb",
    "post": 443,
-   "price": 1650
+   "price": 1680
   },
   "samsung galaxy s серия galaxy fold 8 сим + е сим 256gb": {
    "avail": true,
@@ -2920,7 +2944,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy S25 Ultra 256gb · Black",
    "post": 443,
-   "price": 815
+   "price": 820
   },
   "samsung galaxy s серия galaxy s25 ultra 256gb gray": {
    "avail": true,
@@ -2928,7 +2952,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy S25 Ultra 256gb · Gray",
    "post": 443,
-   "price": 815
+   "price": 820
   },
   "samsung galaxy s серия galaxy s25 ultra 512gb black": {
    "avail": true,
@@ -2976,7 +3000,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy S26 ultra 512gb (2 sim) · Все цвета вьетнам",
    "post": 443,
-   "price": 1110
+   "price": 1120
   },
   "se3. 40mm все цвета": {
    "avail": true,
@@ -3153,6 +3177,14 @@
    "post": 444,
    "price": 1280
   },
+  "одна физ сим + esim 17 pro max 256gb 💙": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "Одна физ сим + eSIM · 17 pro max 256gb 💙",
+   "post": 444,
+   "price": 1310
+  },
   "пылесос dyson sv50 pencil vac": {
    "avail": true,
    "cat": "DYSON",
@@ -3263,7 +3295,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Burgundy",
    "post": 447,
-   "price": 1435
+   "price": 1430
   },
   "физическая сим + е сим 18 pro 256gb glacier": {
    "avail": true,
@@ -3271,7 +3303,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Glacier",
    "post": 447,
-   "price": 1400
+   "price": 1410
   },
   "физическая сим + е сим 18 pro 256gb silver": {
    "avail": true,
