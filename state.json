@@ -134,7 +134,7 @@
    "cur": "$",
    "name": "Galaxy S25 Ultra 256gb (2sim) · Black",
    "post": 327,
-   "price": 815
+   "price": 820
   },
   "galaxy s25 ultra 256gb 2sim gray": {
    "avail": true,
@@ -142,7 +142,7 @@
    "cur": "$",
    "name": "Galaxy S25 Ultra 256gb (2sim) · Gray",
    "post": 327,
-   "price": 815
+   "price": 820
   },
   "galaxy s25 ultra 512gb 2sim black": {
    "avail": true,
@@ -174,7 +174,7 @@
    "cur": "$",
    "name": "Galaxy S26 Ultra 512gb (2sim) · Все цвета",
    "post": 327,
-   "price": 1100
+   "price": 1120
   },
   "galaxy z fold 8 ultra 256 gb": {
    "avail": true,
@@ -190,7 +190,7 @@
    "cur": "$",
    "name": "Galaxy Z Fold 8 Ultra · 512 gb",
    "post": 327,
-   "price": 1650
+   "price": 1680
   },
   "garmin fenix 8 43m amoled/sapphire 1 ремешок силикон": {
    "avail": true,
@@ -248,13 +248,21 @@
    "post": 339,
    "price": 1050
   },
-  "garmin fenix 9 pro 47m orange lte 1 ремешок силикон": {
+  "garmin fenix 9 pro 43m gold 1 ремешок силикон": {
    "avail": true,
    "cat": "Garmin",
    "cur": "$",
-   "name": "GARMIN Fenix 9 Pro · 47m Orange LTE (1-Ремешок Силикон)",
+   "name": "GARMIN Fenix 9 Pro · 43m Gold (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1190
+   "price": 1090
+  },
+  "garmin fenix 9 pro 47m orange inreach 1 ремешок силикон": {
+   "avail": true,
+   "cat": "Garmin",
+   "cur": "$",
+   "name": "GARMIN Fenix 9 Pro · 47m Orange INREACH (1-Ремешок Силикон)",
+   "post": 339,
+   "price": 1140
   },
   "garmin fenix 9 pro 47m silver 1 ремешок силикон": {
    "avail": true,
@@ -262,23 +270,23 @@
    "cur": "$",
    "name": "GARMIN Fenix 9 Pro · 47m Silver (1-Ремешок Силикон)",
    "post": 339,
+   "price": 1090
+  },
+  "garmin fenix 9 pro 47m silver inreach 1 ремешок силикон": {
+   "avail": true,
+   "cat": "Garmin",
+   "cur": "$",
+   "name": "GARMIN Fenix 9 Pro · 47m Silver INREACH (1-Ремешок Силикон)",
+   "post": 339,
    "price": 1140
   },
-  "garmin fenix 9 pro 47m silver lte 1 ремешок силикон": {
+  "garmin fenix 9 pro 47m silver inreach 2 ремешок силикон+кожа": {
    "avail": true,
    "cat": "Garmin",
    "cur": "$",
-   "name": "GARMIN Fenix 9 Pro · 47m Silver LTE (1-Ремешок Силикон)",
+   "name": "GARMIN Fenix 9 Pro · 47m Silver INREACH (2-Ремешок Силикон+Кожа)",
    "post": 339,
-   "price": 1190
-  },
-  "garmin fenix 9 pro 47m silver lte 2 ремешок силикон+кожа": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN Fenix 9 Pro · 47m Silver LTE (2-Ремешок Силикон+Кожа)",
-   "post": 339,
-   "price": 1250
+   "price": 1230
   },
   "garmin garmin cirqa работает без подписки": {
    "avail": true,
@@ -942,7 +950,7 @@
    "cur": "$",
    "name": "SAMSUNG · Galaxy A57 / 256gb · Все цвета",
    "post": 327,
-   "price": 420
+   "price": 425
   },
   "sony playstation ps 5 portal": {
    "avail": true,
