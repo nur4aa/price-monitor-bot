@@ -1,6 +1,6 @@
 {
  "103": {
-  "mm": 138000,
+  "mm": 131040,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-256-gb-esimesim-chernyi-1/",
   "name": "iPhone 18 Pro Max 256 gb черный eSim",
   "om": 154500,
@@ -20,7 +20,7 @@
   "sale": 144839
  },
  "105": {
-  "mm": 137000,
+  "mm": 131040,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-256-gb-esimesim-serebristyi-1/",
   "name": "iPhone 18 Pro Max 256 gb серебристый eSim",
   "om": 154500,
@@ -30,7 +30,7 @@
   "sale": 144839
  },
  "106": {
-  "mm": 138000,
+  "mm": 131040,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-256-gb-esimesim-goluboi/",
   "name": "iPhone 18 Pro Max 256 gb голубой eSim",
   "om": null,
@@ -40,7 +40,7 @@
   "sale": 144839
  },
  "107": {
-  "mm": 160400,
+  "mm": 154530,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-512-gb-esimesim-chernyi/",
   "name": "iPhone 18 Pro Max 512 gb черный eSim",
   "om": 178000,
@@ -60,7 +60,7 @@
   "sale": 164982
  },
  "109": {
-  "mm": 160400,
+  "mm": 154530,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-512-gb-esimesim-serebristyi-1/",
   "name": "iPhone 18 Pro Max 512 gb серебристый eSim",
   "om": null,
@@ -80,7 +80,7 @@
   "sale": 111197
  },
  "110": {
-  "mm": 160400,
+  "mm": 154530,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-512-gb-esimesim-goluboi-1/",
   "name": "iPhone 18 Pro Max 512 gb голубой eSim",
   "om": null,
@@ -93,8 +93,8 @@
   "mm": 226000,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-burgundy-1tb-esim/",
   "name": "iPhone 18 Pro Max 1 ТБ бургунди eSim",
-  "om": null,
-  "om_link": "",
+  "om": 235000,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/30745649-505e-4d2d-a3de-ddf791b081da/iphone-18-pro-max-burgundy-1tb-esim-esim",
   "ostore": null,
   "ostore_link": "",
   "sale": 213902
@@ -123,8 +123,8 @@
   "mm": 127900,
   "mm_link": "https://m-market.kg/product/sony-ps5-pro-2tb-digital/",
   "name": "Sony Playstation Pro 2TB",
-  "om": null,
-  "om_link": "",
+  "om": 124000,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/razvlechenija/product/d45c5c90-002a-48b0-9168-f853de0fca1e/sony-playstation-5-pro-digital-2-tb",
   "ostore": null,
   "ostore_link": "",
   "sale": 112992
@@ -183,8 +183,8 @@
   "mm": 130100,
   "mm_link": "https://m-market.kg/product/iphone-16pro-max-256gb-zolotistyi/",
   "name": "Iphone 16 Pro max 256gb золотистый",
-  "om": 134560,
-  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/93588940-fddf-4e2e-8e0c-9c6197280fd0/iphone-16-pro-max-256-gb-zolotistyj",
+  "om": 136134,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/74213e96-30e8-4a3d-84c1-8d5912a0422a/iphone-16-pro-max",
   "ostore": null,
   "ostore_link": "",
   "sale": 110167
@@ -270,8 +270,8 @@
   "sale": 195536
  },
  "15": {
-  "mm": 93984,
-  "mm_link": "https://m-market.kg/product/iphone-17-256gb-sim-chernyi/",
+  "mm": 95000,
+  "mm_link": "https://m-market.kg/product/apple-iphone-17-256gb-nano-simesim-chernyi/",
   "name": "iPhone 17 256 gb черный",
   "om": 98000,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/b2381830-7622-4d78-a72b-f9dfe09c8131/iphone-17-256gb-chernyj",
@@ -303,8 +303,8 @@
   "mm": 81900,
   "mm_link": "https://m-market.kg/product/maslianyi-obogrevatel-starlux-moshchnost-2500vt13sektsii/",
   "name": "MACBOOK NEO 8/512GB SILVER",
-  "om": 87500,
-  "om_link": "https://market.o.kg/ru/bishkek/noutbuki-i-aksessuary/noutbuki/product/db6f1a44-4372-4907-b22f-9f59e2844476/macbook-neo-13-8512-gb-serebristyj",
+  "om": 76990,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/noutbuki-i-aksessuary/product/3f77bf4a-028d-4f5b-95ae-14e388068504/noutbuk-macbook-neo-8512-gb-serebristyj",
   "ostore": null,
   "ostore_link": "",
   "sale": 84762
@@ -313,8 +313,8 @@
   "mm": 77200,
   "mm_link": "https://m-market.kg/product/macbook-neo-8256gb-zheltyi/",
   "name": "MACBOOK NEO 8/256 GB SILVER",
-  "om": null,
-  "om_link": "",
+  "om": 67590,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/noutbuki-i-aksessuary/product/19e9378f-0e03-4b8c-a717-89fa58d44d46/noutbuk-macbook-neo-8256-gb-serebristyj",
   "ostore": null,
   "ostore_link": "",
   "sale": 74906
@@ -334,7 +334,7 @@
   "mm_link": "https://m-market.kg/product/mouse-tybe-c-black/",
   "name": "Mouse Tybe-C black",
   "om": 13000,
-  "om_link": "https://market.o.kg/ru/bishkek/elektronika/periferija/product/cc43bfd8-8780-4bdc-a123-5be583d521cb/besprovodnaja-mysh-magic-mouse-usb-c",
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/periferija/product/8ba33a24-1ec4-4bb4-8b2d-7898476505a6/besprovodnaja-mysh-magic-mouse-usb-c",
   "ostore": null,
   "ostore_link": "",
   "sale": 16790
@@ -343,8 +343,8 @@
   "mm": 94500,
   "mm_link": "https://m-market.kg/product/iphone-17-256gb-lavender-43/",
   "name": "iPhone 17 256 gb лавандовый",
-  "om": null,
-  "om_link": "",
+  "om": 98000,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/e91ae963-df17-401e-a796-0eb2b20bef1b/iphone-17-lavender-256gb-nanosim-esim",
   "ostore": null,
   "ostore_link": "",
   "sale": 91238
@@ -560,8 +560,8 @@
   "sale": 27839
  },
  "185": {
-  "mm": 29700,
-  "mm_link": "https://m-market.kg/product/watch-se3-40mm-1/",
+  "mm": 30800,
+  "mm_link": "https://m-market.kg/product/watch-se3-40mm/",
   "name": "Se 3 40 black",
   "om": null,
   "om_link": "",
@@ -640,8 +640,8 @@
   "sale": 86733
  },
  "199": {
-  "mm": null,
-  "mm_link": "",
+  "mm": 95832,
+  "mm_link": "https://m-market.kg/product/ipad-air-13-inch-m4-256gb-wi-fi-space-gray-mh5u4-1/",
   "name": "ipad air 13 m4 256g WiFi серый",
   "om": 95832,
   "om_link": "https://market.o.kg/ru/kyrgyzstan/planshety-i-aksessuary/планшеты-61070/product/2e5962ac-3f3e-4074-a5fd-f1e6b4caafd7/ipad-air-13-m4-wi-fi-256-gb-seryj",
@@ -753,8 +753,8 @@
   "mm": 129100,
   "mm_link": "https://m-market.kg/product/ipad-pro-11-m5-512gb-wi-fi-chiornyi/",
   "name": "IPAD PRO 11\"M5 WIFI 512GB Чёрный",
-  "om": 125664,
-  "om_link": "https://market.o.kg/ru/bishkek/planshety-i-aksessuary/планшеты-61070/product/dc2c8cd2-7d6b-4da9-8956-fccda1696b6b/ipad-pro-11-m5-wi-fi-512-gb-chernyj",
+  "om": null,
+  "om_link": "",
   "ostore": null,
   "ostore_link": "",
   "sale": 127142
@@ -883,8 +883,8 @@
   "mm": 79700,
   "mm_link": "https://m-market.kg/product/dyson-airwrap-stailer-hs09-bt-coanda-2x-ceramic-pink-1/",
   "name": "Dyson Airwrap Стайлер HS09 BT Coanda 2X Ceramic Pink",
-  "om": 65990,
-  "om_link": "https://market.o.kg/ru/bishkek/bytovaja-tehnika/tehnika-i-oborudovanie-dlja-krasoty/product/60d57cb8-639f-443a-a90a-14e5ba3578dd/stajler-dyson-airwrap-coanda-2x-hs09-ceramic-pink",
+  "om": 58700,
+  "om_link": "https://market.o.kg/ru/bishkek/tehnika-i-oborudovanie-dlja-krasoty/фены-45258/product/f8337766-1dc1-49ee-bfb2-4443aec32b71/multistajler-dyson-airwrap-hs09-coanda-2x-ceramic-pink",
   "ostore": null,
   "ostore_link": "",
   "sale": 64636
@@ -893,8 +893,8 @@
   "mm": 79700,
   "mm_link": "https://m-market.kg/product/dyson-airwrap-stailer-hs09-bt-coanda-2x-jasper-plum/",
   "name": "Dyson Airwrap Стайлер HS09 BT Coanda 2X Jasper Blum",
-  "om": 65990,
-  "om_link": "https://market.o.kg/ru/bishkek/bytovaja-tehnika/tehnika-i-oborudovanie-dlja-krasoty/product/8755fd59-fddc-4862-a26a-735ffe736fe4/stajler-dyson-airwrap-coanda-2x-hs09-jasper-blum",
+  "om": 58800,
+  "om_link": "https://market.o.kg/ru/bishkek/bytovaja-tehnika/tehnika-i-oborudovanie-dlja-krasoty/product/3c1bee25-1e33-4855-8586-eaeccdcd9e49/stajler-dyson-airwrap-coanda-2x-hs09-jasper-blum",
   "ostore": null,
   "ostore_link": "",
   "sale": 64636
@@ -963,8 +963,8 @@
   "mm": 83500,
   "mm_link": "https://m-market.kg/product/garmin-fenix-8-47mm-amoled-sapphire-bare-titanium-orange-silicone-010-02904-11-1/",
   "name": "Garmin Fenix 8 47 Amoled sapphire",
-  "om": 76540,
-  "om_link": "https://market.o.kg/ru/bishkek/elektronika/gadzhety/product/107a4d01-c47f-4541-94f0-fd6b833681e6/chasy-garmin-fenix-8-47-mm-amoled-sapphire-carbon-gray-dlc-titanium-chernyj",
+  "om": 99455,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/gadzhety/product/53357f5c-73dd-438e-9c8e-6d0289e40c66/chasy-garmin-fenix-8-amoled-sapphire-titanium-serebristyj-47-mm",
   "ostore": null,
   "ostore_link": "",
   "sale": 110493
@@ -1073,15 +1073,15 @@
   "mm": 7190,
   "mm_link": "https://m-market.kg/product/iandeks-stantsiia-lait-2-rozovaia/",
   "name": "Яндекс Лайт 2 Розовый",
-  "om": 11200,
-  "om_link": "https://market.o.kg/ru/bishkek/audiotehnika/умные-колонки-60944/product/f7db1fb7-70e8-4e55-b066-1bb936bb4061/umnaja-kolonka-jandeks-lajt-2-rozovyj",
+  "om": 6490,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/audiotehnika/product/77efb8af-9b43-463b-9f27-a187455bfebb/jandeks-stantsija-lajt-2-pink",
   "ostore": null,
   "ostore_link": "",
   "sale": 7086
  },
  "255": {
   "mm": 10800,
-  "mm_link": "https://m-market.kg/product/iandeks-stantsiia-mini-3-lilovaia/",
+  "mm_link": "https://m-market.kg/product/iandeks-stantsiia-mini-3-lilovaia-1/",
   "name": "Яндекс Мини 3 Лиловый",
   "om": 10490,
   "om_link": "https://market.o.kg/ru/bishkek/audiotehnika/умные-колонки-60944/product/8150e153-296e-4971-93be-dcf72beaee2a/umnaja-kolonka-jandeks-stantsija-mini-3-fioletovyj",
@@ -1124,7 +1124,7 @@
   "mm_link": "https://m-market.kg/product/iandeks-stantsiia-midi-izumrudnyi/",
   "name": "Яндекс Миди Изумруд",
   "om": 17100,
-  "om_link": "https://market.o.kg/ru/bishkek/audiotehnika/умные-колонки-60944/product/84137514-ece4-43ed-89c3-41dce89ecfd7/jandeks-stantsija-midi-zheltyj",
+  "om_link": "https://market.o.kg/ru/bishkek/audiotehnika/умные-колонки-60944/product/9314ec67-6234-4589-bfe7-0a285f987bc6/jandeks-stantsija-midi-zelenyj",
   "ostore": null,
   "ostore_link": "",
   "sale": 17054
@@ -1210,7 +1210,7 @@
   "sale": 9530
  },
  "27": {
-  "mm": 141560,
+  "mm": 138960,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-512gb-sinii-2/",
   "name": "iPhone 17 Pro 512 гб темно-синий",
   "om": 149000,
@@ -1251,7 +1251,7 @@
  },
  "286": {
   "mm": 4800,
-  "mm_link": "https://m-market.kg/product/beats-flex-zhioltyi/",
+  "mm_link": "https://m-market.kg/product/beats-flex-chiornyi/",
   "name": "Beats Flex",
   "om": 4800,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/naushniki-i-garnitury/product/6e5b78d7-5810-4197-87fa-29ff51e135aa/naushniki-beats-flex-chernyj",
@@ -1371,7 +1371,7 @@
  },
  "303": {
   "mm": 29400,
-  "mm_link": "https://m-market.kg/product/samsung-a17-8256gb-grey/",
+  "mm_link": "https://m-market.kg/product/samsung-a17-8256gb-grey-17/",
   "name": "Samsung A17 8+256gb серый",
   "om": null,
   "om_link": "",
@@ -1380,8 +1380,8 @@
   "sale": 27227
  },
  "304": {
-  "mm": 28900,
-  "mm_link": "https://m-market.kg/product/samsung-a36-6128-gb-chernyi/",
+  "mm": 32220,
+  "mm_link": "https://m-market.kg/product/smartfon-samsung-galaxy-a36-8128gb-358/",
   "name": "Samsung A36 8+128gb чёрный",
   "om": null,
   "om_link": "",
@@ -1390,8 +1390,8 @@
   "sale": 29845
  },
  "305": {
-  "mm": 28900,
-  "mm_link": "https://m-market.kg/product/samsung-a36-6128-gb-belyi/",
+  "mm": 32220,
+  "mm_link": "https://m-market.kg/product/smartfon-samsung-galaxy-a36-8128gb-358/",
   "name": "Samsung A36 8+128gb белый",
   "om": null,
   "om_link": "",
@@ -1403,8 +1403,8 @@
   "mm": 33900,
   "mm_link": "https://m-market.kg/product/samsung-galaxy-a36-8256gb-chernyi-1/",
   "name": "Samsung A36 8+256gb чёрный",
-  "om": null,
-  "om_link": "",
+  "om": 49099,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/b7b0a6f2-f3da-40d5-92f0-2e808d61c257/samsung-galaxy-a36-8256-gb-chernyj",
   "ostore": null,
   "ostore_link": "",
   "sale": 33462
@@ -1420,8 +1420,8 @@
   "sale": 33462
  },
  "308": {
-  "mm": 43000,
-  "mm_link": "https://m-market.kg/product/samsung-a56-8-128-black/",
+  "mm": 45200,
+  "mm_link": "https://m-market.kg/product/samsung-a56-8128gb-black-57/",
   "name": "Samsung A56 8+128gb чёрный",
   "om": null,
   "om_link": "",
@@ -1430,8 +1430,8 @@
   "sale": 36551
  },
  "309": {
-  "mm": 45000,
-  "mm_link": "https://m-market.kg/product/samsung-a56-8-128-white/",
+  "mm": 45200,
+  "mm_link": "https://m-market.kg/product/samsung-a56-8128gb-olive-58/",
   "name": "Samsung A56 8+128gb белый",
   "om": null,
   "om_link": "",
@@ -1440,11 +1440,11 @@
   "sale": 40300
  },
  "31": {
-  "mm": 152330,
+  "mm": 153630,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-512gb-oranzhevyi-3/",
   "name": "iPhone 17 Pro Max 512 гб оранжевый",
-  "om": 158310,
-  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/5bff0408-a753-4373-98d7-06707e5aaac5/iphone-17-pro-max-512gb-cosmic-orange",
+  "om": 142204,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/5acf88b7-7c10-486d-8907-0081599db289/iphone-17-pro-max",
   "ostore": null,
   "ostore_link": "",
   "sale": 149635
@@ -1473,8 +1473,8 @@
   "mm": 38700,
   "mm_link": "https://m-market.kg/product/samsung-a37-5g-8256-black/",
   "name": "Samsung A37 5G 8/256 гб чёрный",
-  "om": 42620,
-  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/2bf9a565-292e-4fb9-9592-8d1a5e2a03da/samsung-galaxy-a37-5g-8256-gb-chernyj",
+  "om": null,
+  "om_link": "",
   "ostore": null,
   "ostore_link": "",
   "sale": 38095
@@ -1510,8 +1510,8 @@
   "sale": 44273
  },
  "32": {
-  "mm": 143900,
-  "mm_link": "https://m-market.kg/product/iphone-17-pro-max-512gb-silver-48/",
+  "mm": 161460,
+  "mm_link": "https://m-market.kg/product/iphone-17-pro-max-512gb-serebristyi-simkrta-1/",
   "name": "iPhone 17 Pro Max 512 гб серебристый",
   "om": 152541,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/e758a809-0995-4a81-8e90-36ad6873f740/iphone-17-pro-max-512gb-silver-asis-2sim",
@@ -1530,8 +1530,8 @@
   "sale": 30888
  },
  "323": {
-  "mm": 40000,
-  "mm_link": "https://m-market.kg/product/konditsioner-gree-pular-09-inverter-5/",
+  "mm": 41999,
+  "mm_link": "https://m-market.kg/product/konditsioner-gree-pular-09-inverter-101/",
   "name": "Gree pular 09 inv WiFi",
   "om": null,
   "om_link": "",
@@ -1650,8 +1650,8 @@
   "sale": 45508
  },
  "34": {
-  "mm": 191000,
-  "mm_link": "https://m-market.kg/product/iphone-17-pro-max-1tb-26/",
+  "mm": 196200,
+  "mm_link": "https://m-market.kg/product/iphone-17-pro-max-1-tb-serebristyi/",
   "name": "iPhone 17 Pro Max 1 ТБ серебристый",
   "om": null,
   "om_link": "",
@@ -1730,7 +1730,7 @@
   "sale": 63879
  },
  "35": {
-  "mm": 166100,
+  "mm": 179100,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-1tb-sinii-sim-2/",
   "name": "iPhone 17 Pro Max 1 ТБ темно-синий",
   "om": 186000,
@@ -1750,7 +1750,7 @@
   "sale": 31416
  },
  "36": {
-  "mm": 166100,
+  "mm": 179100,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-1tb-oranzhevyi-sim-2/",
   "name": "iPhone 17 Pro Max 1 ТБ оранжевый",
   "om": 186000,
@@ -1760,8 +1760,8 @@
   "sale": 172656
  },
  "37": {
-  "mm": 111900,
-  "mm_link": "https://m-market.kg/product/iphone-17-pro-256gb-cosmic-orange-esim-50/",
+  "mm": 116550,
+  "mm_link": "https://m-market.kg/product/iphone-17-pro-256gb-oranzhevyi-esim-3/",
   "name": "iPhone 17 pro 256 gb оранжевый eSim",
   "om": 125000,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/116373e5-8e22-4762-9f17-d1a02a574c15/iphone-17-pro-256gb-oranzhevyj-esim",
@@ -1773,8 +1773,8 @@
   "mm": 24900,
   "mm_link": "https://m-market.kg/product/xiaomi-redmi-pad-2-4g-8256-gray/",
   "name": "Redmi Pad 2 4G 8/256 Gray",
-  "om": null,
-  "om_link": "",
+  "om": 30700,
+  "om_link": "https://market.o.kg/ru/bishkek/planshety-i-aksessuary/планшеты-61070/product/462bfe98-7a36-43c0-adff-fad532162c0d/redmi-pad-2-4g-8256-gb-seryj",
   "ostore": null,
   "ostore_link": "",
   "sale": 26704
@@ -1801,7 +1801,7 @@
  },
  "373": {
   "mm": 28500,
-  "mm_link": "https://m-market.kg/product/xiaomi-redmi-note-17-8256gb-black/",
+  "mm_link": "https://m-market.kg/product/xiaomi-redmi-note-17-8256gb-black-1/",
   "name": "Xiaomi Note 17 8/256gb black",
   "om": null,
   "om_link": "",
@@ -1870,8 +1870,8 @@
   "sale": 23443
  },
  "38": {
-  "mm": 111060,
-  "mm_link": "https://m-market.kg/product/iphone-17-pro-256gb-serebristyi-esim-1/",
+  "mm": 122500,
+  "mm_link": "https://m-market.kg/product/smartfon-iphone-17-pro-256-gb-e-sim-silver/",
   "name": "iPhone 17 Pro 256 gb серебристый eSim",
   "om": 125000,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/95f56c9f-9594-4ed8-a36c-c29382ae6e57/iphone-17-pro-silver-256gb-esim-esim",
@@ -1950,8 +1950,8 @@
   "sale": 41514
  },
  "39": {
-  "mm": 110840,
-  "mm_link": "https://m-market.kg/product/iphone-17-pro-256gb-sinii-esim-3/",
+  "mm": 117900,
+  "mm_link": "https://m-market.kg/product/iphone-17-pro-256gb-deep-blue-esim-37/",
   "name": "iPhone 17 Рro 256 gb темно-синий eSim",
   "om": 136400,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/7e78551e-ae1b-4ff6-923c-4f533e16357c/iphone-17-pro-256gb-sinij",
@@ -1970,7 +1970,7 @@
   "sale": 24077
  },
  "40": {
-  "mm": 134060,
+  "mm": 138960,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-512gb-oranzhevyi-esim-2/",
   "name": "iPhone 17 pro 512 gb оранжевый eSim",
   "om": 141000,
@@ -1993,8 +1993,8 @@
   "mm": 30000,
   "mm_link": "https://m-market.kg/product/poco-m8-pro-5g-8256gb-black-2/",
   "name": "Poco M8 pro 8/256gb чёрный",
-  "om": null,
-  "om_link": "",
+  "om": 32900,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/ec90ba3e-a49b-4184-9e61-497ed904e299/poco-m8-pro-8256-gb-chernyj",
   "ostore": null,
   "ostore_link": "",
   "sale": 31099
@@ -2070,8 +2070,8 @@
   "sale": 72169
  },
  "41": {
-  "mm": 131000,
-  "mm_link": "https://m-market.kg/product/iphone-17-pro-512gb-serebristyi-esim/",
+  "mm": 153990,
+  "mm_link": "https://m-market.kg/product/smartfon-iphone-17-pro-512gb-5g-esim-physical-sim-silver/",
   "name": "iPhone 17 Pro 512 gb серебристый eSim",
   "om": 144000,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/005f67d7-bd11-473a-8c4c-d5f0bad6db08/iphone-17-pro-silver-512gb-esim-esim",
@@ -2120,8 +2120,8 @@
   "sale": 17802
  },
  "42": {
-  "mm": 131900,
-  "mm_link": "https://m-market.kg/product/iphone-17-pro-512gb-deep-blue-esim-41/",
+  "mm": 138060,
+  "mm_link": "https://m-market.kg/product/iphone-17-pro-512gb-sinii-esim-2/",
   "name": "iPhone 17 Рro 512 gb темно-синий eSim",
   "om": 141000,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/48963a04-6b78-4eb1-8f13-33366264f128/iphone-17-pro-deep-blue-512gb-esim-esim",
@@ -2160,7 +2160,7 @@
   "sale": 96342
  },
  "43": {
-  "mm": 119940,
+  "mm": 118440,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-256gb-oranzhevyi-esim-4/",
   "name": "Phone 17 Рrо Мах 256 gb оранжевый eSim",
   "om": 133400,
@@ -2180,7 +2180,7 @@
   "sale": 48154
  },
  "44": {
-  "mm": 121060,
+  "mm": 131460,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-256gb-serebristyi-esim-1/",
   "name": "iPhone 17 Рrо Мах 256 gb серебристый eSim",
   "om": 123900,
@@ -2220,8 +2220,8 @@
   "sale": 104676
  },
  "45": {
-  "mm": 121900,
-  "mm_link": "https://m-market.kg/product/iphone-17-pro-max-256gb-deep-blue-esim-43/",
+  "mm": 122000,
+  "mm_link": "https://m-market.kg/product/iphone-17-pro-max-256gb-deep-blue-esim-35/",
   "name": "iPhone 17 Рrо Мах 256 gb темно-синий eSim",
   "om": 121800,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/0678b37d-3dcd-49cf-8c72-ce3f255b2de8/iphone-17-pro-max-esimesim",
@@ -2230,7 +2230,7 @@
   "sale": 121818
  },
  "46": {
-  "mm": 143300,
+  "mm": 145800,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-512gb-oranzhevyi-esim-2/",
   "name": "iPhone 17 Рrо Мах 512 gb оранжевый eSim",
   "om": 149000,
@@ -2240,7 +2240,7 @@
   "sale": 139084
  },
  "47": {
-  "mm": 145690,
+  "mm": 124290,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-512gb-serebristyi-esim-1/",
   "name": "iPhone 17 Рrо Мах 512 gb серебристый eSim",
   "om": 144900,
@@ -2250,8 +2250,8 @@
   "sale": 139084
  },
  "48": {
-  "mm": 141000,
-  "mm_link": "https://m-market.kg/product/iphone-17-pro-max-512gb-sinii-esim-2/",
+  "mm": 142400,
+  "mm_link": "https://m-market.kg/product/iphone-17-pro-max-512gb-deep-blue-esim-34/",
   "name": "iPhone 17 Pro Мах 512 gb темно-синий eSim",
   "om": 142800,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/edf173f4-7801-4f5e-8d4c-5a794c1ce41f/iphone-17-pro-max-esimesim",
@@ -2263,14 +2263,14 @@
   "mm": 185900,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-cosmic-orange-1tb-esim-esim/",
   "name": "iPhone 17 Pro Max 1 ТБ оранжевый eSim",
-  "om": 169000,
-  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/eb34d33c-b649-4794-8afd-bdf7ebda326f/iphone-17-pro-max-esim-esim-1tb-cosmic-orange",
+  "om": 156450,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/dc600d1e-36b8-41f4-b258-3ffaa06bfd79/iphone-17-pro-max-esimesim",
   "ostore": null,
   "ostore_link": "",
   "sale": 160186
  },
  "50": {
-  "mm": 156800,
+  "mm": 145800,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-1tb-serebristyi-esim-1/",
   "name": "iPhone 17 Pro Max 1 ТБ серебристый eSim",
   "om": 173000,
@@ -2280,8 +2280,8 @@
   "sale": 160186
  },
  "51": {
-  "mm": 151250,
-  "mm_link": "https://m-market.kg/product/iphone-17-pro-max-1tb-sinii-esim-2/",
+  "mm": 170016,
+  "mm_link": "https://m-market.kg/product/iphone-17-pro-max-1tb-esim-sinii/",
   "name": "iPhone 17 Pro Max 1 ТБ темно-синий eSim",
   "om": 173000,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/5fabf33c-392e-46f0-8fc1-bcce0a978e2e/iphone-17-pro-max-1tb-sinij-esim",
@@ -2290,7 +2290,7 @@
   "sale": 160186
  },
  "52": {
-  "mm": 181250,
+  "mm": 195750,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-2tb-oranzhevyi-esim-2/",
   "name": "iPhone 17 Pro Max 2 ТБ оранжевый eSim",
   "om": 203000,
@@ -2300,7 +2300,7 @@
   "sale": 193758
  },
  "53": {
-  "mm": 181250,
+  "mm": 195750,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-2tb-serebristyi-esim/",
   "name": "iPhone 17 Pro Max 2 ТБ серебристый eSim",
   "om": 189900,
@@ -2324,7 +2324,7 @@
   "mm_link": "https://m-market.kg/product/google-fitbit-air-berry-1/",
   "name": "Google Fitbit Air черный",
   "om": 11980,
-  "om_link": "https://market.o.kg/ru/bishkek/gadzhety/фитнес-браслеты-7055/product/7d0f3101-a2cb-4cbf-a2ca-197fe97711eb/fitnes-braslet-google-fitbit-air-chernyj",
+  "om_link": "https://market.o.kg/ru/bishkek/bytovaja-tehnika/krupnaja-bytovaja-tehnika/product/0c9ea74a-91f4-4911-83b4-8737abb19007/fitnes-braslet-google-fitbit-air-chernyj",
   "ostore": null,
   "ostore_link": "",
   "sale": 14256
@@ -2350,11 +2350,11 @@
   "sale": 14256
  },
  "54": {
-  "mm": 184510,
+  "mm": 166410,
   "mm_link": "https://m-market.kg/product/iphone-17-pro-max-2tb-sinii-esim-2/",
   "name": "iPhone 17 Pro Max 2 ТБ темно-синий eSim",
-  "om": 203000,
-  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/8353e3c3-6cf1-46a8-859b-2826125878dc/iphone-17-pro-max-2tb-sinij-esim",
+  "om": 174300,
+  "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/686b274a-9f92-4d31-a3c9-478d24255b17/iphone-17-pro-max-esimesim",
   "ostore": null,
   "ostore_link": "",
   "sale": 193758
@@ -2520,8 +2520,8 @@
   "sale": 75838
  },
  "594": {
-  "mm": 78705,
-  "mm_link": "https://m-market.kg/product/televizor-lg-65nu900b6a-65/",
+  "mm": 69550,
+  "mm_link": "https://m-market.kg/product/televizor-lg-65nu900b6a/",
   "name": "LG 65NU900B6A",
   "om": null,
   "om_link": "",
@@ -2588,6 +2588,26 @@
   "ostore": null,
   "ostore_link": "",
   "sale": 158268
+ },
+ "601": {
+  "mm": 131550,
+  "mm_link": "https://m-market.kg/product/televizor-lg-75qned83b/",
+  "name": "LG 75QNED83B",
+  "om": null,
+  "om_link": "",
+  "ostore": null,
+  "ostore_link": "",
+  "sale": 138582
+ },
+ "602": {
+  "mm": 134250,
+  "mm_link": "https://m-market.kg/product/televizor-lg-85nu900b6a/",
+  "name": "LG 85NU900B6A",
+  "om": null,
+  "om_link": "",
+  "ostore": null,
+  "ostore_link": "",
+  "sale": 152222
  },
  "603": {
   "mm": 435950,
@@ -2690,8 +2710,8 @@
   "sale": 76745
  },
  "613": {
-  "mm": 98381,
-  "mm_link": "https://m-market.kg/product/televizor-samsung-qe65q8f-65/",
+  "mm": 92250,
+  "mm_link": "https://m-market.kg/product/televizor-samsung-qe65q8f/",
   "name": "Samsung QE65Q8F",
   "om": null,
   "om_link": "",
@@ -2700,8 +2720,8 @@
   "sale": 95304
  },
  "614": {
-  "mm": 101661,
-  "mm_link": "https://m-market.kg/product/televizor-samsung-qe65m80h-65/",
+  "mm": 94550,
+  "mm_link": "https://m-market.kg/product/televizor-samsung-qe65m80h/",
   "name": "Samsung QE65M80H",
   "om": null,
   "om_link": "",
@@ -2760,7 +2780,7 @@
   "sale": 171547
  },
  "62": {
-  "mm": 155800,
+  "mm": 163350,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-512-gb-nanosimesim-goluboi-3/",
   "name": "iPhone 18 Pro 512 gb голубой",
   "om": null,
@@ -2870,8 +2890,8 @@
   "sale": 56681
  },
  "630": {
-  "mm": 54790,
-  "mm_link": "https://m-market.kg/product/televizor-tcl-55c6k-494/",
+  "mm": 58250,
+  "mm_link": "https://m-market.kg/product/televizor-tcl-55c6k-495/",
   "name": "TCL 55C6K",
   "om": null,
   "om_link": "",
@@ -2930,8 +2950,8 @@
   "sale": 63202
  },
  "636": {
-  "mm": 69950,
-  "mm_link": "https://m-market.kg/product/televizory-tcl-65c6k/",
+  "mm": 68950,
+  "mm_link": "https://m-market.kg/product/televizor-tcl-65c6k-390/",
   "name": "TCL 65C6K",
   "om": null,
   "om_link": "",
@@ -3350,7 +3370,7 @@
   "sale": 71940
  },
  "71": {
-  "mm": 141300,
+  "mm": 150570,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-256-gb-nanosimesim-chernyi-3/",
   "name": "iPhone 18 Pro Max 256 gb черный",
   "om": 162000,
@@ -3380,7 +3400,7 @@
   "sale": 155390
  },
  "74": {
-  "mm": 142300,
+  "mm": 150570,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-256-gb-nanosimesim-goluboi-2/",
   "name": "iPhone 18 Pro Max 256 gb голубой",
   "om": null,
@@ -3390,7 +3410,7 @@
   "sale": 155390
  },
  "75": {
-  "mm": 170000,
+  "mm": 177430,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-512-gb-nanosimesim-chernyi-3/",
   "name": "iPhone 18 Pro Max 512 gb черный",
   "om": 185000,
@@ -3410,7 +3430,7 @@
   "sale": 184166
  },
  "77": {
-  "mm": 170000,
+  "mm": 177430,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-512-gb-nanosimesim-serebristyi-3/",
   "name": "iPhone 18 Pro Max 512 gb серебристый",
   "om": 185000,
@@ -3420,7 +3440,7 @@
   "sale": 178411
  },
  "78": {
-  "mm": 171000,
+  "mm": 177430,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-512-gb-nanosimesim-goluboi-2/",
   "name": "iPhone 18 Pro Max 512 gb голубой",
   "om": null,
@@ -3430,7 +3450,7 @@
   "sale": 178411
  },
  "79": {
-  "mm": 219200,
+  "mm": 227880,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-1-tb-nanosimesim-chernyi-3/",
   "name": "iPhone 18 Pro Max 1 ТБ черный",
   "om": 235000,
@@ -3438,16 +3458,6 @@
   "ostore": null,
   "ostore_link": "",
   "sale": 226371
- },
- "8": {
-  "mm": 95645,
-  "mm_link": "https://m-market.kg/product/smartfon-apple-iphone-16-256-gb-belyi/",
-  "name": "iPhone 16 256 гб белый",
-  "om": null,
-  "om_link": "",
-  "ostore": null,
-  "ostore_link": "",
-  "sale": 81532
  },
  "80": {
   "mm": 239300,
@@ -3460,8 +3470,8 @@
   "sale": 230208
  },
  "81": {
-  "mm": 189700,
-  "mm_link": "https://m-market.kg/product/iphone-18-pro-max-1-tb-nanosimesim-serebristyi-1/",
+  "mm": 227880,
+  "mm_link": "https://m-market.kg/product/iphone-18-pro-max-1-tb-nanosimesim-serebristyi-3/",
   "name": "iPhone 18 Pro Max 1 ТБ серебристый",
   "om": 235000,
   "om_link": "https://market.o.kg/ru/bishkek/elektronika/smartfony/product/a35c37eb-52d6-4976-91d7-c98b4f890f83/iphone-18-pro-max-silver-1tb-nanosim-esim",
@@ -3470,7 +3480,7 @@
   "sale": 226371
  },
  "82": {
-  "mm": 220300,
+  "mm": 227880,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-max-1-tb-nanosimesim-goluboi-3/",
   "name": "iPhone 18 Pro Max 1 ТБ голубой",
   "om": null,
@@ -3530,7 +3540,7 @@
   "sale": 126614
  },
  "91": {
-  "mm": 145900,
+  "mm": 154530,
   "mm_link": "https://m-market.kg/product/iphone-18-pro-512-gb-esimesim-chernyi/",
   "name": "iPhone 18 Pro 512 gb черный eSim",
   "om": 162000,

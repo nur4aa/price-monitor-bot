@@ -1411,7 +1411,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 512 · Burgundy",
    "post": 351,
-   "price": 1550
+   "price": 1540
   },
   "электронная esim + esim iphone 18 pro 512 glacier": {
    "avail": true,
@@ -1451,7 +1451,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Black",
    "post": 351,
-   "price": 1450
+   "price": 1445
   },
   "электронная esim + esim iphone 18 pro max 256 burgundy": {
    "avail": true,
@@ -1459,7 +1459,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Burgundy",
    "post": 351,
-   "price": 1430
+   "price": 1420
   },
   "электронная esim + esim iphone 18 pro max 256 glacier": {
    "avail": true,
@@ -1475,7 +1475,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Silver",
    "post": 351,
-   "price": 1450
+   "price": 1445
   },
   "электронная esim + esim iphone 18 pro max 512 black": {
    "avail": true,
@@ -1491,7 +1491,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 512 · Burgundy",
    "post": 351,
-   "price": 1700
+   "price": 1680
   },
   "электронная esim + esim iphone 18 pro max 512 glacier": {
    "avail": true,
@@ -1584,7 +1584,7 @@
    "cur": "$",
    "name": "18 PM 1tb Burgundy",
    "post": 447,
-   "price": 2330
+   "price": 2300
   },
   "18 pm 1tb glacier": {
    "avail": true,
@@ -1656,7 +1656,7 @@
    "cur": "$",
    "name": "18 PM 512GB Black",
    "post": 447,
-   "price": 1770
+   "price": 1740
   },
   "18 pm 512gb burgundy": {
    "avail": true,
@@ -1672,7 +1672,7 @@
    "cur": "$",
    "name": "18 PM 512GB Glacier",
    "post": 447,
-   "price": 1780
+   "price": 1770
   },
   "18 pm 512gb silver": {
    "avail": true,
@@ -1680,7 +1680,7 @@
    "cur": "$",
    "name": "18 PM 512GB Silver",
    "post": 447,
-   "price": 1770
+   "price": 1760
   },
   "18 pro 1tb burgundy": {
    "avail": true,
@@ -1752,7 +1752,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Burgundy",
    "post": 447,
-   "price": 1550
+   "price": 1540
   },
   "18 pro 512gb e sim glacier": {
    "avail": true,
@@ -1808,7 +1808,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Black",
    "post": 447,
-   "price": 1450
+   "price": 1445
   },
   "18 pro max 256gb e sim burgundy": {
    "avail": true,
@@ -1816,7 +1816,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Burgundy",
    "post": 447,
-   "price": 1430
+   "price": 1420
   },
   "18 pro max 256gb e sim glacier": {
    "avail": true,
@@ -1832,7 +1832,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Silver",
    "post": 447,
-   "price": 1450
+   "price": 1445
   },
   "18 pro max 512gb e sim black": {
    "avail": true,
@@ -1848,7 +1848,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Burgundy",
    "post": 447,
-   "price": 1690
+   "price": 1680
   },
   "18 pro max 512gb e sim glacier": {
    "avail": true,
@@ -2072,7 +2072,7 @@
    "cur": "$",
    "name": "Duo 1TB",
    "post": 447,
-   "price": 3400
+   "price": 3300
   },
   "duo 256gb": {
    "avail": true,
@@ -2080,7 +2080,15 @@
    "cur": "$",
    "name": "Duo 256gb",
    "post": 447,
-   "price": 2400
+   "price": 2350
+  },
+  "duo 2tb": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Duo 2TB",
+   "post": 447,
+   "price": 3950
   },
   "duo 512gb": {
    "avail": true,
@@ -2088,7 +2096,7 @@
    "cur": "$",
    "name": "Duo 512gb",
    "post": 447,
-   "price": 2700
+   "price": 2680
   },
   "forerunner 970 / 47m 🖤": {
    "avail": true,
