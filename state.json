@@ -2330,6 +2330,22 @@
    "post": 441,
    "price": 1450
   },
+  "iphone 16e 128 gb sim": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "iPhone 16e 128 gb sim",
+   "post": 444,
+   "price": 565
+  },
+  "iphone 16e 256gb sim": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "iPhone 16e 256gb sim",
+   "post": 444,
+   "price": 675
+  },
   "iphone 17 256gb актив": {
    "avail": true,
    "cat": "iPhone",
