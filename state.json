@@ -136,35 +136,27 @@
    "post": 339,
    "price": 610
   },
-  "galaxy s25 ultra 256gb 2sim black": {
+  "galaxy s25 / 256": {
    "avail": true,
    "cat": "Samsung",
    "cur": "$",
-   "name": "Galaxy S25 Ultra 256gb (2sim) · Black",
+   "name": "Galaxy S25 / 256",
+   "post": 327,
+   "price": 660
+  },
+  "galaxy s25 ultra 256gb 2sim все цвета": {
+   "avail": true,
+   "cat": "Samsung",
+   "cur": "$",
+   "name": "Galaxy S25 Ultra 256gb (2sim) · Все цвета",
    "post": 327,
    "price": 820
   },
-  "galaxy s25 ultra 256gb 2sim gray": {
+  "galaxy s25 ultra 512gb 2sim все цвета": {
    "avail": true,
    "cat": "Samsung",
    "cur": "$",
-   "name": "Galaxy S25 Ultra 256gb (2sim) · Gray",
-   "post": 327,
-   "price": 820
-  },
-  "galaxy s25 ultra 512gb 2sim black": {
-   "avail": true,
-   "cat": "Samsung",
-   "cur": "$",
-   "name": "Galaxy S25 Ultra 512gb (2sim) · Black",
-   "post": 327,
-   "price": 910
-  },
-  "galaxy s25 ultra 512gb 2sim gray": {
-   "avail": true,
-   "cat": "Samsung",
-   "cur": "$",
-   "name": "Galaxy S25 Ultra 512gb (2sim) · Gray",
+   "name": "Galaxy S25 Ultra 512gb (2sim) · Все цвета",
    "post": 327,
    "price": 910
   },
@@ -174,7 +166,7 @@
    "cur": "$",
    "name": "Galaxy S26 Ultra 256gb (2sim) · Все цвета",
    "post": 327,
-   "price": 950
+   "price": 960
   },
   "galaxy s26 ultra 512gb 2sim все цвета": {
    "avail": true,
@@ -184,19 +176,19 @@
    "post": 327,
    "price": 1120
   },
-  "galaxy z fold 8 ultra 256 gb": {
+  "galaxy z fold 8 ultra 2sim 256 gb": {
    "avail": true,
    "cat": "Samsung",
    "cur": "$",
-   "name": "Galaxy Z Fold 8 Ultra · 256 gb",
+   "name": "Galaxy Z Fold 8 Ultra (2sim) · 256 gb",
    "post": 327,
    "price": 1450
   },
-  "galaxy z fold 8 ultra 512 gb": {
+  "galaxy z fold 8 ultra 2sim 512 gb": {
    "avail": true,
    "cat": "Samsung",
    "cur": "$",
-   "name": "Galaxy Z Fold 8 Ultra · 512 gb",
+   "name": "Galaxy Z Fold 8 Ultra (2sim) · 512 gb",
    "post": 327,
    "price": 1680
   },
@@ -958,7 +950,7 @@
    "cur": "$",
    "name": "SAMSUNG · Galaxy A57 / 256gb · Все цвета",
    "post": 327,
-   "price": 425
+   "price": 435
   },
   "sony playstation ps 5 portal": {
    "avail": true,
@@ -1363,7 +1355,47 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 17Pro Max 256 sim",
    "post": 351,
-   "price": 1350
+   "price": 1340
+  },
+  "электронная esim + esim 18 pro 256": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256",
+   "post": 351,
+   "price": 1300
+  },
+  "электронная esim + esim 18 pro 512": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512",
+   "post": 351,
+   "price": 1530
+  },
+  "электронная esim + esim 18 pro max 1tb": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 1TB",
+   "post": 351,
+   "price": 2120
+  },
+  "электронная esim + esim 18 pro max 256": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 256",
+   "post": 351,
+   "price": 1395
+  },
+  "электронная esim + esim 18 pro max 512": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 512",
+   "post": 351,
+   "price": 1640
   },
   "электронная esim + esim iphone 17 256 sim цвета": {
    "avail": true,
@@ -1372,102 +1404,6 @@
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 17 256 SiM Цвета",
    "post": 351,
    "price": 870
-  },
-  "электронная esim + esim iphone 18 pro 256": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 256",
-   "post": 351,
-   "price": 1300
-  },
-  "электронная esim + esim iphone 18 pro 512": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro 512",
-   "post": 351,
-   "price": 1540
-  },
-  "электронная esim + esim iphone 18 pro max 1tb black": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 1TB · Black",
-   "post": 351,
-   "price": 2160
-  },
-  "электронная esim + esim iphone 18 pro max 1tb burgundy": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 1TB · Burgundy",
-   "post": 351,
-   "price": 2160
-  },
-  "электронная esim + esim iphone 18 pro max 256 black": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Black",
-   "post": 351,
-   "price": 1445
-  },
-  "электронная esim + esim iphone 18 pro max 256 burgundy": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Burgundy",
-   "post": 351,
-   "price": 1420
-  },
-  "электронная esim + esim iphone 18 pro max 256 glacier": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Glacier",
-   "post": 351,
-   "price": 1460
-  },
-  "электронная esim + esim iphone 18 pro max 256 silver": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 256 · Silver",
-   "post": 351,
-   "price": 1445
-  },
-  "электронная esim + esim iphone 18 pro max 512 black": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 512 · Black",
-   "post": 351,
-   "price": 1690
-  },
-  "электронная esim + esim iphone 18 pro max 512 burgundy": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 512 · Burgundy",
-   "post": 351,
-   "price": 1680
-  },
-  "электронная esim + esim iphone 18 pro max 512 glacier": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 512 · Glacier",
-   "post": 351,
-   "price": 1690
-  },
-  "электронная esim + esim iphone 18 pro max 512 silver": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · iPhone 18 Pro Max 512 · Silver",
-   "post": 351,
-   "price": 1690
   }
  },
  "_meta": {
@@ -1497,14 +1433,6 @@
    "name": "17 pro 512gb 🤍",
    "post": 444,
    "price": 1360
-  },
-  "17 pro 512gb 🧡": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "17 pro 512gb 🧡",
-   "post": 444,
-   "price": 1290
   },
   "17 pro max 512gb 💙": {
    "avail": true,
@@ -1536,7 +1464,7 @@
    "cur": "$",
    "name": "18 PM 1tb black",
    "post": 447,
-   "price": 2290
+   "price": 2280
   },
   "18 pm 1tb burgundy": {
    "avail": true,
@@ -1544,7 +1472,7 @@
    "cur": "$",
    "name": "18 PM 1tb Burgundy",
    "post": 447,
-   "price": 2300
+   "price": 2280
   },
   "18 pm 1tb glacier": {
    "avail": true,
@@ -1552,7 +1480,7 @@
    "cur": "$",
    "name": "18 PM 1tb Glacier",
    "post": 447,
-   "price": 2300
+   "price": 2280
   },
   "18 pm 1tb silver": {
    "avail": true,
@@ -1592,7 +1520,7 @@
    "cur": "$",
    "name": "18 PM 256GB Silver",
    "post": 447,
-   "price": 1495
+   "price": 1490
   },
   "18 pm 2tb black": {
    "avail": true,
@@ -1600,7 +1528,7 @@
    "cur": "$",
    "name": "18 PM 2TB · Black",
    "post": 447,
-   "price": 2850
+   "price": 2800
   },
   "18 pm 2tb glacier": {
    "avail": true,
@@ -1608,7 +1536,7 @@
    "cur": "$",
    "name": "18 PM 2TB · Glacier",
    "post": 447,
-   "price": 2850
+   "price": 2800
   },
   "18 pm 512gb black": {
    "avail": true,
@@ -1624,7 +1552,7 @@
    "cur": "$",
    "name": "18 PM 512GB Burgundy",
    "post": 447,
-   "price": 1790
+   "price": 1780
   },
   "18 pm 512gb burgundy актив": {
    "avail": true,
@@ -1632,7 +1560,7 @@
    "cur": "$",
    "name": "18 pm 512gb burgundy актив",
    "post": 447,
-   "price": 1770
+   "price": 1760
   },
   "18 pm 512gb glacier": {
    "avail": true,
@@ -1640,7 +1568,7 @@
    "cur": "$",
    "name": "18 PM 512GB Glacier",
    "post": 447,
-   "price": 1770
+   "price": 1780
   },
   "18 pm 512gb silver": {
    "avail": true,
@@ -1648,7 +1576,7 @@
    "cur": "$",
    "name": "18 PM 512GB Silver",
    "post": 447,
-   "price": 1750
+   "price": 1745
   },
   "18 pro 1tb burgundy": {
    "avail": true,
@@ -1712,7 +1640,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Black",
    "post": 447,
-   "price": 1540
+   "price": 1530
   },
   "18 pro 512gb e sim burgundy": {
    "avail": true,
@@ -1720,7 +1648,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Burgundy",
    "post": 447,
-   "price": 1540
+   "price": 1530
   },
   "18 pro 512gb e sim glacier": {
    "avail": true,
@@ -1728,7 +1656,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Glacier",
    "post": 447,
-   "price": 1540
+   "price": 1530
   },
   "18 pro 512gb e sim silver": {
    "avail": true,
@@ -1736,7 +1664,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Silver",
    "post": 447,
-   "price": 1540
+   "price": 1530
   },
   "18 pro 512gb glacier": {
    "avail": true,
@@ -1760,7 +1688,7 @@
    "cur": "$",
    "name": "18 pro max 1tb e-sim · Burgundy",
    "post": 447,
-   "price": 2150
+   "price": 2120
   },
   "18 pro max 1tb e sim glacier": {
    "avail": true,
@@ -1768,7 +1696,15 @@
    "cur": "$",
    "name": "18 pro max 1tb e-sim · Glacier",
    "post": 447,
-   "price": 2150
+   "price": 2120
+  },
+  "18 pro max 2 tb e sim burgundy": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "18 pro max 2 tb e sim · Burgundy",
+   "post": 447,
+   "price": 2870
   },
   "18 pro max 256gb e sim black": {
    "avail": true,
@@ -1776,7 +1712,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Black",
    "post": 447,
-   "price": 1440
+   "price": 1390
   },
   "18 pro max 256gb e sim burgundy": {
    "avail": true,
@@ -1784,7 +1720,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Burgundy",
    "post": 447,
-   "price": 1400
+   "price": 1395
   },
   "18 pro max 256gb e sim glacier": {
    "avail": true,
@@ -1792,7 +1728,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Glacier",
    "post": 447,
-   "price": 1450
+   "price": 1390
   },
   "18 pro max 256gb e sim silver": {
    "avail": true,
@@ -1800,7 +1736,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Silver",
    "post": 447,
-   "price": 1430
+   "price": 1390
   },
   "18 pro max 512gb e sim black": {
    "avail": true,
@@ -1808,7 +1744,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Black",
    "post": 447,
-   "price": 1670
+   "price": 1640
   },
   "18 pro max 512gb e sim burgundy": {
    "avail": true,
@@ -1816,7 +1752,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Burgundy",
    "post": 447,
-   "price": 1670
+   "price": 1640
   },
   "18 pro max 512gb e sim glacier": {
    "avail": true,
@@ -1824,7 +1760,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Glacier",
    "post": 447,
-   "price": 1680
+   "price": 1640
   },
   "18 pro max 512gb e sim silver": {
    "avail": true,
@@ -1832,7 +1768,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · silver",
    "post": 447,
-   "price": 1680
+   "price": 1640
   },
   "airpods 4": {
    "avail": true,
@@ -2049,14 +1985,6 @@
    "name": "Duo 256gb",
    "post": 447,
    "price": 2350
-  },
-  "duo 2tb": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "Duo 2TB",
-   "post": 447,
-   "price": 3850
   },
   "duo 512gb": {
    "avail": true,
@@ -2904,7 +2832,7 @@
    "cur": "$",
    "name": "Samsung galaxy A- серия · Galaxy A57 8/256gb · все цвета",
    "post": 443,
-   "price": 425
+   "price": 435
   },
   "samsung galaxy s серия galaxy fold 8 ultra сим +е сим 256gb": {
    "avail": true,
@@ -2936,7 +2864,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy Fold 8 сим + е сим · 512gb",
    "post": 443,
-   "price": 1450
+   "price": 1440
   },
   "samsung galaxy s серия galaxy s25 ultra 256gb black": {
    "avail": true,
@@ -3025,30 +2953,6 @@
    "name": "Se3. 44mm starlight",
    "post": 438,
    "price": 275
-  },
-  "sony playstation ps 5 portal": {
-   "avail": true,
-   "cat": "Игровые приставки",
-   "cur": "сом",
-   "name": "Sony PlayStation · PS 5 Portal",
-   "post": 431,
-   "price": 23900
-  },
-  "sony playstation ps 5 pro 2 tb": {
-   "avail": true,
-   "cat": "Игровые приставки",
-   "cur": "сом",
-   "name": "Sony PlayStation · PS 5 PRO 2 TB",
-   "post": 431,
-   "price": 102900
-  },
-  "sony playstation ps 5 slim 1 tb disc": {
-   "avail": true,
-   "cat": "Игровые приставки",
-   "cur": "сом",
-   "name": "Sony PlayStation · PS 5 Slim 1 TB Disc",
-   "post": 431,
-   "price": 61900
   },
   "sony wh 1000xm6": {
    "avail": true,
@@ -3295,7 +3199,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Burgundy",
    "post": 447,
-   "price": 1410
+   "price": 1400
   },
   "физическая сим + е сим 18 pro 256gb glacier": {
    "avail": true,
