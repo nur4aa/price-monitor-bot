@@ -4,33 +4,33 @@
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "17 Pro 256 e sim",
+   "name": "17 Pro 256 E sim",
    "post": 351,
    "price": 1140
-  },
-  "17 pro 512 e sim": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "17 Pro 512 e sim",
-   "post": 351,
-   "price": 1340
   },
   "17 pro max 256 e sim": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "17 Pro Max 256 e sim",
+   "name": "17 Pro Max 256 E sim",
    "post": 351,
-   "price": 1220
+   "price": 1190
   },
   "17 pro max 512 e sim": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "17 Pro Max 512 e sim",
+   "name": "17 Pro Max 512 E sim",
    "post": 351,
-   "price": 1440
+   "price": 1430
+  },
+  "17 pro max 512 e sim #2": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "17 Pro Max 512 E sim",
+   "post": 351,
+   "price": 1390
   },
   "17pro max 256 sim": {
    "avail": true,
@@ -38,7 +38,7 @@
    "cur": "$",
    "name": "17Pro Max 256 sim",
    "post": 351,
-   "price": 1340
+   "price": 1310
   },
   "airpods 4": {
    "avail": true,
@@ -1159,6 +1159,94 @@
    "name": "Микрофонные системы DJI · DJI Mic Mini 2 Dual (Подключение Камера+Тел)",
    "post": 333,
    "price": 9000
+  },
+  "обычная 1 sim + esim 18 pro 256": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro 256",
+   "post": 351,
+   "price": 1395
+  },
+  "обычная 1 sim + esim 18 pro 512": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro 512",
+   "post": 351,
+   "price": 1630
+  },
+  "обычная 1 sim + esim 18 pro max 1tb": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 1TB",
+   "post": 351,
+   "price": 2280
+  },
+  "обычная 1 sim + esim 18 pro max 256 black": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Black",
+   "post": 351,
+   "price": 1490
+  },
+  "обычная 1 sim + esim 18 pro max 256 burgundy": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Burgundy",
+   "post": 351,
+   "price": 1540
+  },
+  "обычная 1 sim + esim 18 pro max 256 glacier": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Glacier",
+   "post": 351,
+   "price": 1540
+  },
+  "обычная 1 sim + esim 18 pro max 256 silver": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Silver",
+   "post": 351,
+   "price": 1490
+  },
+  "обычная 1 sim + esim 18 pro max 512 black": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Black",
+   "post": 351,
+   "price": 1730
+  },
+  "обычная 1 sim + esim 18 pro max 512 burgundy": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Burgundy",
+   "post": 351,
+   "price": 1770
+  },
+  "обычная 1 sim + esim 18 pro max 512 glacier": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Glacier",
+   "post": 351,
+   "price": 1780
+  },
+  "обычная 1 sim + esim 18 pro max 512 silver": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Silver",
+   "post": 351,
+   "price": 1745
   },
   "официально растаможенный и зарегистрированый iphone 17 pro 256 1 sim не актив": {
    "avail": true,
