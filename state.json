@@ -696,14 +696,6 @@
    "post": 332,
    "price": 37100
   },
-  "ps 5 dual sense джойстик": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Dual Sense Джойстик",
-   "post": 340,
-   "price": 5800
-  },
   "ps 5 station зарядка": {
    "avail": true,
    "cat": "Sony PlayStation 5 / 5 Pro",
@@ -1008,6 +1000,22 @@
    "post": 327,
    "price": 435
   },
+  "sony playstation gta6 джойстик": {
+   "avail": true,
+   "cat": "Sony PlayStation 5 / 5 Pro",
+   "cur": "сом",
+   "name": "Sony PlayStation · GTA6 Джойстик",
+   "post": 340,
+   "price": 10900
+  },
+  "sony playstation ps 5 dual sense джойстик": {
+   "avail": true,
+   "cat": "Sony PlayStation 5 / 5 Pro",
+   "cur": "сом",
+   "name": "Sony PlayStation · PS 5 Dual Sense · Джойстик",
+   "post": 340,
+   "price": 5800
+  },
   "sony playstation ps 5 portal": {
    "avail": true,
    "cat": "Sony PlayStation 5 / 5 Pro",
@@ -1030,7 +1038,7 @@
    "cur": "сом",
    "name": "Sony PlayStation · PS 5 Slim 1 TB Disc",
    "post": 340,
-   "price": 69900
+   "price": 72900
   },
   "sony wh 1000xm6": {
    "avail": true,
@@ -1560,7 +1568,7 @@
    "cur": "$",
    "name": "18 PM 1tb black",
    "post": 447,
-   "price": 2280
+   "price": 2250
   },
   "18 pm 1tb burgundy": {
    "avail": true,
@@ -1568,7 +1576,7 @@
    "cur": "$",
    "name": "18 PM 1tb Burgundy",
    "post": 447,
-   "price": 2280
+   "price": 2250
   },
   "18 pm 1tb glacier": {
    "avail": true,
@@ -1576,7 +1584,7 @@
    "cur": "$",
    "name": "18 PM 1tb Glacier",
    "post": 447,
-   "price": 2280
+   "price": 2250
   },
   "18 pm 1tb silver": {
    "avail": true,
@@ -1584,7 +1592,7 @@
    "cur": "$",
    "name": "18 PM 1tb silver",
    "post": 447,
-   "price": 2280
+   "price": 2250
   },
   "18 pm 256gb black": {
    "avail": true,
@@ -1600,7 +1608,7 @@
    "cur": "$",
    "name": "18 PM 256GB Burgundy",
    "post": 447,
-   "price": 1540
+   "price": 1515
   },
   "18 pm 256gb glacier": {
    "avail": true,
@@ -1608,7 +1616,7 @@
    "cur": "$",
    "name": "18 PM 256GB Glacier",
    "post": 447,
-   "price": 1540
+   "price": 1515
   },
   "18 pm 256gb silver": {
    "avail": true,
@@ -1624,7 +1632,7 @@
    "cur": "$",
    "name": "18 PM 2TB · Black",
    "post": 447,
-   "price": 2800
+   "price": 2750
   },
   "18 pm 2tb glacier": {
    "avail": true,
@@ -1632,7 +1640,7 @@
    "cur": "$",
    "name": "18 PM 2TB · Glacier",
    "post": 447,
-   "price": 2800
+   "price": 2750
   },
   "18 pm 512gb black": {
    "avail": true,
@@ -1640,21 +1648,13 @@
    "cur": "$",
    "name": "18 PM 512GB Black",
    "post": 447,
-   "price": 1730
+   "price": 1710
   },
   "18 pm 512gb burgundy": {
    "avail": true,
    "cat": "iPhone 18",
    "cur": "$",
    "name": "18 PM 512GB Burgundy",
-   "post": 447,
-   "price": 1770
-  },
-  "18 pm 512gb burgundy актив": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 pm 512gb burgundy актив",
    "post": 447,
    "price": 1750
   },
@@ -1664,7 +1664,7 @@
    "cur": "$",
    "name": "18 PM 512GB Glacier",
    "post": 447,
-   "price": 1780
+   "price": 1750
   },
   "18 pm 512gb silver": {
    "avail": true,
@@ -1672,9 +1672,17 @@
    "cur": "$",
    "name": "18 PM 512GB Silver",
    "post": 447,
-   "price": 1745
+   "price": 1750
   },
   "18 pro 1tb burgundy": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "18 pro 1tb burgundy",
+   "post": 447,
+   "price": 1900
+  },
+  "18 pro 1tb burgundy #2": {
    "avail": true,
    "cat": "iPhone 18",
    "cur": "$",
@@ -1688,7 +1696,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Black",
    "post": 447,
-   "price": 1295
+   "price": 1300
   },
   "18 pro 256gb e sim burgundy": {
    "avail": true,
@@ -1696,7 +1704,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Burgundy",
    "post": 447,
-   "price": 1295
+   "price": 1310
   },
   "18 pro 256gb e sim glacier": {
    "avail": true,
@@ -1784,7 +1792,7 @@
    "cur": "$",
    "name": "18 pro max 1tb e-sim · Burgundy",
    "post": 447,
-   "price": 2100
+   "price": 2090
   },
   "18 pro max 1tb e sim glacier": {
    "avail": true,
@@ -1792,7 +1800,7 @@
    "cur": "$",
    "name": "18 pro max 1tb e-sim · Glacier",
    "post": 447,
-   "price": 2100
+   "price": 2090
   },
   "18 pro max 2 tb e sim burgundy": {
    "avail": true,
@@ -1800,7 +1808,7 @@
    "cur": "$",
    "name": "18 pro max 2 tb e sim · Burgundy",
    "post": 447,
-   "price": 2850
+   "price": 2800
   },
   "18 pro max 256gb e sim black": {
    "avail": true,
@@ -1808,7 +1816,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Black",
    "post": 447,
-   "price": 1380
+   "price": 1390
   },
   "18 pro max 256gb e sim burgundy": {
    "avail": true,
@@ -1824,7 +1832,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Glacier",
    "post": 447,
-   "price": 1380
+   "price": 1370
   },
   "18 pro max 256gb e sim silver": {
    "avail": true,
@@ -1832,7 +1840,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Silver",
    "post": 447,
-   "price": 1380
+   "price": 1370
   },
   "18 pro max 512gb e sim black": {
    "avail": true,
@@ -1840,7 +1848,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Black",
    "post": 447,
-   "price": 1630
+   "price": 1620
   },
   "18 pro max 512gb e sim burgundy": {
    "avail": true,
@@ -1848,7 +1856,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Burgundy",
    "post": 447,
-   "price": 1630
+   "price": 1620
   },
   "18 pro max 512gb e sim glacier": {
    "avail": true,
@@ -1856,7 +1864,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Glacier",
    "post": 447,
-   "price": 1630
+   "price": 1620
   },
   "18 pro max 512gb e sim silver": {
    "avail": true,
@@ -1864,7 +1872,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · silver",
    "post": 447,
-   "price": 1630
+   "price": 1620
   },
   "airpods 4": {
    "avail": true,
@@ -1946,14 +1954,6 @@
    "post": 439,
    "price": 18000
   },
-  "airstrait утюг+ фен ceramic pink": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Airstrait утюг+ фен · ceramic pink",
-   "post": 435,
-   "price": 370
-  },
   "beats studio pro": {
    "avail": true,
    "cat": "AirPods | Beats | Sony",
@@ -1968,7 +1968,7 @@
    "cur": "$",
    "name": "Burgundy + кейс+ чехол",
    "post": 435,
-   "price": 420
+   "price": 380
   },
   "canon g7 x mark iii": {
    "avail": true,
@@ -2072,7 +2072,7 @@
    "cur": "$",
    "name": "Duo 1TB",
    "post": 447,
-   "price": 3200
+   "price": 3150
   },
   "duo 256gb": {
    "avail": true,
@@ -2080,7 +2080,7 @@
    "cur": "$",
    "name": "Duo 256gb",
    "post": 447,
-   "price": 2340
+   "price": 2290
   },
   "duo 512gb": {
    "avail": true,
@@ -2088,7 +2088,7 @@
    "cur": "$",
    "name": "Duo 512gb",
    "post": 447,
-   "price": 2640
+   "price": 2590
   },
   "forerunner 970 / 47m 🖤": {
    "avail": true,
@@ -2242,6 +2242,14 @@
    "post": 437,
    "price": 2350
   },
+  "ht03 airstrait утюг+ фен ceramic pink": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Ht03 Airstrait утюг+ фен · ceramic pink",
+   "post": 435,
+   "price": 370
+  },
   "ipad 11 128gb wifi": {
    "avail": true,
    "cat": "IPad",
@@ -2280,7 +2288,7 @@
    "cur": "$",
    "name": "ipad pro 11m5 256g wifi",
    "post": 441,
-   "price": 1130
+   "price": 1150
   },
   "ipad pro 11m5 512g wifi": {
    "avail": true,
@@ -2352,7 +2360,7 @@
    "cur": "$",
    "name": "iPhone 17 256gb сим",
    "post": 444,
-   "price": 900
+   "price": 890
   },
   "iphone 17e 256gb e sim": {
    "avail": true,
@@ -2922,13 +2930,29 @@
    "post": 437,
    "price": 890
   },
+  "samsung galaxy a серия galaxy a36 8/256gb": {
+   "avail": true,
+   "cat": "SAMSUNG",
+   "cur": "$",
+   "name": "Samsung galaxy A- серия · Galaxy A36 8/256gb",
+   "post": 443,
+   "price": 325
+  },
+  "samsung galaxy a серия galaxy a56 8/256gb": {
+   "avail": true,
+   "cat": "SAMSUNG",
+   "cur": "$",
+   "name": "Samsung galaxy A- серия · Galaxy A56 8/256gb",
+   "post": 443,
+   "price": 395
+  },
   "samsung galaxy a серия galaxy a57 8/256gb все цвета": {
    "avail": true,
    "cat": "SAMSUNG",
    "cur": "$",
    "name": "Samsung galaxy A- серия · Galaxy A57 8/256gb · все цвета",
    "post": 443,
-   "price": 435
+   "price": 440
   },
   "samsung galaxy s серия galaxy fold 8 ultra сим +е сим 256gb": {
    "avail": true,
@@ -2936,7 +2960,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy fold 8 ultra сим +е сим · 256gb",
    "post": 443,
-   "price": 1450
+   "price": 1430
   },
   "samsung galaxy s серия galaxy fold 8 ultra сим +е сим 512gb": {
    "avail": true,
@@ -2944,7 +2968,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy fold 8 ultra сим +е сим · 512gb",
    "post": 443,
-   "price": 1680
+   "price": 1650
   },
   "samsung galaxy s серия galaxy fold 8 сим + е сим 256gb": {
    "avail": true,
@@ -2952,7 +2976,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy Fold 8 сим + е сим · 256gb",
    "post": 443,
-   "price": 1330
+   "price": 1320
   },
   "samsung galaxy s серия galaxy fold 8 сим + е сим 512gb": {
    "avail": true,
@@ -2968,7 +2992,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy S25 Ultra 256gb · Black",
    "post": 443,
-   "price": 820
+   "price": 830
   },
   "samsung galaxy s серия galaxy s25 ultra 256gb gray": {
    "avail": true,
@@ -2976,7 +3000,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy S25 Ultra 256gb · Gray",
    "post": 443,
-   "price": 820
+   "price": 830
   },
   "samsung galaxy s серия galaxy s25 ultra 512gb black": {
    "avail": true,
@@ -3000,15 +3024,23 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy S25gb 256gb (2sim)",
    "post": 443,
-   "price": 660
+   "price": 650
   },
-  "samsung galaxy s серия galaxy s26 256gb": {
+  "samsung galaxy s серия galaxy s26 256gb black": {
    "avail": true,
    "cat": "SAMSUNG",
    "cur": "$",
-   "name": "SAMSUNG Galaxy S-серия · Galaxy s26 256gb",
+   "name": "SAMSUNG Galaxy S-серия · Galaxy s26 256gb · Black",
    "post": 443,
    "price": 750
+  },
+  "samsung galaxy s серия galaxy s26 256gb violet": {
+   "avail": true,
+   "cat": "SAMSUNG",
+   "cur": "$",
+   "name": "SAMSUNG Galaxy S-серия · Galaxy s26 256gb · Violet",
+   "post": 443,
+   "price": 740
   },
   "samsung galaxy s серия galaxy s26 ultra 256gb 2sim все цвета вьетнам": {
    "avail": true,
@@ -3016,7 +3048,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy S26 ultra 256gb (2sim) · Все цвета вьетнам",
    "post": 443,
-   "price": 960
+   "price": 970
   },
   "samsung galaxy s серия galaxy s26 ultra 512gb 2 sim все цвета вьетнам": {
    "avail": true,
@@ -3049,6 +3081,14 @@
    "name": "Se3. 44mm starlight",
    "post": 438,
    "price": 275
+  },
+  "sony playstation ps 5 slim 1 tb disc": {
+   "avail": true,
+   "cat": "Игровые приставки",
+   "cur": "$",
+   "name": "Sony PlayStation · PS 5 Slim 1 TB Disc",
+   "post": 431,
+   "price": 830
   },
   "sony wh 1000xm6": {
    "avail": true,
@@ -3121,6 +3161,30 @@
    "post": 384,
    "price": 200
   },
+  "обновленная версия 2026 long burgundy": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Обновленная версия 2026 · Long burgundy",
+   "post": 435,
+   "price": 550
+  },
+  "обновленная версия 2026 long burgundy #2": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Обновленная версия 2026 · Long Burgundy",
+   "post": 435,
+   "price": 600
+  },
+  "обновленная версия 2026 long ceramic pink": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Обновленная версия 2026 · Long ceramic pink",
+   "post": 435,
+   "price": 530
+  },
   "обновленная версия 2026 long ceramic pink дорожная сумка в": {
    "avail": true,
    "cat": "DYSON",
@@ -3135,7 +3199,31 @@
    "cur": "$",
    "name": "Обновленная версия 2026 · Long jasper plum",
    "post": 435,
+   "price": 530
+  },
+  "обновленная версия 2026 long jasper plum #2": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Обновленная версия 2026 · Long jasper plum",
+   "post": 435,
    "price": 600
+  },
+  "одна физ сим + esim 17 pro 256gb 💙": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "Одна физ сим + eSIM · 17 pro 256gb 💙",
+   "post": 444,
+   "price": 1200
+  },
+  "одна физ сим + esim 17 pro 256gb 🤍": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "Одна физ сим + eSIM · 17 pro 256gb 🤍",
+   "post": 444,
+   "price": 1230
   },
   "одна физ сим + esim 17 pro 256gb 🧡": {
    "avail": true,
@@ -3143,7 +3231,7 @@
    "cur": "$",
    "name": "Одна физ сим + eSIM · 17 pro 256gb 🧡",
    "post": 444,
-   "price": 1180
+   "price": 1170
   },
   "одна физ сим + esim 17 pro 512gb 🧡": {
    "avail": true,
@@ -3151,7 +3239,7 @@
    "cur": "$",
    "name": "Одна физ сим + eSIM · 17 pro 512gb 🧡",
    "post": 444,
-   "price": 1290
+   "price": 1280
   },
   "одна физ сим + esim 17 pro max 256g 🤍": {
    "avail": true,
@@ -3159,7 +3247,7 @@
    "cur": "$",
    "name": "Одна физ сим + eSIM · 17 pro max 256g 🤍",
    "post": 444,
-   "price": 1340
+   "price": 1330
   },
   "одна физ сим + esim 17 pro max 256g 🧡": {
    "avail": true,
@@ -3175,7 +3263,7 @@
    "cur": "$",
    "name": "Одна физ сим + eSIM · 17 pro max 256gb 💙",
    "post": 444,
-   "price": 1310
+   "price": 1300
   },
   "пылесос dyson sv50 pencil vac": {
    "avail": true,
@@ -3184,6 +3272,14 @@
    "name": "Пылесос DYSON · SV50 PENCIL VAC",
    "post": 435,
    "price": 530
+  },
+  "пылесос dyson v15 absolute": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Пылесос DYSON · V15 absolute",
+   "post": 435,
+   "price": 600
   },
   "пылесос dyson v16 piston animal": {
    "avail": true,
@@ -3199,7 +3295,7 @@
    "cur": "$",
    "name": "Пылесос DYSON · V16 piston submarine",
    "post": 435,
-   "price": 860
+   "price": 870
   },
   "расческа pink": {
    "avail": true,
@@ -3223,7 +3319,7 @@
    "cur": "$",
    "name": "Стайлер HS 09 co-anda2x · Long ceramic pink",
    "post": 435,
-   "price": 480
+   "price": 470
   },
   "стайлер hs 09 co anda2x long jasper plum": {
    "avail": true,
@@ -3231,15 +3327,7 @@
    "cur": "$",
    "name": "Стайлер HS 09 co-anda2x · Long jasper plum",
    "post": 435,
-   "price": 480
-  },
-  "стайлер hs 09 co anda2x long orange": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Стайлер HS 09 co-anda2x · Long orange",
-   "post": 435,
-   "price": 480
+   "price": 470
   },
   "стильный и легкий фитнес трекер который поможет держать здоровье и активность под контролем шаги пульс сон и тренировки все в одном устройстве": {
    "avail": true,
@@ -3279,7 +3367,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Black",
    "post": 447,
-   "price": 1400
+   "price": 1380
   },
   "физическая сим + е сим 18 pro 256gb burgundy": {
    "avail": true,
@@ -3287,7 +3375,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Burgundy",
    "post": 447,
-   "price": 1395
+   "price": 1380
   },
   "физическая сим + е сим 18 pro 256gb glacier": {
    "avail": true,
@@ -3295,7 +3383,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Glacier",
    "post": 447,
-   "price": 1395
+   "price": 1380
   },
   "физическая сим + е сим 18 pro 256gb silver": {
    "avail": true,
@@ -3303,7 +3391,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 pro 256Gb silver",
    "post": 447,
-   "price": 1395
+   "price": 1380
   },
   "электронные сим esim 17 pro 256g 💙": {
    "avail": true,
