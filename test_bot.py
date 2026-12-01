@@ -224,3 +224,18 @@ ch = bot.diff(old, new, {447})
 assert not ch["gone"] and not ch["new"], ch
 assert [(i["old"], i["price"]) for i in ch["down"]] == [(1500, 1480)], ch
 print("v3 переименования: OK")
+
+# ── v4: SIM-раздел действует на все блоки ниже; одиночные строки среди eSIM — тоже eSIM ──
+V4 = """18 pro 256gb e sim
+Black 1300$
+
+18 pro 1tb burgundy 1900$
+——————————————
+Физическая СИМ + е сим
+18 Pro 256GB Black 1380$
+
+18 PM 512GB Black 1710$"""
+names4 = [i["name"] for i in bot.parse_post(V4)]
+assert names4 == ["18 pro 256gb e sim · Black", "18 pro 1tb burgundy · (e sim)",
+                  "Физическая СИМ + е сим · 18 Pro 256GB Black", "Физическая СИМ + е сим · 18 PM 512GB Black"], names4
+print("v4 разделы SIM: OK")

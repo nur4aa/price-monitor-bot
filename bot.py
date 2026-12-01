@@ -106,7 +106,7 @@ def fetch_posts(channel):
 
 # ─────────────────────────── 2. разбор цен ───────────────────────────
 
-PARSER_VERSION = 3  # меняется при доработке разбора → база пересчитывается без спама
+PARSER_VERSION = 4  # меняется при доработке разбора → база пересчитывается без спама
 
 # Доллары: 1330$ | 1,330$ (пробел как разделитель НЕ допускаем: «AirPods 4 120$» ≠ 4120$)
 USD_RE = re.compile(r"(?<![\d.,])(\d{1,3}(?:[.,]\d{3})+|\d+)\s*\$")
@@ -182,6 +182,10 @@ def _standalone(name):
     return bool(re.search(r"\d", name)) and len(name.split()) >= 2
 
 
+ESIM_RE = re.compile(r"e[\s-]?sim|е[\s-]?сим|esim|электрон")
+PHYS_RE = re.compile(r"физ|сим\s*\+\s*[eе]|sim\s*\+\s*e(?!sim\s*\+)|nano")
+
+
 def parse_post(text):
     """
     Пост делится на блоки пустыми строками. Три уровня контекста:
@@ -195,6 +199,7 @@ def parse_post(text):
     items = []
     section, block_header, pending = [], [], []
     block_items_start = 0
+    region_esim = False      # в этой части поста (до разделителя) заголовки были «e sim»
 
     def end_block():
         nonlocal block_header, pending, section, block_items_start
@@ -213,6 +218,7 @@ def parse_post(text):
         if SEPARATOR_RE.match(line):
             end_block()
             section = []
+            region_esim = False
             continue
         if DATE_RE.match(line) or SKIP_RE.search(line):
             continue
@@ -221,7 +227,10 @@ def parse_post(text):
             h = clean_name(line)
             if not h:
                 continue
-            if "⬇" in raw:                                      # явный раздел
+            # раздел по типу SIM («Физическая СИМ + е сим», «ЭЛЕКТРОННАЯ Esim + Esim»):
+            # строка без цифр про SIM действует на все блоки ниже — до разделителя ••••/——
+            sim_section = not re.search(r"\d", h) and re.search(r"сим|sim", h, re.I)
+            if "⬇" in raw or sim_section:                       # явный раздел
                 section, block_header, pending = [h], [], []
                 continue
             in_block = len(items) > block_items_start
@@ -248,6 +257,12 @@ def parse_post(text):
                 prefix = pending
             pending = []
         parts = section + block_header + prefix + ([name] if name else [])
+        joined = " ".join(parts).lower()
+        if ESIM_RE.search(joined) or PHYS_RE.search(joined):
+            region_esim = region_esim or (bool(ESIM_RE.search(" ".join(block_header + section).lower()))
+                                          and not PHYS_RE.search(joined))
+        elif region_esim and re.search(r"\b1[5-9]\b|duo", joined):
+            parts = parts + ["(e sim)"]       # «18 pro 1tb burgundy» среди eSIM-блоков — тоже eSIM
         if not parts:
             continue
         items.append({"name": " · ".join(parts), "price": price, "cur": cur,

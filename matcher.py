@@ -44,6 +44,8 @@ def colors_of(text):
                 found.append(c)
                 t = t.replace(k, " ")   # «sky blue» не должен дать ещё и «blue»
                 break
+    if "голуб" in text.lower():          # «голубой» у нас = Glacier у поставщиков (iPhone 18) и Sky Blue (Air)
+        found += ["skyblue", "glacier"]
     if "skyblue" in found and "blue" in found:
         found.remove("blue")
     return set(found)
@@ -219,7 +221,12 @@ def match(comp, ours, min_score=0.34):
             if storage and osig[2] != storage:
                 continue
             ocol = colors_of(o["name"])
-            if ccol and not (ccol & ocol):
+            if variant in ("pro", "promax"):       # у Pro / Pro Max белого нет: «белый» = Silver
+                ocol = {"silver" if c == "white" else c for c in ocol}
+                ccol_v = {"silver" if c == "white" else c for c in ccol}
+            else:
+                ccol_v = ccol
+            if ccol_v and not (ccol_v & ocol):
                 continue
             osim = "esim" if sim_of(o["name"]) == "esim" else "physical"
             if csim and model in ("17", "18") and osim != csim:
