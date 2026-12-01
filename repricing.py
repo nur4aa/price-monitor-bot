@@ -164,6 +164,10 @@ def align_all(send, quiet=False):
         if t["e"] != new_e:
             updates.append({**t, "old_min": t["min"], "new_e": new_e})
     print(f"Выравнивание: менять {len(updates)}, пропущено (проверить/скачок) {skipped}")
+    if not quiet:   # текущие минимумы — новая точка отсчёта для ежедневной переоценки
+        from bot import save_state
+        state["_reprice"] = {k: t["min"] for k, t in tg.items()}
+        save_state(state)
     if quiet or not updates:
         for u in updates:
             print(f"  {u['name']}: {u['e']} → {u['new_e']}")
