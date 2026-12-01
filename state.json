@@ -1311,7 +1311,7 @@
   }
  },
  "_meta": {
-  "parser": 3
+  "parser": 4
  },
  "_reprice": {
   "AC-AP-AP4-ANC|AirPods 4 ANC": 170,
@@ -1472,133 +1472,13 @@
    "post": 438,
    "price": 450
   },
-  "18 pm 1tb black": {
+  "18 pro 1tb burgundy e sim": {
    "avail": true,
    "cat": "iPhone 18",
    "cur": "$",
-   "name": "18 PM 1tb black",
-   "post": 447,
-   "price": 2250
-  },
-  "18 pm 1tb burgundy": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 1tb Burgundy",
-   "post": 447,
-   "price": 2250
-  },
-  "18 pm 1tb glacier": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 1tb Glacier",
-   "post": 447,
-   "price": 2250
-  },
-  "18 pm 1tb silver": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 1tb silver",
-   "post": 447,
-   "price": 2250
-  },
-  "18 pm 256gb black": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 256GB Black",
-   "post": 447,
-   "price": 1495
-  },
-  "18 pm 256gb burgundy": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 256GB Burgundy",
-   "post": 447,
-   "price": 1515
-  },
-  "18 pm 256gb glacier": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 256GB Glacier",
-   "post": 447,
-   "price": 1515
-  },
-  "18 pm 256gb silver": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 256GB Silver",
-   "post": 447,
-   "price": 1490
-  },
-  "18 pm 2tb black": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 2TB · Black",
-   "post": 447,
-   "price": 2750
-  },
-  "18 pm 2tb glacier": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 2TB · Glacier",
-   "post": 447,
-   "price": 2750
-  },
-  "18 pm 512gb black": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 512GB Black",
-   "post": 447,
-   "price": 1710
-  },
-  "18 pm 512gb burgundy": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 512GB Burgundy",
-   "post": 447,
-   "price": 1750
-  },
-  "18 pm 512gb glacier": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 512GB Glacier",
-   "post": 447,
-   "price": 1750
-  },
-  "18 pm 512gb silver": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 512GB Silver",
-   "post": 447,
-   "price": 1750
-  },
-  "18 pro 1tb burgundy": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 pro 1tb burgundy",
+   "name": "18 pro 1tb burgundy · (e sim)",
    "post": 447,
    "price": 1900
-  },
-  "18 pro 1tb burgundy #2": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 pro 1tb burgundy",
-   "post": 447,
-   "price": 2100
   },
   "18 pro 256gb e sim black": {
    "avail": true,
@@ -1632,22 +1512,6 @@
    "post": 447,
    "price": 1295
   },
-  "18 pro 512gb black": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 Pro 512GB Black",
-   "post": 447,
-   "price": 1630
-  },
-  "18 pro 512gb burgundy": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 Pro 512GB Burgundy",
-   "post": 447,
-   "price": 1630
-  },
   "18 pro 512gb e sim black": {
    "avail": true,
    "cat": "iPhone 18",
@@ -1679,22 +1543,6 @@
    "name": "18 pro 512gb e sim · Silver",
    "post": 447,
    "price": 1530
-  },
-  "18 pro 512gb glacier": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 pro 512GB Glacier",
-   "post": 447,
-   "price": 1630
-  },
-  "18 pro 512gb silver": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 pro 512gb silver",
-   "post": 447,
-   "price": 1630
   },
   "18 pro max 1tb e sim burgundy": {
    "avail": true,
@@ -1975,30 +1823,6 @@
    "name": "Dji Osmo Pocket 4p · Vlog Combo",
    "post": 452,
    "price": 57500
-  },
-  "duo 1tb": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "Duo 1TB",
-   "post": 447,
-   "price": 3150
-  },
-  "duo 256gb": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "Duo 256gb",
-   "post": 447,
-   "price": 2290
-  },
-  "duo 512gb": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "Duo 512gb",
-   "post": 447,
-   "price": 2590
   },
   "forerunner 970 / 47m 🖤": {
    "avail": true,
@@ -3271,6 +3095,126 @@
    "post": 435,
    "price": 295
   },
+  "физическая сим + е сим 18 pm 1tb black": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 1tb black",
+   "post": 447,
+   "price": 2250
+  },
+  "физическая сим + е сим 18 pm 1tb burgundy": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 1tb Burgundy",
+   "post": 447,
+   "price": 2250
+  },
+  "физическая сим + е сим 18 pm 1tb glacier": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 1tb Glacier",
+   "post": 447,
+   "price": 2250
+  },
+  "физическая сим + е сим 18 pm 1tb silver": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 1tb silver",
+   "post": 447,
+   "price": 2250
+  },
+  "физическая сим + е сим 18 pm 256gb black": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 256GB Black",
+   "post": 447,
+   "price": 1495
+  },
+  "физическая сим + е сим 18 pm 256gb burgundy": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 256GB Burgundy",
+   "post": 447,
+   "price": 1515
+  },
+  "физическая сим + е сим 18 pm 256gb glacier": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 256GB Glacier",
+   "post": 447,
+   "price": 1515
+  },
+  "физическая сим + е сим 18 pm 256gb silver": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 256GB Silver",
+   "post": 447,
+   "price": 1490
+  },
+  "физическая сим + е сим 18 pm 2tb black": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 2TB · Black",
+   "post": 447,
+   "price": 2750
+  },
+  "физическая сим + е сим 18 pm 2tb glacier": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 2TB · Glacier",
+   "post": 447,
+   "price": 2750
+  },
+  "физическая сим + е сим 18 pm 512gb black": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 512GB Black",
+   "post": 447,
+   "price": 1710
+  },
+  "физическая сим + е сим 18 pm 512gb burgundy": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 512GB Burgundy",
+   "post": 447,
+   "price": 1750
+  },
+  "физическая сим + е сим 18 pm 512gb glacier": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 512GB Glacier",
+   "post": 447,
+   "price": 1750
+  },
+  "физическая сим + е сим 18 pm 512gb silver": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 512GB Silver",
+   "post": 447,
+   "price": 1750
+  },
+  "физическая сим + е сим 18 pro 1tb burgundy": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 pro 1tb burgundy",
+   "post": 447,
+   "price": 2100
+  },
   "физическая сим + е сим 18 pro 256gb black": {
    "avail": true,
    "cat": "iPhone 18",
@@ -3302,6 +3246,62 @@
    "name": "Физическая СИМ + е сим · 18 pro 256Gb silver",
    "post": 447,
    "price": 1380
+  },
+  "физическая сим + е сим 18 pro 512gb black": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 Pro 512GB Black",
+   "post": 447,
+   "price": 1630
+  },
+  "физическая сим + е сим 18 pro 512gb burgundy": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 Pro 512GB Burgundy",
+   "post": 447,
+   "price": 1630
+  },
+  "физическая сим + е сим 18 pro 512gb glacier": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 pro 512GB Glacier",
+   "post": 447,
+   "price": 1630
+  },
+  "физическая сим + е сим 18 pro 512gb silver": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 pro 512gb silver",
+   "post": 447,
+   "price": 1630
+  },
+  "физическая сим + е сим duo 1tb": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · Duo 1TB",
+   "post": 447,
+   "price": 3150
+  },
+  "физическая сим + е сим duo 256gb": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · Duo 256gb",
+   "post": 447,
+   "price": 2290
+  },
+  "физическая сим + е сим duo 512gb": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · Duo 512gb",
+   "post": 447,
+   "price": 2590
   },
   "электронные сим esim 17 pro 256g 💙": {
    "avail": true,
