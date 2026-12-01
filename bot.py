@@ -22,6 +22,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 from bs4 import BeautifulSoup
 
+import repricing
 import sheets
 
 # ─────────────────────────── настройки ───────────────────────────
@@ -41,6 +42,7 @@ MAX_PAGES = int(os.getenv("MAX_PAGES", "6"))          # 1 страница ≈ 2
 SEND_NO_CHANGES = os.getenv("SEND_NO_CHANGES", "true").lower() == "true"
 DRY_RUN = os.getenv("DRY_RUN", "").lower() == "true"  # печатать вместо отправки
 QUIET = os.getenv("QUIET", "").lower() == "true"      # тестовый запуск: ничего не слать в группу
+REPRICE = os.getenv("REPRICE", "true").lower() == "true"  # E = поставщик + 20$ при изменении цены
 BISHKEK = timezone(timedelta(hours=6))
 
 # ─────────────────────────── 1. загрузка ───────────────────────────
@@ -475,7 +477,23 @@ def run(fetch=fetch_posts):
     if quiet_channels and SEND_NO_CHANGES:   # одно сообщение на все каналы
         send("✔️ Без изменений: " + ", ".join(f"@{c}" for c in quiet_channels) + f" ({today})")
     state["_meta"] = {"parser": PARSER_VERSION}
+    done, check = [], []
+    if table and REPRICE:
+        try:
+            done, check = repricing.run(state, table, all_links, send,
+                                        quiet=QUIET or DRY_RUN, today=today)
+        except Exception as ex:
+            send(f"⚠️ Не смог обновить цены E в боевой: {html.escape(str(ex))[:300]}")
     save_state(state)
+    if table and (done or check) and not (QUIET or DRY_RUN):
+        try:
+            now = datetime.now(BISHKEK).strftime("%d.%m.%Y %H:%M")
+            sheets.post([{"sheet": "Журнал цен", "append": True, "header": [
+                "Дата", "Наш товар", "SKU", "Было E, $", "Стало / по правилу, $", "Поставщик было, $",
+                "Поставщик стало, $", "У кого мин.", "Действие"],
+                "values": repricing.journal_rows(done, check, now)}])
+        except Exception as ex:
+            print("Журнал цен не записан:", ex, file=sys.stderr)
     if table:
         try:
             n = sheets.sync({k: v for k, v in state.items() if k in CHANNELS}, table, all_links)

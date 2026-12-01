@@ -49,10 +49,28 @@ function doGet(e) {
 function doPost(e) {
   const req = JSON.parse(e.postData.contents);
   if (req.key !== SECRET) return json_({ error: 'forbidden' });
+  // Переоценка: пишем ТОЛЬКО столбец E боевой и только если название в B совпало
+  if (req.setE) {
+    const main = SpreadsheetApp.openById(MAIN_ID).getSheetByName(MAIN_SHEET);
+    const applied = [];
+    req.setE.forEach(u => {
+      const row = Number(u.row), val = Number(u.value);
+      if (row < 4 || !(val > 0)) return;
+      if (String(main.getRange(row, 2).getDisplayValue()).trim() !== String(u.name).trim()) return;
+      main.getRange(row, 5).setValue(val);
+      applied.push(row);
+    });
+    return json_({ ok: true, applied });
+  }
   const files = { own: SpreadsheetApp.openById(OWN_ID), retail: SpreadsheetApp.openById(RETAIL_ID) };
   (req.writes || []).forEach(w => {
     const ss = files[w.file || 'own'];
     let sh = ss.getSheetByName(w.sheet) || ss.insertSheet(w.sheet);
+    if (w.append) {                         // дописать строки в конец (журнал)
+      if (sh.getLastRow() === 0 && w.header) sh.appendRow(w.header);
+      (w.values || []).forEach(r => sh.appendRow(r));
+      return;
+    }
     const start = w.startRow || 1;
     if (w.clear && sh.getLastRow() >= start) {
       sh.getRange(start, 1, sh.getLastRow() - start + 1, sh.getMaxColumns()).clearContent();

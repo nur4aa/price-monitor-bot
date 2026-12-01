@@ -53,6 +53,15 @@ def _err_text(page):
     return _re.sub(r"\s+", " ", txt).strip()[:400]
 
 
+def post(writes):
+    """Записать листы через Apps Script (writes — как в sync)."""
+    r = requests.post(SHEETS_URL, data=json.dumps({"key": SHEETS_KEY, "writes": writes}),
+                      headers={"Content-Type": "application/json"}, timeout=120)
+    r.raise_for_status()
+    if "error" in r.text[:200]:
+        raise RuntimeError(r.text[:200])
+
+
 def usd(it, rate):
     return it["price"] if it["cur"] == "$" else round(it["price"] / rate)
 
