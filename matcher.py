@@ -231,8 +231,8 @@ def match(comp, ours, min_score=0.34):
             osim = "esim" if sim_of(o["name"]) == "esim" else "physical"
             if csim and model in ("17", "18") and osim != csim:
                 continue
-            sure = bool(storage) and (bool(ccol) or ALL_COLORS_RE.search(comp["name"])) \
-                and (csim is not None or model not in ("17", "18"))
+            # цвет не указан (INNOVA: «18 Pro Max 1TB — 2250$») = одна цена на все цвета → тоже точно
+            sure = bool(storage) and (csim is not None or model not in ("17", "18"))
             res.append((o, "точно" if sure else "вероятно", 1.0 if sure else 0.7))
         return res
     best = []
