@@ -141,3 +141,60 @@ def journal_rows(done, check, now):
     rows += [[now, c["name"], c["sku"], round(c["e"]) if c["e"] else "", c["new_e"], c["old_min"], c["min"], c["who"],
               "не менял: " + c["why"]] for c in check]
     return rows
+
+
+# ─────────── разовое выравнивание: все точные сопоставления → E = мин + 20$ ───────────
+def align_all(send, quiet=False):
+    """Запуск вручную (кнопка «Align prices» в GitHub Actions): привести E к правилу сразу,
+    а не только при изменении у поставщика. Сомнительные и скачки > 30% не трогает."""
+    from bot import CHANNELS, load_state, BISHKEK
+    state = load_state()
+    data = sheets.load()
+    links = sheets.link_items({k: v for k, v in state.items() if k in CHANNELS}, data)
+    tg = targets(state, data, links)
+    updates, skipped = [], 0
+    for t in tg.values():
+        new_e = round(t["min"] + MARKUP)
+        if not t["sure"]:
+            skipped += 1
+            continue
+        if t["e"] and abs(new_e - t["e"]) / t["e"] > MAX_JUMP:
+            skipped += 1
+            continue
+        if t["e"] != new_e:
+            updates.append({**t, "old_min": t["min"], "new_e": new_e})
+    print(f"Выравнивание: менять {len(updates)}, пропущено (проверить/скачок) {skipped}")
+    if quiet or not updates:
+        for u in updates:
+            print(f"  {u['name']}: {u['e']} → {u['new_e']}")
+        return
+    applied = write_e(updates)
+    done = [u for u in updates if u["row"] in applied]
+    missed = [u for u in updates if u["row"] not in applied]
+    now = datetime.now(BISHKEK).strftime("%d.%m.%Y %H:%M")
+    sheets.post([{"sheet": "Журнал цен", "append": True, "header": [
+        "Дата", "Наш товар", "SKU", "Было E, $", "Стало / по правилу, $", "Поставщик было, $",
+        "Поставщик стало, $", "У кого мин.", "Действие"],
+        "values": [[now, u["name"], u["sku"], round(u["e"]) if u["e"] else "", u["new_e"], u["min"],
+                    u["min"], u["who"], "выравнивание"] for u in done]}])
+    e = html.escape
+    up = [u for u in done if (u["e"] or 0) < u["new_e"]]
+    down = [u for u in done if u["e"] and u["e"] > u["new_e"]]
+    lines = [f"💲 <b>Выравнивание цен E = поставщик + {MARKUP:g}$</b> — {now}",
+             f"Изменено {len(done)}: ⬆️ {len(up)}, ⬇️ {len(down)}. Ячейки E отмечены оранжевым, "
+             f"старые цены — в «Журнале цен».", ""]
+    for u in sorted(done, key=lambda u: u["name"]):
+        old = fmt(u["e"]) if u["e"] else "пусто"
+        lines.append(f"{'⬆️' if (u['e'] or 0) < u['new_e'] else '⬇️'} {e(u['name'])}: {old} → "
+                     f"<b>{fmt(u['new_e'])}</b> ({e(u['who'])} {fmt(u['min'])})")
+    for u in missed:
+        lines.append(f"⚠️ {e(u['name'])}: не записал — название в строке не совпало")
+    lines.append(f"\n❓ Не тронул {skipped} позиций с неоднозначным сопоставлением (в основном iPhone: "
+                 f"у поставщика не указан тип SIM). Их можно привязать вручную в «Позициях конкурентов», столбец I.")
+    send("\n".join(lines))
+    print(f"Записано {len(done)}, не записано {len(missed)}")
+
+
+if __name__ == "__main__" and "--align" in __import__("sys").argv:
+    from bot import send, QUIET
+    align_all(send, quiet=QUIET)

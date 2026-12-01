@@ -1,0 +1,28 @@
+# Кнопка: разово привести все цены E к правилу «мин. цена поставщика + 20$»
+name: Align prices
+on:
+  workflow_dispatch:
+    inputs:
+      quiet:
+        description: "Только показать, что изменится (ничего не записывать)"
+        type: boolean
+        default: false
+concurrency:
+  group: price-monitor
+  cancel-in-progress: false
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python repricing.py --align
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          SHEETS_URL: ${{ secrets.SHEETS_URL }}
+          SHEETS_KEY: ${{ secrets.SHEETS_KEY }}
+          QUIET: ${{ inputs.quiet && 'true' || 'false' }}
