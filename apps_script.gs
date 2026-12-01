@@ -57,7 +57,7 @@ function doPost(e) {
       const row = Number(u.row), val = Number(u.value);
       if (row < 4 || !(val > 0)) return;
       if (String(main.getRange(row, 2).getDisplayValue()).trim() !== String(u.name).trim()) return;
-      main.getRange(row, 5).setValue(val);
+      main.getRange(row, 5).setValue(val).setBackground('#f6b26b');   // оранжевый = цену поменял бот
       applied.push(row);
     });
     return json_({ ok: true, applied });
