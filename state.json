@@ -182,7 +182,7 @@
    "cur": "$",
    "name": "Galaxy S25 / 256",
    "post": 327,
-   "price": 660
+   "price": 650
   },
   "galaxy s25 ultra 256gb 2sim все цвета": {
    "avail": true,
@@ -190,7 +190,7 @@
    "cur": "$",
    "name": "Galaxy S25 Ultra 256gb (2sim) · Все цвета",
    "post": 327,
-   "price": 820
+   "price": 830
   },
   "galaxy s25 ultra 512gb 2sim все цвета": {
    "avail": true,
@@ -206,7 +206,7 @@
    "cur": "$",
    "name": "Galaxy S26 Ultra 256gb (2sim) · Все цвета",
    "post": 327,
-   "price": 960
+   "price": 970
   },
   "galaxy s26 ultra 512gb 2sim все цвета": {
    "avail": true,
@@ -222,7 +222,7 @@
    "cur": "$",
    "name": "Galaxy Z Fold 8 Ultra (2sim) · 256 gb",
    "post": 327,
-   "price": 1450
+   "price": 1430
   },
   "galaxy z fold 8 ultra 2sim 512 gb": {
    "avail": true,
@@ -230,15 +230,7 @@
    "cur": "$",
    "name": "Galaxy Z Fold 8 Ultra (2sim) · 512 gb",
    "post": 327,
-   "price": 1680
-  },
-  "garmin fenix 8 43m amoled/sapphire 1 ремешок силикон": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "Garmin Fenix 8 · 43m Amoled/Sapphire (1-Ремешок Силикон)",
-   "post": 339,
-   "price": 830
+   "price": 1650
   },
   "garmin fenix 8 43m amoled/sapphire два ремешка кожа + силикон": {
    "avail": true,
@@ -246,7 +238,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 · 43m Amoled/Sapphire (Два ремешка Кожа + Силикон)",
    "post": 339,
-   "price": 970
+   "price": 950
   },
   "garmin fenix 8 47m amoled/sapphire 1 ремешок силикон": {
    "avail": true,
@@ -254,7 +246,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 · 47m Amoled/Sapphire (1-Ремешок Силикон)",
    "post": 339,
-   "price": 830
+   "price": 800
   },
   "garmin fenix 8 47m amoled/sapphire два ремешка титан + силикон": {
    "avail": true,
@@ -262,15 +254,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 · 47m Amoled/Sapphire (Два ремешка Титан + Силикон)",
    "post": 339,
-   "price": 1030
-  },
-  "garmin fenix 8 51m amoled/sapphire два ремешка кожа+силикон": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "Garmin Fenix 8 · 51m Amoled/Sapphire (Два ремешка Кожа+Силикон)",
-   "post": 339,
-   "price": 980
+   "price": 1000
   },
   "garmin fenix 8 pro 47m amoled/sapphire 1 ремешок силикон": {
    "avail": true,
@@ -278,7 +262,7 @@
    "cur": "$",
    "name": "GARMIN Fenix 8 Pro · 47m Amoled/Sapphire (1-Ремешок Силикон)",
    "post": 339,
-   "price": 900
+   "price": 880
   },
   "garmin fenix 8 pro 47m amoled/sapphire 2 ремешка кожа + силикон": {
    "avail": true,
@@ -286,7 +270,7 @@
    "cur": "$",
    "name": "GARMIN Fenix 8 Pro · 47m Amoled/Sapphire (2-Ремешка Кожа + Силикон)",
    "post": 339,
-   "price": 1050
+   "price": 1000
   },
   "garmin fenix 9 pro 43m gold 1 ремешок силикон": {
    "avail": true,
@@ -294,15 +278,15 @@
    "cur": "$",
    "name": "GARMIN Fenix 9 Pro · 43m Gold (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1090
+   "price": 1040
   },
-  "garmin fenix 9 pro 47m orange inreach 1 ремешок силикон": {
+  "garmin fenix 9 pro 47m black 1 ремешок силикон": {
    "avail": true,
    "cat": "Garmin",
    "cur": "$",
-   "name": "GARMIN Fenix 9 Pro · 47m Orange INREACH (1-Ремешок Силикон)",
+   "name": "GARMIN Fenix 9 Pro · 47m Black (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1140
+   "price": 1080
   },
   "garmin fenix 9 pro 47m silver 1 ремешок силикон": {
    "avail": true,
@@ -310,15 +294,7 @@
    "cur": "$",
    "name": "GARMIN Fenix 9 Pro · 47m Silver (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1090
-  },
-  "garmin fenix 9 pro 47m silver inreach 1 ремешок силикон": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN Fenix 9 Pro · 47m Silver INREACH (1-Ремешок Силикон)",
-   "post": 339,
-   "price": 1140
+   "price": 1080
   },
   "garmin fenix 9 pro 47m silver inreach 2 ремешок силикон+кожа": {
    "avail": true,
@@ -326,7 +302,7 @@
    "cur": "$",
    "name": "GARMIN Fenix 9 Pro · 47m Silver INREACH (2-Ремешок Силикон+Кожа)",
    "post": 339,
-   "price": 1230
+   "price": 1220
   },
   "garmin garmin cirqa работает без подписки": {
    "avail": true,
@@ -336,29 +312,13 @@
    "post": 339,
    "price": 22500
   },
-  "garmin quatix 8 / 47m amoled/sapphire": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN Quatix 8 / 47m · Amoled/Sapphire",
-   "post": 339,
-   "price": 900
-  },
   "garmin tactix 8 / 51m cerakote slate gray": {
    "avail": true,
    "cat": "Garmin",
    "cur": "$",
    "name": "GARMIN TACTIX 8 / 51m · (Cerakote) Slate Gray",
    "post": 339,
-   "price": 1200
-  },
-  "garmin зарядка garmin marq gen 2": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "сом",
-   "name": "GARMIN · Зарядка : GARMIN · MARQ GEN 2",
-   "post": 339,
-   "price": 3400
+   "price": 1190
   },
   "google fitbit air все цвета": {
    "avail": true,
@@ -422,7 +382,7 @@
    "cur": "$",
    "name": "iPad · iPad Pro11 M5 256 Wi-Fi",
    "post": 349,
-   "price": 1130
+   "price": 1150
   },
   "ipad ipad pro13 m5 256 5g": {
    "avail": true,
@@ -430,7 +390,7 @@
    "cur": "$",
    "name": "iPad · iPad Pro13 M5 256 5G",
    "post": 349,
-   "price": 1320
+   "price": 1340
   },
   "ipad ipad pro13 m5 256 wi fi": {
    "avail": true,
@@ -478,7 +438,7 @@
    "cur": "$",
    "name": "MacBook · MacBook Air 13.6 inch · M5 16/1TB Все Цвета",
    "post": 350,
-   "price": 1580
+   "price": 1570
   },
   "macbook macbook air 13.6 inch m5 16/512 все цвета": {
    "avail": true,
@@ -486,7 +446,7 @@
    "cur": "$",
    "name": "MacBook · MacBook Air 13.6 inch · M5 16/512 Все Цвета",
    "post": 350,
-   "price": 1300
+   "price": 1280
   },
   "macbook macbook air 15.2 inch m5 16/512 все цвета": {
    "avail": true,
@@ -494,7 +454,7 @@
    "cur": "$",
    "name": "MacBook · MacBook Air 15.2 inch · M5 16/512 Все Цвета",
    "post": 350,
-   "price": 1510
+   "price": 1490
   },
   "macbook macbook neo a18 pro 8/512": {
    "avail": true,
@@ -518,7 +478,7 @@
    "cur": "$",
    "name": "MacBook · MacBook Pro 14 inch · M5 16 / 1TB",
    "post": 350,
-   "price": 1970
+   "price": 1900
   },
   "macbook macbook pro 14 inch m5 24 / 1tb": {
    "avail": true,
@@ -696,6 +656,14 @@
    "post": 332,
    "price": 37100
   },
+  "ps 5 pulse elite": {
+   "avail": true,
+   "cat": "Sony PlayStation 5 / 5 Pro",
+   "cur": "сом",
+   "name": "PS 5 Pulse Elite",
+   "post": 340,
+   "price": 12500
+  },
   "ps 5 station зарядка": {
    "avail": true,
    "cat": "Sony PlayStation 5 / 5 Pro",
@@ -704,293 +672,13 @@
    "post": 340,
    "price": 3700
   },
-  "ps 5 игры диск astro bot": {
+  "ps 5 игры диск в наличии ps5 gta 6 eu": {
    "avail": true,
    "cat": "Sony PlayStation 5 / 5 Pro",
    "cur": "сом",
-   "name": "PS 5 Игры (Диск) · Astro bot",
+   "name": "PS 5 Игры (Диск) в наличии · PS5 GTA 6 EU",
    "post": 340,
-   "price": 3800
-  },
-  "ps 5 игры диск avatar frontiers of pandora": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · Avatar Frontiers of Pandora",
-   "post": 340,
-   "price": 2900
-  },
-  "ps 5 игры диск black myth wukong": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · Black Myth: Wukong",
-   "post": 340,
-   "price": 4800
-  },
-  "ps 5 игры диск call of duty black ops 6": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · Call of Duty: Black Ops 6",
-   "post": 340,
-   "price": 4600
-  },
-  "ps 5 игры диск call of duty modern warfare 2": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · Call of Duty: Modern warfare 2",
-   "post": 340,
-   "price": 3000
-  },
-  "ps 5 игры диск cyberpunk 2077": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · Cyberpunk 2077",
-   "post": 340,
-   "price": 3700
-  },
-  "ps 5 игры диск farcry 6": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · FarCry 6",
-   "post": 340,
-   "price": 2100
-  },
-  "ps 5 игры диск hitman world of assassination": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · HITMAN World of Assassination",
-   "post": 340,
-   "price": 2800
-  },
-  "ps 5 игры диск hot wheels infinite rush day one edition horizon zero dawn remastered 2900": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · Hot wheels infinite Rush day one edition Horizon Zero Dawn remastered 2900",
-   "post": 340,
-   "price": 3800
-  },
-  "ps 5 игры диск it takes two": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · IT Takes Two",
-   "post": 340,
-   "price": 2400
-  },
-  "ps 5 игры диск need for speed unbound": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · Need for Speed Unbound",
-   "post": 340,
-   "price": 2400
-  },
-  "ps 5 игры диск onimusha way of the sword lenticular": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · Onimusha Way of the sword lenticular",
-   "post": 340,
-   "price": 7700
-  },
-  "ps 5 игры диск ps5 assassin s creed mirage": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Assassin's Creed Mirage",
-   "post": 340,
-   "price": 2300
-  },
-  "ps 5 игры диск ps5 assassin s creed shadow": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Assassin's Creed Shadow",
-   "post": 340,
-   "price": 3400
-  },
-  "ps 5 игры диск ps5 assassin s creed valhalla": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Assassin's Creed Valhalla",
-   "post": 340,
-   "price": 2200
-  },
-  "ps 5 игры диск ps5 assetto corsa competizione": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Assetto Corsa Competizione",
-   "post": 340,
-   "price": 2800
-  },
-  "ps 5 игры диск ps5 crash team rumble": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Crash Team Rumble",
-   "post": 340,
-   "price": 2300
-  },
-  "ps 5 игры диск ps5 f1 25": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 F1 25",
-   "post": 340,
-   "price": 3600
-  },
-  "ps 5 игры диск ps5 fc 26": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 FC 26",
-   "post": 340,
-   "price": 3000
-  },
-  "ps 5 игры диск ps5 fc 27": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 FC 27",
-   "post": 340,
-   "price": 5300
-  },
-  "ps 5 игры диск ps5 ghost of yotei": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Ghost of Yotei",
-   "post": 340,
-   "price": 4700
-  },
-  "ps 5 игры диск ps5 god of war ragnarok": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 God of War Ragnarok",
-   "post": 340,
-   "price": 2700
-  },
-  "ps 5 игры диск ps5 gran turismo 7": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Gran Turismo 7",
-   "post": 340,
-   "price": 3100
-  },
-  "ps 5 игры диск ps5 gta 5": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 GTA 5",
-   "post": 340,
-   "price": 2400
-  },
-  "ps 5 игры диск ps5 gta 6 eu": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 GTA 6 EU",
-   "post": 340,
-   "price": 9900
-  },
-  "ps 5 игры диск ps5 marvel spider man 2": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Marvel Spider-Man 2",
-   "post": 340,
-   "price": 3500
-  },
-  "ps 5 игры диск ps5 mindkraft": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Mindkraft",
-   "post": 340,
-   "price": 3000
-  },
-  "ps 5 игры диск ps5 mortal kombat 1": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Mortal Kombat 1",
-   "post": 340,
-   "price": 2500
-  },
-  "ps 5 игры диск ps5 mortal kombat 11": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Mortal Kombat 11",
-   "post": 340,
-   "price": 2400
-  },
-  "ps 5 игры диск ps5 ready pr not": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Ready PR Not",
-   "post": 340,
-   "price": 4900
-  },
-  "ps 5 игры диск ps5 tekken 8": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Tekken 8",
-   "post": 340,
-   "price": 3000
-  },
-  "ps 5 игры диск ps5 ufc 5": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 UFC 5",
-   "post": 340,
-   "price": 2900
-  },
-  "ps 5 игры диск ps5 ufc 6": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 UFC 6",
-   "post": 340,
-   "price": 5300
-  },
-  "ps 5 игры диск ps5 wolverine": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Игры (Диск) · PS5 Wolverine",
-   "post": 340,
-   "price": 5800
-  },
-  "ps 5 кулер охлаждения": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Кулер охлаждения",
-   "post": 340,
-   "price": 1300
-  },
-  "ps 5 наушники pulse elite": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Наушники Pulse Elite",
-   "post": 340,
-   "price": 12500
+   "price": 9400
   },
   "samsung galaxy a57 / 256gb все цвета": {
    "avail": true,
@@ -998,21 +686,21 @@
    "cur": "$",
    "name": "SAMSUNG · Galaxy A57 / 256gb · Все цвета",
    "post": 327,
-   "price": 435
+   "price": 440
   },
-  "sony playstation gta6 джойстик": {
+  "sony playstation gta6 dual sense": {
    "avail": true,
    "cat": "Sony PlayStation 5 / 5 Pro",
    "cur": "сом",
-   "name": "Sony PlayStation · GTA6 Джойстик",
+   "name": "Sony PlayStation · GTA6 Dual Sense",
    "post": 340,
    "price": 10900
   },
-  "sony playstation ps 5 dual sense джойстик": {
+  "sony playstation ps 5 dual sense": {
    "avail": true,
    "cat": "Sony PlayStation 5 / 5 Pro",
    "cur": "сом",
-   "name": "Sony PlayStation · PS 5 Dual Sense · Джойстик",
+   "name": "Sony PlayStation · PS 5 Dual Sense",
    "post": 340,
    "price": 5800
   },
@@ -1174,7 +862,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro 256",
    "post": 351,
-   "price": 1395
+   "price": 1380
   },
   "обычная 1 sim + esim 18 pro 512": {
    "avail": true,
@@ -1190,7 +878,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 1TB",
    "post": 351,
-   "price": 2280
+   "price": 2250
   },
   "обычная 1 sim + esim 18 pro max 256 black": {
    "avail": true,
@@ -1198,7 +886,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Black",
    "post": 351,
-   "price": 1490
+   "price": 1495
   },
   "обычная 1 sim + esim 18 pro max 256 burgundy": {
    "avail": true,
@@ -1206,7 +894,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Burgundy",
    "post": 351,
-   "price": 1540
+   "price": 1515
   },
   "обычная 1 sim + esim 18 pro max 256 glacier": {
    "avail": true,
@@ -1214,7 +902,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Glacier",
    "post": 351,
-   "price": 1540
+   "price": 1515
   },
   "обычная 1 sim + esim 18 pro max 256 silver": {
    "avail": true,
@@ -1230,7 +918,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Black",
    "post": 351,
-   "price": 1730
+   "price": 1710
   },
   "обычная 1 sim + esim 18 pro max 512 burgundy": {
    "avail": true,
@@ -1238,7 +926,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Burgundy",
    "post": 351,
-   "price": 1770
+   "price": 1750
   },
   "обычная 1 sim + esim 18 pro max 512 glacier": {
    "avail": true,
@@ -1246,7 +934,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Glacier",
    "post": 351,
-   "price": 1780
+   "price": 1750
   },
   "обычная 1 sim + esim 18 pro max 512 silver": {
    "avail": true,
@@ -1254,7 +942,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Silver",
    "post": 351,
-   "price": 1745
+   "price": 1750
   },
   "официально растаможенный и зарегистрированый iphone 17 pro 256 1 sim не актив": {
    "avail": true,
@@ -1315,23 +1003,31 @@
    "cur": "$",
    "name": "Прайс на продукцию Dyson · Пылесос Dyson · V16 Piston Submarine",
    "post": 337,
-   "price": 860
+   "price": 870
   },
-  "стайлер dyson hs09 airwrap coanda 2x 2025 год ceramic pink": {
+  "стайлер dyson hs09 airwrap coanda 2x 2026 год ceramic pink": {
    "avail": true,
    "cat": "Dyson",
    "cur": "$",
-   "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2025 год) · Ceramic Pink",
+   "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2026 год) · Ceramic Pink",
    "post": 337,
-   "price": 480
+   "price": 530
   },
-  "стайлер dyson hs09 airwrap coanda 2x 2025 год jasper plum": {
+  "стайлер dyson hs09 airwrap coanda 2x 2026 год jasper plum": {
    "avail": true,
    "cat": "Dyson",
    "cur": "$",
-   "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2025 год) · Jasper Plum",
+   "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2026 год) · Jasper Plum",
    "post": 337,
-   "price": 480
+   "price": 530
+  },
+  "стайлер dyson hs09 airwrap coanda 2x 2026 год обновленная версия burgundy +": {
+   "avail": true,
+   "cat": "Dyson",
+   "cur": "$",
+   "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2026 год) · Обновленная версия · Burgundy +",
+   "post": 337,
+   "price": 600
   },
   "стайлер dyson hs09 airwrap coanda 2x 2026 год обновленная версия ceramic pink +": {
    "avail": true,
@@ -1491,7 +1187,7 @@
    "cur": "$",
    "name": "Утюжок Фен · Dyson Airstrait HT03-A · Burgundy +",
    "post": 337,
-   "price": 420
+   "price": 380
   },
   "фен брашинг dyson airsmooth hb01 a ceramic pink": {
    "avail": true,
@@ -1501,21 +1197,69 @@
    "post": 337,
    "price": 295
   },
-  "электронная esim + esim 18 pro 256": {
+  "электронная esim + esim 18 pro 256 black": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256 · Black",
+   "post": 351,
+   "price": 1300
+  },
+  "электронная esim + esim 18 pro 256 burgundy": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256 · Burgundy",
+   "post": 351,
+   "price": 1310
+  },
+  "электронная esim + esim 18 pro 256 glacier": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256 · Glacier",
    "post": 351,
    "price": 1295
   },
-  "электронная esim + esim 18 pro 512": {
+  "электронная esim + esim 18 pro 256 silver": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256 · Silver",
+   "post": 351,
+   "price": 1295
+  },
+  "электронная esim + esim 18 pro 512 black": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512 · Black",
    "post": 351,
    "price": 1520
+  },
+  "электронная esim + esim 18 pro 512 burgundy": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512 · Burgundy",
+   "post": 351,
+   "price": 1520
+  },
+  "электронная esim + esim 18 pro 512 glacier": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512 · Glacier",
+   "post": 351,
+   "price": 1530
+  },
+  "электронная esim + esim 18 pro 512 silver": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512 · Silver",
+   "post": 351,
+   "price": 1530
   },
   "электронная esim + esim 18 pro max 1tb": {
    "avail": true,
@@ -1523,15 +1267,39 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 1TB",
    "post": 351,
-   "price": 2100
+   "price": 2090
   },
-  "электронная esim + esim 18 pro max 256": {
+  "электронная esim + esim 18 pro max 256 black": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 256",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 256 · Black",
+   "post": 351,
+   "price": 1390
+  },
+  "электронная esim + esim 18 pro max 256 burgundy": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 256 · Burgundy",
    "post": 351,
    "price": 1380
+  },
+  "электронная esim + esim 18 pro max 256 glacier": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 256 · Glacier",
+   "post": 351,
+   "price": 1370
+  },
+  "электронная esim + esim 18 pro max 256 silver": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 256 · Silver",
+   "post": 351,
+   "price": 1370
   },
   "электронная esim + esim 18 pro max 512": {
    "avail": true,
@@ -1539,11 +1307,153 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 512",
    "post": 351,
-   "price": 1630
+   "price": 1620
   }
  },
  "_meta": {
   "parser": 3
+ },
+ "_reprice": {
+  "AC-AP-AP4-ANC|AirPods 4 ANC": 170,
+  "AC-AP-AP4|AirPods 4": 114,
+  "AC-AP-APM-BL|AirPods Max 2 синий": 455,
+  "AC-AP-APM-OR|AirPods Max 2 оранжевый": 455,
+  "AC-AP-APM-VL|AirPods Max 2 фиолетовый": 455,
+  "AC-AP-APP2|AirPods Pro 2": 195,
+  "AC-AP-APP3|AirPods Pro 3": 205,
+  "AC-AP-MMC-BK|Mouse Tybe-C black": 110,
+  "AC-AP-MMC-WH|Mouse Tybe-C white": 90,
+  "AC-AP-PNCL-PRO|Apple Pencil Pro": 120,
+  "AC-AP-PNCL-USB|Apple Pencil USB": 90,
+  "AC-DY-DAWP-HS09-CNDA2X-CP|Dyson Airwrap Стайлер HS09 BT Coanda 2X Ceramic Pink": 470,
+  "AC-DY-DAWP-HS09-CNDA2X-JP|Dyson Airwrap Стайлер HS09 BT Coanda 2X Jasper Blum": 470,
+  "AC-DY-VCV15-ABSSBMRNE|Dyson Пылесос V15 Absolute Submarine": 600,
+  "AC-YA-YMDI-GR|Яндекс станция Макс изумрудный": 362,
+  "AC-YA-YMDI-OR|Яндекс Миди Оранжевый": 165,
+  "AC-YA-YMN3-GY|Яндекс Мини 3 Серый": 106,
+  "AC-YA-YMN3-PR|Яндекс Мини 3 Лиловый": 106,
+  "CN-SN-DLSNSE|PS 5 Dual Sense Джойстик": 66,
+  "CN-SN-PSIM-1TB|Sony Playstation Slim 1TB": 828,
+  "CN-SN-PSPR-2TB|Sony Playstation Pro 2TB": 1533,
+  "GLS-META-WFRGEN2-BKGRDNT-50|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 50": 392,
+  "GLS-META-WFRGEN2-BKGRDNT-53|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 53": 392,
+  "GLS-META-WFRGEN2-SHNYBKTRNSTN-GR-50|Meta RayBan Wayfarar Gen 2 Shiny Black Transition Graph Green 50": 409,
+  "LT-AP-MBA13M5-16-1TB-GY|MACBOOK AIR 13\" M5 16/1TB SILVER": 1570,
+  "LT-AP-MBA13M5-16-512-SL|MACBOOK AIR 13\" M5 16/512GB Black": 1280,
+  "LT-AP-MBN13M5-8-512-GY|MACBOOK NEO 8/512GB SILVER": 840,
+  "LT-AP-MBP14M5-16-1TB-GY|MacBook Pro 14 / M5 / 16 /1TB серый": 1900,
+  "LT-AP-MBP14M5-24-1TB-GY|MacBook Pro 14 / M5 / 24/1TB серый": 2200,
+  "MIC-DJI-MINI-BK|Dji osmo pocket 3": 330,
+  "PH-AP-IP17-256-BK|iPhone 17 256 gb черный": 870,
+  "PH-AP-IP17-256-LV-ES|iPhone 17 256 gb лавандовый": 870,
+  "PH-AP-IP17-256-WH|iPhone 17 256 gb белый": 870,
+  "PH-AP-IP17P-256-BL-ES|iPhone 17 Рro 256 gb темно-синий eSim": 1140,
+  "PH-AP-IP17P-256-BL|iPhone 17 Pro 256 гб темно-синий": 1200,
+  "PH-AP-IP17P-256-GR-ES|iPhone 17 Pro 256 gb серебристый eSim": 1140,
+  "PH-AP-IP17P-256-GR|iPhone 17 Pro 256 гб серебристый": 1230,
+  "PH-AP-IP17P-256-OR-ES|iPhone 17 pro 256 gb оранжевый eSim": 1140,
+  "PH-AP-IP17P-256-OR|iPhone 17 Pro 256 гб оранжевый": 1170,
+  "PH-AP-IP17P-512-OR|iPhone 17 Pro 512 гб оранжевый": 1280,
+  "PH-AP-IP17PM-256-BL-ES|iPhone 17 Рrо Мах 256 gb темно-синий eSim": 1190,
+  "PH-AP-IP17PM-256-BL|iPhone 17 Pro Max 256 гб темно-синий": 1300,
+  "PH-AP-IP17PM-256-GR-ES|iPhone 17 Рrо Мах 256 gb серебристый eSim": 1190,
+  "PH-AP-IP17PM-256-GR|iPhone 17 Pro Max 256 гб серебристый": 1310,
+  "PH-AP-IP17PM-256-OR-ES|Phone 17 Рrо Мах 256 gb оранжевый eSim": 1190,
+  "PH-AP-IP17PM-256-OR|iPhone 17 Pro Max 256 гб оранжевый": 1280,
+  "PH-AP-IP17PM-512-BL-ES|iPhone 17 Pro Мах 512 gb темно-синий eSim": 1390,
+  "PH-AP-IP17PM-512-GR-ES|iPhone 17 Рrо Мах 512 gb серебристый eSim": 1390,
+  "PH-AP-IP17PM-512-OR-ES|iPhone 17 Рrо Мах 512 gb оранжевый eSim": 1390,
+  "PH-AP-IP18P-1TB-RD-ES|iPhone 18 Pro 1 ТБ бургунди eSim": 1900,
+  "PH-AP-IP18P-1TB-RD|iPhone 18 Pro 1 ТБ бургунди": 1900,
+  "PH-AP-IP18P-256-BK-ES|iPhone 18 Pro 256 gb черный eSim": 1300,
+  "PH-AP-IP18P-256-BK|iPhone 18 Pro 256 gb черный": 1380,
+  "PH-AP-IP18P-256-BL|iPhone 18 Pro 256 gb голубой": 1380,
+  "PH-AP-IP18P-256-RD-ES|iPhone 18 Pro 256 gb бургунди eSim": 1310,
+  "PH-AP-IP18P-256-RD|iPhone 18 Pro 256 gb бургунди": 1380,
+  "PH-AP-IP18P-256-WH-ES|iPhone 18 Pro 256 gb серебристый eSim": 1295,
+  "PH-AP-IP18P-256-WH|iPhone 18 Pro 256 gb белый": 1380,
+  "PH-AP-IP18P-512-BK-ES|iPhone 18 Pro 512 gb черный eSim": 1520,
+  "PH-AP-IP18P-512-BK|iPhone 18 Pro 512 gb черный": 1630,
+  "PH-AP-IP18P-512-BL|iPhone 18 Pro 512 gb голубой": 1630,
+  "PH-AP-IP18P-512-RD-ES|iPhone 18 Pro 512 gb бургунди eSim": 1520,
+  "PH-AP-IP18P-512-RD|iPhone 18 Pro 512 gb бургунди": 1630,
+  "PH-AP-IP18P-512-WH-ES|iPhone 18 Pro 512 gb серебристый eSim": 1530,
+  "PH-AP-IP18P-512-WH|iPhone 18 Pro 512 gb белый": 1630,
+  "PH-AP-IP18PM-1TB-BK-ES|iPhone 18 Pro Max 1 ТБ черный eSim": 2090,
+  "PH-AP-IP18PM-1TB-BK|iPhone 18 Pro Max 1 ТБ черный": 2250,
+  "PH-AP-IP18PM-1TB-BL-ES|iPhone 18 Pro Max 1 ТБ голубой eSim": 2090,
+  "PH-AP-IP18PM-1TB-BL|iPhone 18 Pro Max 1 ТБ голубой": 2250,
+  "PH-AP-IP18PM-1TB-RD-ES|iPhone 18 Pro Max 1 ТБ бургунди eSim": 2090,
+  "PH-AP-IP18PM-1TB-RD|iPhone 18 Pro Max 1 ТБ бургунди": 2250,
+  "PH-AP-IP18PM-1TB-WH-ES|iPhone 18 Pro Max 1 ТБ серебристый eSim": 2090,
+  "PH-AP-IP18PM-1TB-WH|iPhone 18 Pro Max 1 ТБ серебристый": 2250,
+  "PH-AP-IP18PM-256-BK-ES|iPhone 18 Pro Max 256 gb черный eSim": 1390,
+  "PH-AP-IP18PM-256-BK|iPhone 18 Pro Max 256 gb черный": 1495,
+  "PH-AP-IP18PM-256-RD-ES|iPhone 18 Pro Max 256 gb бургунди eSim": 1380,
+  "PH-AP-IP18PM-256-RD|iPhone 18 Pro Max 256 gb бургунди": 1515,
+  "PH-AP-IP18PM-256-WH-ES|iPhone 18 Pro Max 256 gb серебристый eSim": 1370,
+  "PH-AP-IP18PM-256-WH|iPhone 18 Pro Max 256 gb серебристый": 1490,
+  "PH-AP-IP18PM-2TB-BK-ES|iPhone 18 Pro Max 2 ТБ черный eSim": 2750,
+  "PH-AP-IP18PM-2TB-BK|iPhone 18 Pro Max 2 ТБ черный": 2750,
+  "PH-AP-IP18PM-2TB-RD-ES|iPhone 18 Pro Max 2 ТБ бургунди eSim": 2800,
+  "PH-AP-IP18PM-512-BK-ES|iPhone 18 Pro Max 512 gb черный eSim": 1620,
+  "PH-AP-IP18PM-512-BK|iPhone 18 Pro Max 512 gb черный": 1710,
+  "PH-AP-IP18PM-512-BL-ES|iPhone 18 Pro Max 512 gb голубой eSim": 1620,
+  "PH-AP-IP18PM-512-RD-ES|iPhone 18 Pro Max 512 gb бургунди eSim": 1620,
+  "PH-AP-IP18PM-512-RD|iPhone 18 Pro Max 512 gb бургунди": 1750,
+  "PH-AP-IP18PM-512-WH-ES|iPhone 18 Pro Max 512 gb серебристый eSim": 1620,
+  "PH-AP-IP18PM-512-WH|iPhone 18 Pro Max 512 gb серебристый": 1750,
+  "PH-AP-IPAIR-256-BK|iPhone Air 256 gb черный": 900,
+  "PH-AP-IPAIR-256-BL-ES|IPHONE 17 AIR 256GB SKY BLUE": 900,
+  "PH-AP-IPAIR-256-WH|IPHONE 17 AIR 256GB WHITE": 900,
+  "PH-CNON-PWSHT-G7MARK3|Canon PowerShot G7 X Mark III": 1220,
+  "PH-SMSN-S26U-256-BK|Samsung S26 Ultra 256gb чёрный": 970,
+  "PH-SMSN-S26U-256-WH|Samsung S26 Ultra 256gb белый": 970,
+  "PH-SMSN-S26U-512-BK|Samsung S26 Ultra 512gb чёрный": 1120,
+  "PH-SMSN-S26U-512-WH|Samsung S26 Ultra 512gb белый": 1120,
+  "TB-AP-IPD-128-GY|iPad 11 128gb WiFi 2025 серый": 465,
+  "TB-AP-IPD-128-PK|iPad 11 128gb WiFi 2025 розовый": 465,
+  "TB-AP-IPDA-M4-256-WF-GY|iPad air 11 m4 256g WiFi серый": 835,
+  "TB-AP-IPDPR-M5-11-256-WF-BK|IPAD PRO 11\"M5 WIFI 256GB Чёрный": 1150,
+  "TB-AP-IPDPR-M5-13-256-5G-GY|ipad pro 13 m5 256g 5G серый": 1340,
+  "WA-AP-WSE2-40-BK|Se 3 40 black": 245,
+  "WA-AP-WSE2-40-ST|Se 3 40 starlight": 245,
+  "WA-AP-WSE3-44-BK|Se 3 Gen3 44 black": 275,
+  "WA-AP-WSE3-44-SL|Se 3 Gen3 44 starlight": 275,
+  "WA-GR-FOR970|Forerunner 970": 610,
+  "WA-GR-GFX8-43-SB|Garmin Fenix 8 43 Amoled sapphire": 800,
+  "WA-GR-GFX8-47-OR|Garmin Fenix 8 47 Amoled sapphire": 800,
+  "|AirPods 5 ANC": 136,
+  "|Beats Studio Pro black": 220,
+  "|Beats Studio Pro white": 220,
+  "|Dji osmo Pocket 4 Creator Combo": 522,
+  "|Dji osmo Pocket 4 Standart": 431,
+  "|Dji osmo Pocket 4p Standart": 551,
+  "|Dji osmo Pocket 4p Vlog Combo": 653,
+  "|Dyson Пылесос V16 Piston Animal": 730,
+  "|Dyson Пылесос V16 Piston Animal Submarine": 870,
+  "|Garmin Fenix 8 51 Amoled sapphire": 900,
+  "|Google Fitbit Air красный": 131,
+  "|Google Fitbit Air синий": 131,
+  "|Google Fitbit Air черный": 131,
+  "|IPAD PRO 11\"M5 256GB Серый 5G": 1280,
+  "|IPAD PRO 11\"M5 256GB Чёрный 5G": 1280,
+  "|IPAD PRO 11\"M5 WIFI 256GB Серый": 1150,
+  "|IPAD PRO 11\"M5 WIFI 512GB Серый": 1280,
+  "|IPAD PRO 11\"M5 WIFI 512GB Чёрный": 1280,
+  "|MACBOOK NEO 8/256 GB SILVER": 740,
+  "|Meta Oakley Vanguard Black / Prizm 24K S52": 534,
+  "|Meta Oakley Vanguard White / Prizm Black S52": 489,
+  "|Meta Starfire Kylie Edition 2026 Black": 511,
+  "|Meta Starfire Kylie Edition 2026 Transition Gray": 568,
+  "|Poco X8 Pro max 12/512gb чёрный": 545,
+  "|Samsung A57 5G 8/256 гб белый": 440,
+  "|Samsung A57 5G 8/256 гб чёрный": 440,
+  "|Sony WH-CH720N": 90,
+  "|Xiaomi Note 15 pro 8+256gb black": 290,
+  "|Xiaomi Note 15 pro 8+256gb gray": 290,
+  "|Xiaomi Note 17 8/256gb black": 260,
+  "ы|Poco X8 pro 8/256gb чёрный": 420
  },
  "mostovoyshopp": {
   "12 42 gold": {
