@@ -80,12 +80,14 @@ def iphone_sig(text):
                  r"magic|клавиатур|keyboard|pencil|samsung|vivo|honor|велосипед", t):
         return None
     explicit = re.search(r"i?phone|айфон", t)
-    shorthand = re.search(r"(?:^|[\s·])(1[3-9]e?|air)\s*(pro\s*max|pro|pm|plus)?\s*\d+\s*(gb|g|tb|гб|тб)?", t) \
+    shorthand = re.search(r"(?:^|[\s·])(1[3-9]e?|air|duo)\s*(pro\s*max|pro|pm|plus)?\s*[-–]?\s*\d+\s*(gb|g|tb|гб|тб)?", t) \
         and storage_of(t)
     if not (explicit or shorthand):
         return None
     t = t.replace("аir", "air").replace("рro", "pro").replace("мах", "max").replace("рrо", "pro")
-    if re.search(r"\bair\b", t) and not re.search(r"mac", t):
+    if re.search(r"\bduo\b|\bдуо\b", t):                # iPhone Duo — своя модель без номера
+        model, variant = "duo", "duo"
+    elif re.search(r"\bair\b", t) and not re.search(r"mac", t):
         model, variant = "air", "air"
     else:
         m = re.search(r"(?:iphone\s*|(?<=\s))(1[3-9])(e)?(?=[\s\-a-zа-я])", t)
