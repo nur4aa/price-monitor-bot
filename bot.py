@@ -389,12 +389,21 @@ def send(text):
         print("──── сообщение ────\n" + text + "\n")
         return
     for chunk in split_message(text):
-        r = requests.post(f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage",
-                          json={"chat_id": CHAT_ID, "text": chunk, "parse_mode": "HTML",
-                                "disable_web_page_preview": True}, timeout=30)
-        if not r.ok:
-            print("Ошибка Telegram:", r.text, file=sys.stderr)
-            r.raise_for_status()
+        for attempt in range(4):                     # сеть иногда обрывается — пробуем ещё
+            try:
+                r = requests.post(f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage",
+                                  json={"chat_id": CHAT_ID, "text": chunk, "parse_mode": "HTML",
+                                        "disable_web_page_preview": True}, timeout=30)
+                if r.ok:
+                    break
+                print("Ошибка Telegram:", r.status_code, r.text[:200], file=sys.stderr)
+                if r.status_code < 500 and r.status_code != 429:
+                    break                            # ошибка в самом сообщении — повтор не поможет
+            except requests.RequestException as ex:
+                print("Сеть Telegram:", ex, file=sys.stderr)
+            time.sleep(3 * (attempt + 1))
+        else:
+            print("Сообщение так и не отправлено:", chunk[:120], file=sys.stderr)
         time.sleep(1)
 
 
