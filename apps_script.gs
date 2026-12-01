@@ -9,7 +9,7 @@
  * Боевую таблицу скрипт только ЧИТАЕТ.
  */
 const SECRET = 'ЗАМЕНИТЕ_НА_СЕКРЕТ';  // ключ из секрета GitHub SHEETS_KEY                         // тот же, что в секрете GitHub SHEETS_KEY
-const MAIN_ID = '1SrW_pUVhyOGwTLUJeJApySRn0cpUKHeeX4QFiS-uN1s'; // боевая «Ассортимент Optima Market»
+const MAIN_ID = '1JsJU3PU4qrNT0lWkOkVzsfr-dX6-5fYj3x45NdMhQhU'; // боевая «Ассортимент Optima Market | ТЕСТ связей по SKU»
 const OWN_ID = '1_Cy75Sw0Rtpd7gAOqEhf1hdGYp5VnFEAtEey9-ScI1w';  // «Цены конкурентов» (опт)
 const RETAIL_ID = '1ISN0jeN88t43wVOBk068imnNTRhTYRBpJEop_Bmbh7w'; // «Розница — Optima Market vs маркетплейсы»
 const MAIN_SHEET = 'Конкурентный анализ';
@@ -26,11 +26,11 @@ function doGet(e) {
   if (!e || e.parameter.key !== SECRET) return json_({ error: 'forbidden' });
   const main = SpreadsheetApp.openById(MAIN_ID).getSheetByName(MAIN_SHEET);
   const rate = Number(String(main.getRange('D1').getValue()).replace(',', '.')) || 88;
-  const data = main.getRange(4, 1, main.getLastRow() - 3, 7).getDisplayValues();
+  const data = main.getRange(4, 1, main.getLastRow() - 3, 9).getDisplayValues();
   const ours = data.map((r, i) => ({
     row: i + 4, sku: r[0].trim(), name: r[1].trim(),
     price: Number(String(r[4]).replace(/[^\d.,]/g, '').replace(',', '.')) || null,
-    sale: Number(String(r[6]).replace(/[^\d]/g, '')) || null,   // G — продажная цена, сом
+    sale: Number(String(r[8]).replace(/[^\d]/g, '')) || null,   // I «Optima Market» — продажная цена, сом
   })).filter(o => o.name);
 
   const overrides = {};

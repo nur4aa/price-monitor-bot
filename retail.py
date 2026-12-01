@@ -108,7 +108,7 @@ def main():
         table = sheets.load()
     ours = [o for o in table["ours"] if o.get("sale")]
     if not ours or "sale" not in table["ours"][0]:
-        sys.exit("Apps Script не отдаёт продажную цену (столбец G) — обновите код скрипта")
+        sys.exit("Apps Script не отдаёт продажную цену (столбец I «Optima Market») — обновите код скрипта")
     if LIMIT:
         ours = ours[:LIMIT]
     print(f"Розница: {len(ours)} наших товаров с ценой G")
@@ -117,7 +117,7 @@ def main():
     cmp_rows, offer_rows, snap = build(ours, found)
     if test_file:
         for r in cmp_rows:
-            print(f"  {r[0][:45]:<45} G={r[2]:>7}  OM={r[3]!s:>7}({r[4]})  MM={r[6]!s:>7}({r[7]})  {r[11]} {r[16]}")
+            print(f"  {r[0][:45]:<45} I={r[2]:>7}  OM={r[3]!s:>7}({r[4]})  MM={r[6]!s:>7}({r[7]})  {r[11]} {r[16]}")
         for o in ours:
             rec = found.get(o["row"], {})
             if rec.get("om_err") or rec.get("mm_err"):
@@ -147,13 +147,13 @@ def main():
     # ── запись в файл «Розница» ──
     now = datetime.now(BISHKEK).strftime("%d.%m.%Y %H:%M")
     cnt = {s: sum(1 for r in cmp_rows if r[11].startswith(s)) for s in ("🔴", "🟡", "🟢", "⚪")}
-    head = [["Наше наименование", "SKU", "Наша цена G, сом", "O!Market мин, сом", "O!Market предложений",
+    head = [["Наше наименование", "SKU", "Наша цена I, сом", "O!Market мин, сом", "O!Market предложений",
              "O!Store, сом", "MMarket мин, сом", "MMarket предложений", "Мин. на рынке, сом",
              "Разница, сом", "Разница, %", "Статус", "Где дешевле", "Ссылка O!Market",
              "Ссылка O!Store", "Ссылка MMarket", "Сопоставление"]]
     writes = [
         {"file": "retail", "sheet": "Сравнение", "startRow": 1, "values": [
-            ["Розница: наша продажная цена (G) vs O!Market и MMarket"],
+            ["Розница: наша продажная цена (I «Optima Market») vs O!Market и MMarket"],
             [f"Обновлено {now}. 🔴 мы дороже >3% · 🟡 ±3% · 🟢 мы дешевле >3%. «Мин. на рынке» — самое "
              f"дешёвое предложение на O!Market и MMarket. «проверить» — у предложения не указаны цвет/SIM."]]},
         {"file": "retail", "sheet": "Сравнение", "startRow": 3, "values": head + cmp_rows, "clear": True},
@@ -162,7 +162,7 @@ def main():
             + offer_rows},
         {"file": "retail", "sheet": "Сводка", "startRow": 1, "values": [
             [f"Розничный анализ — {now}", ""],
-            ["Наших товаров с продажной ценой (G)", len(ours)],
+            ["Наших товаров с продажной ценой (I)", len(ours)],
             ["Найдены хотя бы на одном маркетплейсе", len(cmp_rows)],
             ["🔴 Мы дороже рынка более чем на 3%", cnt["🔴"]],
             ["🟡 На уровне (±3%)", cnt["🟡"]],
