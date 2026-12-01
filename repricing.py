@@ -130,7 +130,7 @@ def run(state, data, links, send, quiet=False, today=""):
         send(f"💲 <b>Цены в боевой (E = поставщик + {MARKUP:g}$)</b> — {today}\n\n" + "\n".join(lines))
     print(f"Переоценка: {'первый запуск, запомнил минимумы' if first else ''} "
           f"изменено {len(done)}, на проверку {len(check)}, не записано {len(missed)}")
-    if not quiet:
+    if not quiet or first:      # базу минимумов можно запомнить и в тихом запуске — она ничего не меняет
         state["_reprice"] = memory
     return done, check
 
