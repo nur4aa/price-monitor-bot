@@ -14,7 +14,7 @@
    "cur": "$",
    "name": "17 Pro Max 256 E sim",
    "post": 351,
-   "price": 1190
+   "price": 1220
   },
   "17 pro max 512 e sim": {
    "avail": true,
@@ -23,22 +23,6 @@
    "name": "17 Pro Max 512 E sim",
    "post": 351,
    "price": 1430
-  },
-  "17 pro max 512 e sim #2": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "17 Pro Max 512 E sim",
-   "post": 351,
-   "price": 1390
-  },
-  "17pro max 256 sim": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "17Pro Max 256 sim",
-   "post": 351,
-   "price": 1310
   },
   "airpods 4": {
    "avail": true,
@@ -278,7 +262,7 @@
    "cur": "$",
    "name": "GARMIN Fenix 9 Pro · 43m Gold (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1040
+   "price": 1030
   },
   "garmin fenix 9 pro 47m black 1 ремешок силикон": {
    "avail": true,
@@ -294,7 +278,7 @@
    "cur": "$",
    "name": "GARMIN Fenix 9 Pro · 47m Silver (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1080
+   "price": 1060
   },
   "garmin fenix 9 pro 47m silver inreach 2 ремешок силикон+кожа": {
    "avail": true,
@@ -311,6 +295,22 @@
    "name": "GARMIN · Garmin Cirqa (Работает без Подписки)",
    "post": 339,
    "price": 22500
+  },
+  "garmin marq gen 3 commander": {
+   "avail": true,
+   "cat": "Garmin",
+   "cur": "$",
+   "name": "GARMIN MARQ GEN 3 · COMMANDER",
+   "post": 339,
+   "price": 4000
+  },
+  "garmin marq gen 3 diver": {
+   "avail": true,
+   "cat": "Garmin",
+   "cur": "$",
+   "name": "GARMIN MARQ GEN 3 · DIVER",
+   "post": 339,
+   "price": 4000
   },
   "garmin tactix 8 / 51m cerakote slate gray": {
    "avail": true,
@@ -718,7 +718,7 @@
    "cur": "сом",
    "name": "Sony PlayStation · PS 5 PRO 2 TB",
    "post": 340,
-   "price": 134900
+   "price": 135900
   },
   "sony playstation ps 5 slim 1 tb disc": {
    "avail": true,
@@ -726,7 +726,7 @@
    "cur": "сом",
    "name": "Sony PlayStation · PS 5 Slim 1 TB Disc",
    "post": 340,
-   "price": 72900
+   "price": 73900
   },
   "sony wh 1000xm6": {
    "avail": true,
@@ -765,22 +765,6 @@
    "cat": "Garmin",
    "cur": "$",
    "name": "Venu 4 / 41m Gold (2-Ремешка Кожа+Силикон)",
-   "post": 339,
-   "price": 500
-  },
-  "venu 4 / 45m black 1 ремешок силикон": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "Venu 4 / 45m Black (1-Ремешок Силикон)",
-   "post": 339,
-   "price": 450
-  },
-  "venu 4 / 45m black 2 ремешка кожа+силикон": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "Venu 4 / 45m Black (2-Ремешка Кожа+Силикон)",
    "post": 339,
    "price": 500
   },
@@ -862,7 +846,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro 256",
    "post": 351,
-   "price": 1380
+   "price": 1370
   },
   "обычная 1 sim + esim 18 pro 512": {
    "avail": true,
@@ -878,7 +862,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 1TB",
    "post": 351,
-   "price": 2250
+   "price": 2240
   },
   "обычная 1 sim + esim 18 pro max 256 black": {
    "avail": true,
@@ -886,7 +870,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Black",
    "post": 351,
-   "price": 1495
+   "price": 1490
   },
   "обычная 1 sim + esim 18 pro max 256 burgundy": {
    "avail": true,
@@ -894,7 +878,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Burgundy",
    "post": 351,
-   "price": 1515
+   "price": 1510
   },
   "обычная 1 sim + esim 18 pro max 256 glacier": {
    "avail": true,
@@ -902,7 +886,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Glacier",
    "post": 351,
-   "price": 1515
+   "price": 1510
   },
   "обычная 1 sim + esim 18 pro max 256 silver": {
    "avail": true,
@@ -1005,22 +989,6 @@
    "post": 337,
    "price": 870
   },
-  "стайлер dyson hs09 airwrap coanda 2x 2026 год ceramic pink": {
-   "avail": true,
-   "cat": "Dyson",
-   "cur": "$",
-   "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2026 год) · Ceramic Pink",
-   "post": 337,
-   "price": 530
-  },
-  "стайлер dyson hs09 airwrap coanda 2x 2026 год jasper plum": {
-   "avail": true,
-   "cat": "Dyson",
-   "cur": "$",
-   "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2026 год) · Jasper Plum",
-   "post": 337,
-   "price": 530
-  },
   "стайлер dyson hs09 airwrap coanda 2x 2026 год обновленная версия burgundy +": {
    "avail": true,
    "cat": "Dyson",
@@ -1029,6 +997,14 @@
    "post": 337,
    "price": 600
   },
+  "стайлер dyson hs09 airwrap coanda 2x 2026 год обновленная версия ceramic pink": {
+   "avail": true,
+   "cat": "Dyson",
+   "cur": "$",
+   "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2026 год) · Обновленная версия · Ceramic Pink",
+   "post": 337,
+   "price": 530
+  },
   "стайлер dyson hs09 airwrap coanda 2x 2026 год обновленная версия ceramic pink +": {
    "avail": true,
    "cat": "Dyson",
@@ -1036,6 +1012,14 @@
    "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2026 год) · Обновленная версия · Ceramic Pink +",
    "post": 337,
    "price": 600
+  },
+  "стайлер dyson hs09 airwrap coanda 2x 2026 год обновленная версия jasper plum": {
+   "avail": true,
+   "cat": "Dyson",
+   "cur": "$",
+   "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2026 год) · Обновленная версия · Jasper Plum",
+   "post": 337,
+   "price": 530
   },
   "стайлер dyson hs09 airwrap coanda 2x 2026 год обновленная версия jasper plum +": {
    "avail": true,
@@ -1307,7 +1291,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 512",
    "post": 351,
-   "price": 1620
+   "price": 1610
   }
  },
  "_meta": {
@@ -1333,8 +1317,8 @@
   "AC-YA-YMN3-GY|Яндекс Мини 3 Серый": 106,
   "AC-YA-YMN3-PR|Яндекс Мини 3 Лиловый": 106,
   "CN-SN-DLSNSE-WH|PS 5 Dual Sense белый": 66,
-  "CN-SN-PSIM-1TB|Sony Playstation Slim 1TB": 828,
-  "CN-SN-PSPR-2TB|Sony Playstation Pro 2TB": 1533,
+  "CN-SN-PSIM-1TB|Sony Playstation Slim 1TB": 830,
+  "CN-SN-PSPR-2TB|Sony Playstation Pro 2TB": 1544,
   "GLS-META-WFRGEN2-BKGRDNT-50|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 50": 392,
   "GLS-META-WFRGEN2-BKGRDNT-53|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 53": 392,
   "GLS-META-WFRGEN2-SHNYBKTRNSTN-GR-50|Meta RayBan Wayfarar Gen 2 Shiny Black Transition Graph Green 50": 409,
@@ -1356,23 +1340,23 @@
   "PH-AP-IP17P-512-OR|iPhone 17 Pro 512 гб оранжевый": 1280,
   "PH-AP-IP17PM-256-BL-ES|iPhone 17 Рrо Мах 256 gb темно-синий eSim": 1190,
   "PH-AP-IP17PM-256-BL|iPhone 17 Pro Max 256 гб темно-синий": 1300,
-  "PH-AP-IP17PM-256-GR-ES|iPhone 17 Рrо Мах 256 gb серебристый eSim": 1190,
-  "PH-AP-IP17PM-256-GR|iPhone 17 Pro Max 256 гб серебристый": 1310,
-  "PH-AP-IP17PM-256-OR-ES|Phone 17 Рrо Мах 256 gb оранжевый eSim": 1190,
+  "PH-AP-IP17PM-256-GR-ES|iPhone 17 Рrо Мах 256 gb серебристый eSim": 1220,
+  "PH-AP-IP17PM-256-GR|iPhone 17 Pro Max 256 гб серебристый": 1330,
+  "PH-AP-IP17PM-256-OR-ES|Phone 17 Рrо Мах 256 gb оранжевый eSim": 1220,
   "PH-AP-IP17PM-256-OR|iPhone 17 Pro Max 256 гб оранжевый": 1280,
-  "PH-AP-IP17PM-512-BL-ES|iPhone 17 Pro Мах 512 gb темно-синий eSim": 1390,
-  "PH-AP-IP17PM-512-GR-ES|iPhone 17 Рrо Мах 512 gb серебристый eSim": 1390,
-  "PH-AP-IP17PM-512-OR-ES|iPhone 17 Рrо Мах 512 gb оранжевый eSim": 1390,
+  "PH-AP-IP17PM-512-BL-ES|iPhone 17 Pro Мах 512 gb темно-синий eSim": 1430,
+  "PH-AP-IP17PM-512-GR-ES|iPhone 17 Рrо Мах 512 gb серебристый eSim": 1430,
+  "PH-AP-IP17PM-512-OR-ES|iPhone 17 Рrо Мах 512 gb оранжевый eSim": 1430,
   "PH-AP-IP18P-1TB-RD-ES|iPhone 18 Pro 1 ТБ бургунди eSim": 1900,
   "PH-AP-IP18P-1TB-RD|iPhone 18 Pro 1 ТБ бургунди": 2100,
   "PH-AP-IP18P-256-BK-ES|iPhone 18 Pro 256 gb черный eSim": 1300,
-  "PH-AP-IP18P-256-BK|iPhone 18 Pro 256 gb черный": 1380,
+  "PH-AP-IP18P-256-BK|iPhone 18 Pro 256 gb черный": 1370,
   "PH-AP-IP18P-256-BL-ES|iPhone 18 Pro 256 gb голубой eSim": 1295,
-  "PH-AP-IP18P-256-BL|iPhone 18 Pro 256 gb голубой": 1380,
+  "PH-AP-IP18P-256-BL|iPhone 18 Pro 256 gb голубой": 1370,
   "PH-AP-IP18P-256-RD-ES|iPhone 18 Pro 256 gb бургунди eSim": 1310,
-  "PH-AP-IP18P-256-RD|iPhone 18 Pro 256 gb бургунди": 1380,
+  "PH-AP-IP18P-256-RD|iPhone 18 Pro 256 gb бургунди": 1370,
   "PH-AP-IP18P-256-WH-ES|iPhone 18 Pro 256 gb серебристый eSim": 1295,
-  "PH-AP-IP18P-256-WH|iPhone 18 Pro 256 gb белый": 1380,
+  "PH-AP-IP18P-256-WH|iPhone 18 Pro 256 gb белый": 1370,
   "PH-AP-IP18P-512-BK-ES|iPhone 18 Pro 512 gb черный eSim": 1520,
   "PH-AP-IP18P-512-BK|iPhone 18 Pro 512 gb черный": 1630,
   "PH-AP-IP18P-512-BL-ES|iPhone 18 Pro 512 gb голубой eSim": 1530,
@@ -1382,31 +1366,31 @@
   "PH-AP-IP18P-512-WH-ES|iPhone 18 Pro 512 gb серебристый eSim": 1530,
   "PH-AP-IP18P-512-WH|iPhone 18 Pro 512 gb белый": 1630,
   "PH-AP-IP18PM-1TB-BK-ES|iPhone 18 Pro Max 1 ТБ черный eSim": 2090,
-  "PH-AP-IP18PM-1TB-BK|iPhone 18 Pro Max 1 ТБ черный": 2250,
+  "PH-AP-IP18PM-1TB-BK|iPhone 18 Pro Max 1 ТБ черный": 2240,
   "PH-AP-IP18PM-1TB-BL-ES|iPhone 18 Pro Max 1 ТБ голубой eSim": 2090,
-  "PH-AP-IP18PM-1TB-BL|iPhone 18 Pro Max 1 ТБ голубой": 2250,
+  "PH-AP-IP18PM-1TB-BL|iPhone 18 Pro Max 1 ТБ голубой": 2240,
   "PH-AP-IP18PM-1TB-RD-ES|iPhone 18 Pro Max 1 ТБ бургунди eSim": 2090,
-  "PH-AP-IP18PM-1TB-RD|iPhone 18 Pro Max 1 ТБ бургунди": 2250,
+  "PH-AP-IP18PM-1TB-RD|iPhone 18 Pro Max 1 ТБ бургунди": 2240,
   "PH-AP-IP18PM-1TB-WH-ES|iPhone 18 Pro Max 1 ТБ серебристый eSim": 2090,
-  "PH-AP-IP18PM-1TB-WH|iPhone 18 Pro Max 1 ТБ серебристый": 2250,
+  "PH-AP-IP18PM-1TB-WH|iPhone 18 Pro Max 1 ТБ серебристый": 2240,
   "PH-AP-IP18PM-256-BK-ES|iPhone 18 Pro Max 256 gb черный eSim": 1390,
-  "PH-AP-IP18PM-256-BK|iPhone 18 Pro Max 256 gb черный": 1495,
+  "PH-AP-IP18PM-256-BK|iPhone 18 Pro Max 256 gb черный": 1490,
   "PH-AP-IP18PM-256-BL-ES|iPhone 18 Pro Max 256 gb голубой eSim": 1370,
-  "PH-AP-IP18PM-256-BL|iPhone 18 Pro Max 256 gb голубой": 1515,
+  "PH-AP-IP18PM-256-BL|iPhone 18 Pro Max 256 gb голубой": 1510,
   "PH-AP-IP18PM-256-RD-ES|iPhone 18 Pro Max 256 gb бургунди eSim": 1380,
-  "PH-AP-IP18PM-256-RD|iPhone 18 Pro Max 256 gb бургунди": 1515,
+  "PH-AP-IP18PM-256-RD|iPhone 18 Pro Max 256 gb бургунди": 1510,
   "PH-AP-IP18PM-256-WH-ES|iPhone 18 Pro Max 256 gb серебристый eSim": 1370,
   "PH-AP-IP18PM-256-WH|iPhone 18 Pro Max 256 gb серебристый": 1490,
   "PH-AP-IP18PM-2TB-BK|iPhone 18 Pro Max 2 ТБ черный": 2750,
   "PH-AP-IP18PM-2TB-BL|iPhone 18 Pro Max 2 ТБ голубой": 2750,
   "PH-AP-IP18PM-2TB-RD-ES|iPhone 18 Pro Max 2 ТБ бургунди eSim": 2800,
-  "PH-AP-IP18PM-512-BK-ES|iPhone 18 Pro Max 512 gb черный eSim": 1620,
+  "PH-AP-IP18PM-512-BK-ES|iPhone 18 Pro Max 512 gb черный eSim": 1610,
   "PH-AP-IP18PM-512-BK|iPhone 18 Pro Max 512 gb черный": 1710,
-  "PH-AP-IP18PM-512-BL-ES|iPhone 18 Pro Max 512 gb голубой eSim": 1620,
+  "PH-AP-IP18PM-512-BL-ES|iPhone 18 Pro Max 512 gb голубой eSim": 1610,
   "PH-AP-IP18PM-512-BL|iPhone 18 Pro Max 512 gb голубой": 1750,
-  "PH-AP-IP18PM-512-RD-ES|iPhone 18 Pro Max 512 gb бургунди eSim": 1620,
+  "PH-AP-IP18PM-512-RD-ES|iPhone 18 Pro Max 512 gb бургунди eSim": 1610,
   "PH-AP-IP18PM-512-RD|iPhone 18 Pro Max 512 gb бургунди": 1750,
-  "PH-AP-IP18PM-512-WH-ES|iPhone 18 Pro Max 512 gb серебристый eSim": 1620,
+  "PH-AP-IP18PM-512-WH-ES|iPhone 18 Pro Max 512 gb серебристый eSim": 1610,
   "PH-AP-IP18PM-512-WH|iPhone 18 Pro Max 512 gb серебристый": 1750,
   "PH-AP-IPAIR-256-BK|iPhone Air 256 gb черный": 900,
   "PH-AP-IPAIR-256-BL|iPhone Air 256 gb sky blue": 900,
@@ -1426,13 +1410,13 @@
   "WA-AP-WSE3-44-BK|Se 3 Gen3 44 black": 275,
   "WA-AP-WSE3-44-SL|Se 3 Gen3 44 starlight": 275,
   "WA-GR-FOR970|Forerunner 970": 610,
-  "WA-GR-GFX8-43-SB|Garmin Fenix 8 43 Amoled sapphire": 800,
+  "WA-GR-GFX8-43-SB|Garmin Fenix 8 43 Amoled sapphire": 950,
   "WA-GR-GFX8-47-OR|Garmin Fenix 8 47 Amoled sapphire": 800,
   "|AirPods 5 ANC": 136,
-  "|Apple Watch  ULTRA 4 49MM Natural": 794,
+  "|Apple Watch  ULTRA 4 49MM Natural": 790,
   "|Apple Watch 12 42mm Bronze": 410,
-  "|Apple Watch 12 42mm Gold": 410,
-  "|Apple Watch 12 46mm Black": 450,
+  "|Apple Watch 12 42mm Gold": 400,
+  "|Apple Watch 12 46mm Black": 445,
   "|Beats Studio Pro black": 220,
   "|Beats Studio Pro white": 220,
   "|Dji osmo Pocket 4 Standart": 431,
@@ -1440,10 +1424,10 @@
   "|Dji osmo Pocket 4p Vlog Combo": 653,
   "|Dyson Пылесос V16 Piston Animal": 730,
   "|Dyson Пылесос V16 Piston Animal Submarine": 870,
-  "|Garmin Fenix 8 51 Amoled sapphire": 900,
-  "|Garmin Fenix 9 pro 43 mm Gold with silicone band": 1040,
-  "|Garmin Fenix 9 pro 43 mm Silver with silicone band": 1040,
-  "|Garmin Fenix 9 pro 47 mm Silver with silicone band": 1080,
+  "|Garmin Fenix 8 51 Amoled sapphire": 950,
+  "|Garmin Fenix 9 pro 43 mm Gold with silicone band": 1030,
+  "|Garmin Fenix 9 pro 43 mm Silver with silicone band": 1030,
+  "|Garmin Fenix 9 pro 47 mm Silver with silicone band": 1060,
   "|Garmin Venu 4 41mm Silver with silicone band": 460,
   "|Google Fitbit Air красный": 131,
   "|Google Fitbit Air синий": 131,
@@ -1465,12 +1449,12 @@
   "|Xiaomi Note 15 pro 8+256gb black": 290,
   "|Xiaomi Note 15 pro 8+256gb gray": 290,
   "|Xiaomi Note 17 8/256gb black": 260,
-  "|iPhone Duo 1 TB белый": 3150,
-  "|iPhone Duo 1 TB синий": 3150,
-  "|iPhone Duo 256 gb белый": 2290,
-  "|iPhone Duo 256 gb синий": 2290,
-  "|iPhone Duo 512 gb белый": 2590,
-  "|iPhone Duo 512 gb синий": 2590,
+  "|iPhone Duo 1 TB белый": 3140,
+  "|iPhone Duo 1 TB синий": 3140,
+  "|iPhone Duo 256 gb белый": 2270,
+  "|iPhone Duo 256 gb синий": 2270,
+  "|iPhone Duo 512 gb белый": 2580,
+  "|iPhone Duo 512 gb синий": 2580,
   "чё|Dji osmo Pocket 4 Creator Combo": 522,
   "ы|Poco X8 pro 8/256gb чёрный": 420
  },
@@ -1481,7 +1465,7 @@
    "cur": "$",
    "name": "12 42 gold",
    "post": 438,
-   "price": 410
+   "price": 400
   },
   "12 46 blk": {
    "avail": true,
@@ -1489,7 +1473,7 @@
    "cur": "$",
    "name": "12 46 blk",
    "post": 438,
-   "price": 450
+   "price": 445
   },
   "18 pro 1tb burgundy e sim": {
    "avail": true,
@@ -1625,7 +1609,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Black",
    "post": 447,
-   "price": 1620
+   "price": 1610
   },
   "18 pro max 512gb e sim burgundy": {
    "avail": true,
@@ -1633,7 +1617,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Burgundy",
    "post": 447,
-   "price": 1620
+   "price": 1610
   },
   "18 pro max 512gb e sim glacier": {
    "avail": true,
@@ -1641,7 +1625,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Glacier",
    "post": 447,
-   "price": 1620
+   "price": 1610
   },
   "18 pro max 512gb e sim silver": {
    "avail": true,
@@ -1761,7 +1745,7 @@
    "cur": "сом",
    "name": "CIRQA MIX COLORS",
    "post": 437,
-   "price": 22500
+   "price": 22000
   },
   "dji mic mini 2 dual камера+телефон": {
    "avail": true,
@@ -1859,46 +1843,6 @@
    "post": 437,
    "price": 1000
   },
-  "garmin fenix 8 pro series 47m amoled/sapphire gray titanium blk gray": {
-   "avail": true,
-   "cat": "GARMIN",
-   "cur": "$",
-   "name": "Garmin Fenix 8 Pro series · 47m Amoled/Sapphire Gray titanium , blk gray",
-   "post": 437,
-   "price": 880
-  },
-  "garmin fenix 8 pro series 51m amoled/sapphire 2 ремешка кожа + силикон": {
-   "avail": true,
-   "cat": "GARMIN",
-   "cur": "$",
-   "name": "Garmin Fenix 8 Pro series · 51m Amoled/Sapphire (2-Ремешка Кожа + Силикон)",
-   "post": 437,
-   "price": 1000
-  },
-  "garmin fenix 8 pro series 51m amoled/sapphire gray titanium blk gray": {
-   "avail": true,
-   "cat": "GARMIN",
-   "cur": "$",
-   "name": "Garmin Fenix 8 Pro series · 51m Amoled/Sapphire Gray titanium , Blk gray",
-   "post": 437,
-   "price": 1000
-  },
-  "garmin fenix 8 series 43 amoled/sapphire 💛": {
-   "avail": true,
-   "cat": "GARMIN",
-   "cur": "$",
-   "name": "Garmin Fenix 8 series · 43 Amoled/sapphire 💛",
-   "post": 437,
-   "price": 800
-  },
-  "garmin fenix 8 series 43m amoled/sapphire 💛 два ремешка кожа + силикон": {
-   "avail": true,
-   "cat": "GARMIN",
-   "cur": "$",
-   "name": "Garmin Fenix 8 series · 43m Amoled/Sapphire 💛 (Два ремешка Кожа + Силикон)",
-   "post": 437,
-   "price": 950
-  },
   "garmin fenix 8 series 47m amoled/sapphire silver gray": {
    "avail": true,
    "cat": "GARMIN",
@@ -1915,14 +1859,6 @@
    "post": 437,
    "price": 1000
   },
-  "garmin fenix 8 series 51m amoled/sapphire gray titanium orange": {
-   "avail": true,
-   "cat": "GARMIN",
-   "cur": "$",
-   "name": "Garmin Fenix 8 series · 51m Amoled/Sapphire Gray , titanium , orange",
-   "post": 437,
-   "price": 900
-  },
   "garmin fenix 8 series 51m amoled/sapphire два ремешка кожа+силикон": {
    "avail": true,
    "cat": "GARMIN",
@@ -1937,7 +1873,15 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 43 silver",
    "post": 437,
-   "price": 1040
+   "price": 1030
+  },
+  "garmin fenix 9 9 pro 9 pro 47 gray": {
+   "avail": true,
+   "cat": "GARMIN",
+   "cur": "$",
+   "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 Gray",
+   "post": 437,
+   "price": 1080
   },
   "garmin fenix 9 9 pro 9 pro 47 silver": {
    "avail": true,
@@ -1945,7 +1889,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 silver",
    "post": 437,
-   "price": 1080
+   "price": 1060
   },
   "garmin fenix 9 9 pro 9 pro 47 silver силикон + кожа ремешки": {
    "avail": true,
@@ -1977,7 +1921,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9pro 43 gold",
    "post": 437,
-   "price": 1040
+   "price": 1030
   },
   "garmin marq gen 2 adventurer": {
    "avail": true,
@@ -1994,6 +1938,22 @@
    "name": "GARMIN MARQ (Gen-2) · DAMASCUS",
    "post": 437,
    "price": 2350
+  },
+  "garmin marq gen 3 commander": {
+   "avail": true,
+   "cat": "GARMIN",
+   "cur": "$",
+   "name": "Garmin MARQ (gen-3) · Commander",
+   "post": 437,
+   "price": 4000
+  },
+  "garmin marq gen 3 diver": {
+   "avail": true,
+   "cat": "GARMIN",
+   "cur": "$",
+   "name": "Garmin MARQ (gen-3) · Diver",
+   "post": 437,
+   "price": 4000
   },
   "ht03 airstrait утюг+ фен ceramic pink": {
    "avail": true,
@@ -2889,7 +2849,7 @@
    "cur": "$",
    "name": "Watch ultra 4. black",
    "post": 438,
-   "price": 795
+   "price": 790
   },
   "watch ultra 4. natural": {
    "avail": true,
@@ -2897,7 +2857,7 @@
    "cur": "$",
    "name": "Watch ultra 4. natural",
    "post": 438,
-   "price": 795
+   "price": 790
   },
   "бритвы philips philips one blade x3": {
    "avail": true,
@@ -3120,7 +3080,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 1tb black",
    "post": 447,
-   "price": 2250
+   "price": 2240
   },
   "физическая сим + е сим 18 pm 1tb burgundy": {
    "avail": true,
@@ -3128,7 +3088,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 1tb Burgundy",
    "post": 447,
-   "price": 2250
+   "price": 2240
   },
   "физическая сим + е сим 18 pm 1tb glacier": {
    "avail": true,
@@ -3136,7 +3096,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 1tb Glacier",
    "post": 447,
-   "price": 2250
+   "price": 2240
   },
   "физическая сим + е сим 18 pm 1tb silver": {
    "avail": true,
@@ -3144,7 +3104,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 1tb silver",
    "post": 447,
-   "price": 2250
+   "price": 2240
   },
   "физическая сим + е сим 18 pm 256gb black": {
    "avail": true,
@@ -3152,7 +3112,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 256GB Black",
    "post": 447,
-   "price": 1495
+   "price": 1490
   },
   "физическая сим + е сим 18 pm 256gb burgundy": {
    "avail": true,
@@ -3160,7 +3120,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 256GB Burgundy",
    "post": 447,
-   "price": 1515
+   "price": 1510
   },
   "физическая сим + е сим 18 pm 256gb glacier": {
    "avail": true,
@@ -3168,7 +3128,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 256GB Glacier",
    "post": 447,
-   "price": 1515
+   "price": 1510
   },
   "физическая сим + е сим 18 pm 256gb silver": {
    "avail": true,
@@ -3240,7 +3200,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Black",
    "post": 447,
-   "price": 1380
+   "price": 1370
   },
   "физическая сим + е сим 18 pro 256gb burgundy": {
    "avail": true,
@@ -3248,7 +3208,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Burgundy",
    "post": 447,
-   "price": 1380
+   "price": 1370
   },
   "физическая сим + е сим 18 pro 256gb glacier": {
    "avail": true,
@@ -3256,7 +3216,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Glacier",
    "post": 447,
-   "price": 1380
+   "price": 1370
   },
   "физическая сим + е сим 18 pro 256gb silver": {
    "avail": true,
@@ -3264,7 +3224,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 pro 256Gb silver",
    "post": 447,
-   "price": 1380
+   "price": 1370
   },
   "физическая сим + е сим 18 pro 512gb black": {
    "avail": true,
@@ -3304,7 +3264,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · Duo 1TB",
    "post": 447,
-   "price": 3150
+   "price": 3140
   },
   "физическая сим + е сим duo 256gb": {
    "avail": true,
@@ -3312,7 +3272,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · Duo 256gb",
    "post": 447,
-   "price": 2290
+   "price": 2270
   },
   "физическая сим + е сим duo 512gb": {
    "avail": true,
@@ -3320,7 +3280,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · Duo 512gb",
    "post": 447,
-   "price": 2590
+   "price": 2580
   },
   "электронные сим esim 17 pro 256g 💙": {
    "avail": true,
@@ -3345,6 +3305,14 @@
    "name": "электронные сим (eSIM) · 17 pro max 256gb 💙",
    "post": 444,
    "price": 1190
+  },
+  "электронные сим esim 17 pro max 256gb 🤍": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "электронные сим (eSIM) · 17 pro max 256gb 🤍",
+   "post": 444,
+   "price": 1220
   },
   "яндекс дуо макс зеленый": {
    "avail": true,
