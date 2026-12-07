@@ -78,7 +78,7 @@
    "cur": "сом",
    "name": "Apple Watch · 12/42 Bronze",
    "post": 346,
-   "price": 36100
+   "price": 35200
   },
   "apple watch 12/42 gold": {
    "avail": true,
@@ -86,7 +86,7 @@
    "cur": "сом",
    "name": "Apple Watch · 12/42 Gold",
    "post": 346,
-   "price": 36100
+   "price": 35200
   },
   "apple watch 12/46 black": {
    "avail": true,
@@ -94,7 +94,7 @@
    "cur": "сом",
    "name": "Apple Watch · 12/46 Black",
    "post": 346,
-   "price": 39600
+   "price": 35200
   },
   "apple watch se/3 40m все цвета": {
    "avail": true,
@@ -118,7 +118,7 @@
    "cur": "сом",
    "name": "Apple Watch · Ultra 4/49m Black",
    "post": 346,
-   "price": 69900
+   "price": 69500
   },
   "apple watch ultra 4/49m natural": {
    "avail": true,
@@ -126,7 +126,7 @@
    "cur": "сом",
    "name": "Apple Watch · Ultra 4/49m Natural",
    "post": 346,
-   "price": 69900
+   "price": 69500
   },
   "beats studio pro": {
    "avail": true,
@@ -256,6 +256,14 @@
    "post": 327,
    "price": 1650
   },
+  "garmin cirqa работает без подписки": {
+   "avail": true,
+   "cat": "Garmin",
+   "cur": "сом",
+   "name": "Garmin Cirqa (Работает без Подписки)",
+   "post": 339,
+   "price": 22500
+  },
   "garmin fenix 8 43m amoled/sapphire два ремешка кожа + силикон": {
    "avail": true,
    "cat": "Garmin",
@@ -327,14 +335,6 @@
    "name": "GARMIN Fenix 9 Pro · 47m Silver INREACH (2-Ремешок Силикон+Кожа)",
    "post": 339,
    "price": 1220
-  },
-  "garmin garmin cirqa работает без подписки": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "сом",
-   "name": "GARMIN · Garmin Cirqa (Работает без Подписки)",
-   "post": 339,
-   "price": 22500
   },
   "garmin marq gen 3 commander": {
    "avail": true,
@@ -798,7 +798,7 @@
    "cur": "$",
    "name": "Venu 4 / 41m Gold (1-Ремешок Силикон)",
    "post": 339,
-   "price": 470
+   "price": 480
   },
   "venu 4 / 41m gold 2 ремешка кожа+силикон": {
    "avail": true,
@@ -806,7 +806,7 @@
    "cur": "$",
    "name": "Venu 4 / 41m Gold (2-Ремешка Кожа+Силикон)",
    "post": 339,
-   "price": 500
+   "price": 520
   },
   "камера dji osmo nano 128gb": {
    "avail": true,
@@ -886,7 +886,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro 256",
    "post": 351,
-   "price": 1370
+   "price": 1360
   },
   "обычная 1 sim + esim 18 pro 512": {
    "avail": true,
@@ -894,7 +894,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro 512",
    "post": 351,
-   "price": 1630
+   "price": 1610
   },
   "обычная 1 sim + esim 18 pro max 1tb": {
    "avail": true,
@@ -902,7 +902,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 1TB",
    "post": 351,
-   "price": 2240
+   "price": 2230
   },
   "обычная 1 sim + esim 18 pro max 256 black": {
    "avail": true,
@@ -910,7 +910,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Black",
    "post": 351,
-   "price": 1490
+   "price": 1470
   },
   "обычная 1 sim + esim 18 pro max 256 burgundy": {
    "avail": true,
@@ -918,7 +918,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Burgundy",
    "post": 351,
-   "price": 1510
+   "price": 1490
   },
   "обычная 1 sim + esim 18 pro max 256 glacier": {
    "avail": true,
@@ -926,7 +926,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Glacier",
    "post": 351,
-   "price": 1510
+   "price": 1480
   },
   "обычная 1 sim + esim 18 pro max 256 silver": {
    "avail": true,
@@ -934,7 +934,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Silver",
    "post": 351,
-   "price": 1490
+   "price": 1480
   },
   "обычная 1 sim + esim 18 pro max 512 black": {
    "avail": true,
@@ -942,7 +942,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Black",
    "post": 351,
-   "price": 1710
+   "price": 1700
   },
   "обычная 1 sim + esim 18 pro max 512 burgundy": {
    "avail": true,
@@ -950,7 +950,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Burgundy",
    "post": 351,
-   "price": 1750
+   "price": 1740
   },
   "обычная 1 sim + esim 18 pro max 512 glacier": {
    "avail": true,
@@ -958,7 +958,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Glacier",
    "post": 351,
-   "price": 1750
+   "price": 1740
   },
   "обычная 1 sim + esim 18 pro max 512 silver": {
    "avail": true,
@@ -1211,7 +1211,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256 · Burgundy",
    "post": 351,
-   "price": 1310
+   "price": 1300
   },
   "электронная esim + esim 18 pro 256 glacier": {
    "avail": true,
@@ -1219,7 +1219,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256 · Glacier",
    "post": 351,
-   "price": 1295
+   "price": 1290
   },
   "электронная esim + esim 18 pro 256 silver": {
    "avail": true,
@@ -1227,39 +1227,15 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256 · Silver",
    "post": 351,
-   "price": 1295
+   "price": 1290
   },
-  "электронная esim + esim 18 pro 512 black": {
+  "электронная esim + esim 18 pro 512": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512 · Black",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512",
    "post": 351,
    "price": 1520
-  },
-  "электронная esim + esim 18 pro 512 burgundy": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512 · Burgundy",
-   "post": 351,
-   "price": 1520
-  },
-  "электронная esim + esim 18 pro 512 glacier": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512 · Glacier",
-   "post": 351,
-   "price": 1530
-  },
-  "электронная esim + esim 18 pro 512 silver": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512 · Silver",
-   "post": 351,
-   "price": 1530
   },
   "электронная esim + esim 18 pro max 1tb": {
    "avail": true,
@@ -1267,7 +1243,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 1TB",
    "post": 351,
-   "price": 2090
+   "price": 2080
   },
   "электронная esim + esim 18 pro max 256 black": {
    "avail": true,
@@ -1275,7 +1251,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 256 · Black",
    "post": 351,
-   "price": 1390
+   "price": 1380
   },
   "электронная esim + esim 18 pro max 256 burgundy": {
    "avail": true,
@@ -1283,7 +1259,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 256 · Burgundy",
    "post": 351,
-   "price": 1380
+   "price": 1390
   },
   "электронная esim + esim 18 pro max 256 glacier": {
    "avail": true,
@@ -1325,8 +1301,8 @@
   "AC-AP-MMC-WH|Mouse Tybe-C white": 90,
   "AC-AP-PNCL-PRO|Apple Pencil Pro": 120,
   "AC-AP-PNCL-USB|Apple Pencil USB": 90,
-  "AC-DY-DAWP-HS09-CNDA2X-CP|Dyson Airwrap Стайлер HS09 BT Coanda 2X Ceramic Pink": 470,
-  "AC-DY-DAWP-HS09-CNDA2X-JP|Dyson Airwrap Стайлер HS09 BT Coanda 2X Jasper Blum": 470,
+  "AC-DY-DAWP-HS09-CNDA2X-CP|Dyson Airwrap Стайлер HS09 BT Coanda 2X Ceramic Pink": 500,
+  "AC-DY-DAWP-HS09-CNDA2X-JP|Dyson Airwrap Стайлер HS09 BT Coanda 2X Jasper Blum": 500,
   "AC-DY-VCV15-ABSSBMRNE|Dyson Пылесос V15 Absolute Submarine": 600,
   "AC-YA-YMDI-GR|Яндекс станция Макс изумрудный": 362,
   "AC-YA-YMDI-OR|Яндекс Миди Оранжевый": 165,
@@ -1387,22 +1363,23 @@
   "PH-AP-IP18P-512-RD|iPhone 18 Pro 512 gb бургунди": 1600,
   "PH-AP-IP18P-512-WH-ES|iPhone 18 Pro 512 gb серебристый eSim": 1520,
   "PH-AP-IP18P-512-WH|iPhone 18 Pro 512 gb белый": 1610,
-  "PH-AP-IP18PM-1TB-BK-ES|iPhone 18 Pro Max 1 ТБ черный eSim": 2090,
-  "PH-AP-IP18PM-1TB-BK|iPhone 18 Pro Max 1 ТБ черный": 2240,
+  "PH-AP-IP18PM-1TB-BK-ES|iPhone 18 Pro Max 1 ТБ черный eSim": 2080,
+  "PH-AP-IP18PM-1TB-BK|iPhone 18 Pro Max 1 ТБ черный": 2230,
   "PH-AP-IP18PM-1TB-BL-ES|iPhone 18 Pro Max 1 ТБ голубой eSim": 2080,
-  "PH-AP-IP18PM-1TB-BL|iPhone 18 Pro Max 1 ТБ голубой": 2240,
+  "PH-AP-IP18PM-1TB-BL|iPhone 18 Pro Max 1 ТБ голубой": 2230,
   "PH-AP-IP18PM-1TB-RD-ES|iPhone 18 Pro Max 1 ТБ бургунди eSim": 2080,
   "PH-AP-IP18PM-1TB-RD|iPhone 18 Pro Max 1 ТБ бургунди": 2230,
-  "PH-AP-IP18PM-1TB-WH-ES|iPhone 18 Pro Max 1 ТБ серебристый eSim": 2090,
-  "PH-AP-IP18PM-1TB-WH|iPhone 18 Pro Max 1 ТБ серебристый": 2240,
+  "PH-AP-IP18PM-1TB-WH-ES|iPhone 18 Pro Max 1 ТБ серебристый eSim": 2080,
+  "PH-AP-IP18PM-1TB-WH|iPhone 18 Pro Max 1 ТБ серебристый": 2230,
   "PH-AP-IP18PM-256-BK-ES|iPhone 18 Pro Max 256 gb черный eSim": 1380,
   "PH-AP-IP18PM-256-BK|iPhone 18 Pro Max 256 gb черный": 1470,
   "PH-AP-IP18PM-256-BL-ES|iPhone 18 Pro Max 256 gb голубой eSim": 1370,
   "PH-AP-IP18PM-256-BL|iPhone 18 Pro Max 256 gb голубой": 1480,
-  "PH-AP-IP18PM-256-RD-ES|iPhone 18 Pro Max 256 gb бургунди eSim": 1370,
+  "PH-AP-IP18PM-256-RD-ES|iPhone 18 Pro Max 256 gb бургунди eSim": 1390,
   "PH-AP-IP18PM-256-RD|iPhone 18 Pro Max 256 gb бургунди": 1490,
   "PH-AP-IP18PM-256-WH-ES|iPhone 18 Pro Max 256 gb серебристый eSim": 1370,
   "PH-AP-IP18PM-256-WH|iPhone 18 Pro Max 256 gb серебристый": 1480,
+  "PH-AP-IP18PM-2TB-BK-ES|iPhone 18 Pro Max 2 ТБ черный eSim": 2690,
   "PH-AP-IP18PM-2TB-BK|iPhone 18 Pro Max 2 ТБ черный": 2750,
   "PH-AP-IP18PM-2TB-BL|iPhone 18 Pro Max 2 ТБ голубой": 2750,
   "PH-AP-IP18PM-2TB-RD-ES|iPhone 18 Pro Max 2 ТБ бургунди eSim": 2800,
@@ -1436,9 +1413,9 @@
   "WA-GR-GFX8-47-OR|Garmin Fenix 8 47 Amoled sapphire": 800,
   "|AirPods 5 ANC": 136,
   "|Apple Watch  ULTRA 4 49MM Natural": 790,
-  "|Apple Watch 12 42mm Bronze": 410,
+  "|Apple Watch 12 42mm Bronze": 400,
   "|Apple Watch 12 42mm Gold": 400,
-  "|Apple Watch 12 46mm Black": 445,
+  "|Apple Watch 12 46mm Black": 400,
   "|Beats Studio Pro black": 220,
   "|Beats Studio Pro white": 220,
   "|Dji osmo Pocket 4 Standart": 431,
@@ -1450,7 +1427,7 @@
   "|Garmin Fenix 9 pro 43 mm Gold with silicone band": 1030,
   "|Garmin Fenix 9 pro 43 mm Silver with silicone band": 1030,
   "|Garmin Fenix 9 pro 47 mm Silver with silicone band": 1060,
-  "|Garmin Venu 4 41mm Silver with silicone band": 460,
+  "|Garmin Venu 4 41mm Silver with silicone band": 470,
   "|Google Fitbit Air красный": 131,
   "|Google Fitbit Air синий": 131,
   "|Google Fitbit Air черный": 131,
@@ -1612,6 +1589,14 @@
    "post": 447,
    "price": 2080
   },
+  "18 pro max 2 tb e sim black": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "18 pro max 2 tb e sim · Black",
+   "post": 447,
+   "price": 2690
+  },
   "18 pro max 2 tb e sim burgundy": {
    "avail": true,
    "cat": "iPhone 18",
@@ -1634,7 +1619,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Burgundy",
    "post": 447,
-   "price": 1370
+   "price": 1390
   },
   "18 pro max 256gb e sim glacier": {
    "avail": true,
@@ -1772,14 +1757,6 @@
    "post": 439,
    "price": 19500
   },
-  "burgundy + кейс+ чехол": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Burgundy + кейс+ чехол",
-   "post": 435,
-   "price": 380
-  },
   "canon g7 x mark iii": {
    "avail": true,
    "cat": "Canon g7x mark 3",
@@ -1875,6 +1852,22 @@
    "name": "Dji Osmo Pocket 4p · Vlog Combo",
    "post": 452,
    "price": 57500
+  },
+  "dyson утюжок corrale coolshine ht02 b ceramic pink": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Dyson Утюжок Corrale · Coolshine HT02-B · Ceramic Pink",
+   "post": 435,
+   "price": 380
+  },
+  "dyson утюжок corrale coolshine ht02 b jasper plum": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Dyson Утюжок Corrale · Coolshine HT02-B · Jasper Plum",
+   "post": 435,
+   "price": 380
   },
   "forerunner 970 / 47m 🖤": {
    "avail": true,
@@ -2003,6 +1996,14 @@
    "name": "Garmin MARQ (gen-3) · Diver",
    "post": 437,
    "price": 4000
+  },
+  "ht03 airstrait утюг+ фен burgundy + кейс+ чехол": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Ht03 Airstrait утюг+ фен · Burgundy + кейс+ чехол",
+   "post": 435,
+   "price": 380
   },
   "ht03 airstrait утюг+ фен ceramic pink": {
    "avail": true,
@@ -2874,7 +2875,7 @@
    "cur": "$",
    "name": "Venu 4 / 41m 💛",
    "post": 437,
-   "price": 470
+   "price": 480
   },
   "venu 4 / 41m 💛 2 ремешка кожа+силикон": {
    "avail": true,
@@ -2882,7 +2883,7 @@
    "cur": "$",
    "name": "Venu 4 / 41m 💛 (2-Ремешка Кожа+Силикон)",
    "post": 437,
-   "price": 500
+   "price": 520
   },
   "venu 4 / 41m 🤍🖤": {
    "avail": true,
@@ -2890,7 +2891,7 @@
    "cur": "$",
    "name": "Venu 4 / 41m 🤍🖤",
    "post": 437,
-   "price": 460
+   "price": 470
   },
   "venu 4 / 45m 🖤 2 ремешка кожа+силикон": {
    "avail": true,
@@ -2930,54 +2931,6 @@
    "name": "В наличии · Рlаud Nоtе AI Vоicе Rесоrdеr с Chаt GPT · PLAUD NOTE самый передовой в мире диктофон, идеально подходящий для записи встреч, лекций, телефонных звонков и многого другого. Айфон среди диктофонов",
    "post": 384,
    "price": 200
-  },
-  "обновленная версия 2026 long burgundy": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Обновленная версия 2026 · Long burgundy",
-   "post": 435,
-   "price": 550
-  },
-  "обновленная версия 2026 long burgundy #2": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Обновленная версия 2026 · Long Burgundy",
-   "post": 435,
-   "price": 600
-  },
-  "обновленная версия 2026 long ceramic pink": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Обновленная версия 2026 · Long ceramic pink",
-   "post": 435,
-   "price": 530
-  },
-  "обновленная версия 2026 long ceramic pink дорожная сумка в": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Обновленная версия 2026 · Long ceramic pink Дорожная сумка в",
-   "post": 435,
-   "price": 600
-  },
-  "обновленная версия 2026 long jasper plum": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Обновленная версия 2026 · Long jasper plum",
-   "post": 435,
-   "price": 530
-  },
-  "обновленная версия 2026 long jasper plum #2": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Обновленная версия 2026 · Long jasper plum",
-   "post": 435,
-   "price": 600
   },
   "одна физ сим + esim 17 pro 256gb 💙": {
    "avail": true,
@@ -3035,46 +2988,6 @@
    "post": 444,
    "price": 1290
   },
-  "пылесос dyson sv50 pencil vac": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Пылесос DYSON · SV50 PENCIL VAC",
-   "post": 435,
-   "price": 530
-  },
-  "пылесос dyson v15 absolute": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Пылесос DYSON · V15 absolute",
-   "post": 435,
-   "price": 600
-  },
-  "пылесос dyson v16 piston animal": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Пылесос DYSON · V16 piston animal",
-   "post": 435,
-   "price": 730
-  },
-  "пылесос dyson v16 piston submarine": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Пылесос DYSON · V16 piston submarine",
-   "post": 435,
-   "price": 870
-  },
-  "расческа pink": {
-   "avail": true,
-   "cat": "DYSON",
-   "cur": "$",
-   "name": "Расческа pink",
-   "post": 435,
-   "price": 30
-  },
   "стайлер hs 08 long ceramic pink": {
    "avail": true,
    "cat": "DYSON",
@@ -3083,21 +2996,93 @@
    "post": 435,
    "price": 420
   },
-  "стайлер hs 09 co anda2x long ceramic pink": {
+  "стайлер hs 09 co anda2x обновленная версия 2026 long burgundy": {
    "avail": true,
    "cat": "DYSON",
    "cur": "$",
-   "name": "Стайлер HS 09 co-anda2x · Long ceramic pink",
+   "name": "Стайлер HS 09 co-anda2x · Обновленная версия 2026 · Long burgundy",
    "post": 435,
-   "price": 470
+   "price": 530
   },
-  "стайлер hs 09 co anda2x long jasper plum": {
+  "стайлер hs 09 co anda2x обновленная версия 2026 long burgundy #2": {
    "avail": true,
    "cat": "DYSON",
    "cur": "$",
-   "name": "Стайлер HS 09 co-anda2x · Long jasper plum",
+   "name": "Стайлер HS 09 co-anda2x · Обновленная версия 2026 · Long Burgundy",
    "post": 435,
-   "price": 470
+   "price": 600
+  },
+  "стайлер hs 09 co anda2x обновленная версия 2026 long ceramic pink": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Стайлер HS 09 co-anda2x · Обновленная версия 2026 · Long ceramic pink",
+   "post": 435,
+   "price": 500
+  },
+  "стайлер hs 09 co anda2x обновленная версия 2026 long ceramic pink дорожная сумка в": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Стайлер HS 09 co-anda2x · Обновленная версия 2026 · Long ceramic pink Дорожная сумка в",
+   "post": 435,
+   "price": 600
+  },
+  "стайлер hs 09 co anda2x обновленная версия 2026 long jasper plum": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Стайлер HS 09 co-anda2x · Обновленная версия 2026 · Long jasper plum",
+   "post": 435,
+   "price": 500
+  },
+  "стайлер hs 09 co anda2x обновленная версия 2026 long jasper plum #2": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Стайлер HS 09 co-anda2x · Обновленная версия 2026 · Long jasper plum",
+   "post": 435,
+   "price": 600
+  },
+  "стайлер hs 09 co anda2x пылесос dyson sv50 pencil vac": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Стайлер HS 09 co-anda2x · Пылесос DYSON · SV50 PENCIL VAC",
+   "post": 435,
+   "price": 530
+  },
+  "стайлер hs 09 co anda2x пылесос dyson v15 absolute": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Стайлер HS 09 co-anda2x · Пылесос DYSON · V15 absolute",
+   "post": 435,
+   "price": 600
+  },
+  "стайлер hs 09 co anda2x пылесос dyson v16 piston animal": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Стайлер HS 09 co-anda2x · Пылесос DYSON · V16 piston animal",
+   "post": 435,
+   "price": 730
+  },
+  "стайлер hs 09 co anda2x пылесос dyson v16 piston submarine": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Стайлер HS 09 co-anda2x · Пылесос DYSON · V16 piston submarine",
+   "post": 435,
+   "price": 870
+  },
+  "стайлер hs 09 co anda2x расческа pink": {
+   "avail": true,
+   "cat": "DYSON",
+   "cur": "$",
+   "name": "Стайлер HS 09 co-anda2x · Расческа pink",
+   "post": 435,
+   "price": 30
   },
   "стильный и легкий фитнес трекер который поможет держать здоровье и активность под контролем шаги пульс сон и тренировки все в одном устройстве": {
    "avail": true,
