@@ -696,22 +696,6 @@
    "post": 332,
    "price": 37100
   },
-  "ps 5 pulse elite": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Pulse Elite",
-   "post": 340,
-   "price": 12500
-  },
-  "ps 5 station зарядка": {
-   "avail": true,
-   "cat": "Sony PlayStation 5 / 5 Pro",
-   "cur": "сом",
-   "name": "PS 5 Station Зарядка",
-   "post": 340,
-   "price": 3700
-  },
   "ps 5 игры диск в наличии ps5 gta 6 eu": {
    "avail": true,
    "cat": "Sony PlayStation 5 / 5 Pro",
@@ -758,7 +742,15 @@
    "cur": "сом",
    "name": "Sony PlayStation · PS 5 PRO 2 TB",
    "post": 340,
-   "price": 135900
+   "price": 139900
+  },
+  "sony playstation ps 5 pulse elite": {
+   "avail": true,
+   "cat": "Sony PlayStation 5 / 5 Pro",
+   "cur": "сом",
+   "name": "Sony PlayStation · PS 5 Pulse Elite",
+   "post": 340,
+   "price": 12500
   },
   "sony playstation ps 5 slim 1 tb disc": {
    "avail": true,
@@ -766,7 +758,15 @@
    "cur": "сом",
    "name": "Sony PlayStation · PS 5 Slim 1 TB Disc",
    "post": 340,
-   "price": 73900
+   "price": 77900
+  },
+  "sony playstation ps 5 station зарядка": {
+   "avail": true,
+   "cat": "Sony PlayStation 5 / 5 Pro",
+   "cur": "сом",
+   "name": "Sony PlayStation · PS 5 Station Зарядка",
+   "post": 340,
+   "price": 3700
   },
   "sony wh 1000xm6": {
    "avail": true,
@@ -1309,8 +1309,8 @@
   "AC-YA-YMN3-GY|Яндекс Мини 3 Серый": 106,
   "AC-YA-YMN3-PR|Яндекс Мини 3 Лиловый": 106,
   "CN-SN-DLSNSE-WH|PS 5 Dual Sense белый": 66,
-  "CN-SN-PSIM-1TB|Sony Playstation Slim 1TB": 830,
-  "CN-SN-PSPR-2TB|Sony Playstation Pro 2TB": 1544,
+  "CN-SN-PSIM-1TB|Sony Playstation Slim 1TB": 885,
+  "CN-SN-PSPR-2TB|Sony Playstation Pro 2TB": 1590,
   "GLS-META-WFRGEN2-BKGRDNT-50|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 50": 392,
   "GLS-META-WFRGEN2-BKGRDNT-53|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 53": 392,
   "GLS-META-WFRGEN2-SHNYBKTRNSTN-GR-50|Meta RayBan Wayfarar Gen 2 Shiny Black Transition Graph Green 50": 409,
@@ -1383,7 +1383,7 @@
   "PH-AP-IP18PM-2TB-BK|iPhone 18 Pro Max 2 ТБ черный": 2750,
   "PH-AP-IP18PM-2TB-BL|iPhone 18 Pro Max 2 ТБ голубой": 2750,
   "PH-AP-IP18PM-2TB-RD-ES|iPhone 18 Pro Max 2 ТБ бургунди eSim": 2800,
-  "PH-AP-IP18PM-512-BK-ES|iPhone 18 Pro Max 512 gb черный eSim": 1610,
+  "PH-AP-IP18PM-512-BK-ES|iPhone 18 Pro Max 512 gb черный eSim": 1600,
   "PH-AP-IP18PM-512-BK|iPhone 18 Pro Max 512 gb черный": 1700,
   "PH-AP-IP18PM-512-BL-ES|iPhone 18 Pro Max 512 gb голубой eSim": 1610,
   "PH-AP-IP18PM-512-BL|iPhone 18 Pro Max 512 gb голубой": 1740,
@@ -1414,7 +1414,7 @@
   "|AirPods 5 ANC": 136,
   "|Apple Watch  ULTRA 4 49MM Natural": 790,
   "|Apple Watch 12 42mm Bronze": 400,
-  "|Apple Watch 12 42mm Gold": 400,
+  "|Apple Watch 12 42mm Gold": 380,
   "|Apple Watch 12 46mm Black": 400,
   "|Beats Studio Pro black": 220,
   "|Beats Studio Pro white": 220,
@@ -1467,7 +1467,7 @@
    "cur": "$",
    "name": "12 42 gold",
    "post": 438,
-   "price": 400
+   "price": 380
   },
   "12 46 blk": {
    "avail": true,
@@ -1475,7 +1475,7 @@
    "cur": "$",
    "name": "12 46 blk",
    "post": 438,
-   "price": 445
+   "price": 435
   },
   "18 pm 2tb duo 1tb": {
    "avail": true,
@@ -1643,7 +1643,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Black",
    "post": 447,
-   "price": 1610
+   "price": 1600
   },
   "18 pro max 512gb e sim burgundy": {
    "avail": true,
@@ -2852,14 +2852,6 @@
    "name": "Se3. 44mm starlight",
    "post": 438,
    "price": 275
-  },
-  "sony playstation ps 5 slim 1 tb disc": {
-   "avail": true,
-   "cat": "Игровые приставки",
-   "cur": "$",
-   "name": "Sony PlayStation · PS 5 Slim 1 TB Disc",
-   "post": 431,
-   "price": 830
   },
   "sony wh 1000xm6": {
    "avail": true,
