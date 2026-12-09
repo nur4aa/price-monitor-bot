@@ -264,21 +264,13 @@
    "post": 339,
    "price": 22500
   },
-  "garmin fenix 8 43m amoled/sapphire два ремешка кожа + силикон": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "Garmin Fenix 8 · 43m Amoled/Sapphire (Два ремешка Кожа + Силикон)",
-   "post": 339,
-   "price": 950
-  },
   "garmin fenix 8 47m amoled/sapphire 1 ремешок силикон": {
    "avail": true,
    "cat": "Garmin",
    "cur": "$",
    "name": "Garmin Fenix 8 · 47m Amoled/Sapphire (1-Ремешок Силикон)",
    "post": 339,
-   "price": 800
+   "price": 790
   },
   "garmin fenix 8 47m amoled/sapphire два ремешка титан + силикон": {
    "avail": true,
@@ -286,7 +278,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 · 47m Amoled/Sapphire (Два ремешка Титан + Силикон)",
    "post": 339,
-   "price": 1000
+   "price": 980
   },
   "garmin fenix 8 pro 47m amoled/sapphire 1 ремешок силикон": {
    "avail": true,
@@ -302,7 +294,7 @@
    "cur": "$",
    "name": "GARMIN Fenix 8 Pro · 47m Amoled/Sapphire (2-Ремешка Кожа + Силикон)",
    "post": 339,
-   "price": 1000
+   "price": 980
   },
   "garmin fenix 9 pro 43m gold 1 ремешок силикон": {
    "avail": true,
@@ -310,7 +302,7 @@
    "cur": "$",
    "name": "GARMIN Fenix 9 Pro · 43m Gold (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1030
+   "price": 1000
   },
   "garmin fenix 9 pro 47m black 1 ремешок силикон": {
    "avail": true,
@@ -318,7 +310,7 @@
    "cur": "$",
    "name": "GARMIN Fenix 9 Pro · 47m Black (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1080
+   "price": 1000
   },
   "garmin fenix 9 pro 47m silver 1 ремешок силикон": {
    "avail": true,
@@ -326,7 +318,7 @@
    "cur": "$",
    "name": "GARMIN Fenix 9 Pro · 47m Silver (1-Ремешок Силикон)",
    "post": 339,
-   "price": 1060
+   "price": 1000
   },
   "garmin fenix 9 pro 47m silver inreach 2 ремешок силикон+кожа": {
    "avail": true,
@@ -334,7 +326,7 @@
    "cur": "$",
    "name": "GARMIN Fenix 9 Pro · 47m Silver INREACH (2-Ремешок Силикон+Кожа)",
    "post": 339,
-   "price": 1220
+   "price": 1200
   },
   "garmin marq gen 3 commander": {
    "avail": true,
@@ -758,7 +750,7 @@
    "cur": "сом",
    "name": "Sony PlayStation · PS 5 Slim 1 TB Disc",
    "post": 340,
-   "price": 77900
+   "price": 86900
   },
   "sony playstation ps 5 station зарядка": {
    "avail": true,
@@ -1883,7 +1875,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 Pro series · 47m Amoled/Sapphire (2-Ремешка Кожа + Силикон)",
    "post": 437,
-   "price": 1000
+   "price": 980
   },
   "garmin fenix 8 series 47m amoled/sapphire silver gray": {
    "avail": true,
@@ -1891,7 +1883,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 series · 47m Amoled/Sapphire Silver , gray",
    "post": 437,
-   "price": 800
+   "price": 790
   },
   "garmin fenix 8 series 47m amoled/sapphire два ремешка титан + силикон": {
    "avail": true,
@@ -1899,7 +1891,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 series · 47m Amoled/Sapphire (Два ремешка Титан + Силикон)",
    "post": 437,
-   "price": 1000
+   "price": 980
   },
   "garmin fenix 8 series 51m amoled/sapphire два ремешка кожа+силикон": {
    "avail": true,
@@ -1915,7 +1907,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 43 silver",
    "post": 437,
-   "price": 1030
+   "price": 1000
   },
   "garmin fenix 9 9 pro 9 pro 47 gray": {
    "avail": true,
@@ -1923,7 +1915,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 Gray",
    "post": 437,
-   "price": 1080
+   "price": 1000
   },
   "garmin fenix 9 9 pro 9 pro 47 silver": {
    "avail": true,
@@ -1931,7 +1923,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 silver",
    "post": 437,
-   "price": 1060
+   "price": 1000
   },
   "garmin fenix 9 9 pro 9 pro 47 silver силикон + кожа ремешки": {
    "avail": true,
@@ -1939,15 +1931,15 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 silver (силикон + кожа , ремешки)",
    "post": 437,
-   "price": 1220
+   "price": 1200
   },
-  "garmin fenix 9 9 pro 9 pro 47 silverband": {
+  "garmin fenix 9 9 pro 9 pro 47 silverin reach": {
    "avail": true,
    "cat": "GARMIN",
    "cur": "$",
-   "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 silverband",
+   "name": "Garmin Fenix 9 , 9 pro · 9 pro 47 silverin reach",
    "post": 437,
-   "price": 1100
+   "price": 1050
   },
   "garmin fenix 9 9 pro 9 pro 51 gray": {
    "avail": true,
@@ -1955,7 +1947,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9 pro 51 gray",
    "post": 437,
-   "price": 1180
+   "price": 1150
   },
   "garmin fenix 9 9 pro 9pro 43 gold": {
    "avail": true,
@@ -1963,7 +1955,7 @@
    "cur": "$",
    "name": "Garmin Fenix 9 , 9 pro · 9pro 43 gold",
    "post": 437,
-   "price": 1030
+   "price": 1000
   },
   "garmin marq gen 2 adventurer": {
    "avail": true,
@@ -1971,7 +1963,7 @@
    "cur": "$",
    "name": "GARMIN MARQ (Gen-2) · Adventurer",
    "post": 437,
-   "price": 1680
+   "price": 1650
   },
   "garmin marq gen 2 damascus": {
    "avail": true,
@@ -1979,7 +1971,7 @@
    "cur": "$",
    "name": "GARMIN MARQ (Gen-2) · DAMASCUS",
    "post": 437,
-   "price": 2350
+   "price": 2300
   },
   "garmin marq gen 3 commander": {
    "avail": true,
@@ -1987,7 +1979,7 @@
    "cur": "$",
    "name": "Garmin MARQ (gen-3) · Commander",
    "post": 437,
-   "price": 4000
+   "price": 3800
   },
   "garmin marq gen 3 diver": {
    "avail": true,
@@ -1995,7 +1987,7 @@
    "cur": "$",
    "name": "Garmin MARQ (gen-3) · Diver",
    "post": 437,
-   "price": 4000
+   "price": 3700
   },
   "ht03 airstrait утюг+ фен burgundy + кейс+ чехол": {
    "avail": true,
@@ -2699,7 +2691,7 @@
    "cur": "$",
    "name": "Quatix 8 47mm amoled sapphire silver titanium",
    "post": 437,
-   "price": 890
+   "price": 880
   },
   "samsung galaxy a серия galaxy a36 8/256gb": {
    "avail": true,
