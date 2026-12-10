@@ -206,7 +206,7 @@
    "cur": "$",
    "name": "Galaxy S25 / 256",
    "post": 327,
-   "price": 650
+   "price": 640
   },
   "galaxy s25 ultra 256gb 2sim все цвета": {
    "avail": true,
@@ -230,7 +230,7 @@
    "cur": "$",
    "name": "Galaxy S26 Ultra 256gb (2sim) · Все цвета",
    "post": 327,
-   "price": 970
+   "price": 990
   },
   "galaxy s26 ultra 512gb 2sim все цвета": {
    "avail": true,
@@ -238,7 +238,7 @@
    "cur": "$",
    "name": "Galaxy S26 Ultra 512gb (2sim) · Все цвета",
    "post": 327,
-   "price": 1120
+   "price": 1130
   },
   "galaxy z fold 8 ultra 2sim 256 gb": {
    "avail": true,
@@ -872,13 +872,21 @@
    "post": 333,
    "price": 9000
   },
+  "обычная 1 sim + esim 18 pro 1tb": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro 1TB",
+   "post": 351,
+   "price": 2080
+  },
   "обычная 1 sim + esim 18 pro 256": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro 256",
    "post": 351,
-   "price": 1360
+   "price": 1370
   },
   "обычная 1 sim + esim 18 pro 512": {
    "avail": true,
@@ -886,7 +894,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro 512",
    "post": 351,
-   "price": 1610
+   "price": 1620
   },
   "обычная 1 sim + esim 18 pro max 1tb": {
    "avail": true,
@@ -894,7 +902,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 1TB",
    "post": 351,
-   "price": 2230
+   "price": 2220
   },
   "обычная 1 sim + esim 18 pro max 256 black": {
    "avail": true,
@@ -918,7 +926,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Glacier",
    "post": 351,
-   "price": 1480
+   "price": 1490
   },
   "обычная 1 sim + esim 18 pro max 256 silver": {
    "avail": true,
@@ -927,6 +935,14 @@
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 256 · Silver",
    "post": 351,
    "price": 1480
+  },
+  "обычная 1 sim + esim 18 pro max 2tb": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 2TB",
+   "post": 351,
+   "price": 2990
   },
   "обычная 1 sim + esim 18 pro max 512 black": {
    "avail": true,
@@ -942,7 +958,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Burgundy",
    "post": 351,
-   "price": 1740
+   "price": 1750
   },
   "обычная 1 sim + esim 18 pro max 512 glacier": {
    "avail": true,
@@ -950,7 +966,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Glacier",
    "post": 351,
-   "price": 1740
+   "price": 1760
   },
   "обычная 1 sim + esim 18 pro max 512 silver": {
    "avail": true,
@@ -958,7 +974,7 @@
    "cur": "$",
    "name": "ОБЫЧНАЯ 1-Sim + Esim · 18 Pro Max 512 · Silver",
    "post": 351,
-   "price": 1750
+   "price": 1740
   },
   "официально растаможенный и зарегистрированый iphone 17 pro 256 1 sim не актив": {
    "avail": true,
@@ -1189,37 +1205,13 @@
    "post": 334,
    "price": 9300
   },
-  "электронная esim + esim 18 pro 256 black": {
+  "электронная esim + esim 18 pro 256": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256 · Black",
+   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256",
    "post": 351,
-   "price": 1300
-  },
-  "электронная esim + esim 18 pro 256 burgundy": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256 · Burgundy",
-   "post": 351,
-   "price": 1300
-  },
-  "электронная esim + esim 18 pro 256 glacier": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256 · Glacier",
-   "post": 351,
-   "price": 1290
-  },
-  "электронная esim + esim 18 pro 256 silver": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 256 · Silver",
-   "post": 351,
-   "price": 1290
+   "price": 1310
   },
   "электронная esim + esim 18 pro 512": {
    "avail": true,
@@ -1227,7 +1219,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro 512",
    "post": 351,
-   "price": 1520
+   "price": 1530
   },
   "электронная esim + esim 18 pro max 1tb": {
    "avail": true,
@@ -1251,7 +1243,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 256 · Burgundy",
    "post": 351,
-   "price": 1390
+   "price": 1400
   },
   "электронная esim + esim 18 pro max 256 glacier": {
    "avail": true,
@@ -1259,7 +1251,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 256 · Glacier",
    "post": 351,
-   "price": 1370
+   "price": 1380
   },
   "электронная esim + esim 18 pro max 256 silver": {
    "avail": true,
@@ -1267,7 +1259,7 @@
    "cur": "$",
    "name": "ЭЛЕКТРОННАЯ Esim + Esim · 18 Pro Max 256 · Silver",
    "post": 351,
-   "price": 1370
+   "price": 1380
   },
   "электронная esim + esim 18 pro max 512": {
    "avail": true,
@@ -1301,7 +1293,7 @@
   "AC-YA-YMN3-GY|Яндекс Мини 3 Серый": 106,
   "AC-YA-YMN3-PR|Яндекс Мини 3 Лиловый": 106,
   "CN-SN-DLSNSE-WH|PS 5 Dual Sense белый": 66,
-  "CN-SN-PSIM-1TB|Sony Playstation Slim 1TB": 885,
+  "CN-SN-PSIM-1TB|Sony Playstation Slim 1TB": 988,
   "CN-SN-PSPR-2TB|Sony Playstation Pro 2TB": 1590,
   "GLS-META-WFRGEN2-BKGRDNT-50|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 50": 392,
   "GLS-META-WFRGEN2-BKGRDNT-53|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 53": 392,
@@ -1319,10 +1311,10 @@
   "PH-AP-IP17P-256-BL|iPhone 17 Pro 256 гб темно-синий": 1200,
   "PH-AP-IP17P-256-GR-ES|iPhone 17 Pro 256 gb серебристый eSim": 1140,
   "PH-AP-IP17P-256-GR|iPhone 17 Pro 256 гб серебристый": 1230,
-  "PH-AP-IP17P-256-OR-ES|iPhone 17 pro 256 gb оранжевый eSim": 1140,
+  "PH-AP-IP17P-256-OR-ES|iPhone 17 pro 256 gb оранжевый eSim": 1100,
   "PH-AP-IP17P-256-OR|iPhone 17 Pro 256 гб оранжевый": 1170,
   "PH-AP-IP17P-512-OR|iPhone 17 Pro 512 гб оранжевый": 1280,
-  "PH-AP-IP17PM-256-BL-ES|iPhone 17 Рrо Мах 256 gb темно-синий eSim": 1190,
+  "PH-AP-IP17PM-256-BL-ES|iPhone 17 Рrо Мах 256 gb темно-синий eSim": 1220,
   "PH-AP-IP17PM-256-BL|iPhone 17 Pro Max 256 гб темно-синий": 1290,
   "PH-AP-IP17PM-256-GR-ES|iPhone 17 Рrо Мах 256 gb серебристый eSim": 1220,
   "PH-AP-IP17PM-256-GR|iPhone 17 Pro Max 256 гб серебристый": 1325,
@@ -1331,66 +1323,68 @@
   "PH-AP-IP17PM-512-BL-ES|iPhone 17 Pro Мах 512 gb темно-синий eSim": 1430,
   "PH-AP-IP17PM-512-GR-ES|iPhone 17 Рrо Мах 512 gb серебристый eSim": 1430,
   "PH-AP-IP17PM-512-OR-ES|iPhone 17 Рrо Мах 512 gb оранжевый eSim": 1430,
-  "PH-AP-IP18P-1TB-BK-ES|iPhone 18 Pro 1 ТБ черный eSim": 1900,
-  "PH-AP-IP18P-1TB-BK|iPhone 18 Pro 1 ТБ черный": 2100,
-  "PH-AP-IP18P-1TB-BL-ES|iPhone 18 Pro 1 ТБ голубой eSim": 1900,
-  "PH-AP-IP18P-1TB-BL|iPhone 18 Pro 1 ТБ голубой": 2100,
-  "PH-AP-IP18P-1TB-RD-ES|iPhone 18 Pro 1 ТБ бургунди eSim": 1900,
-  "PH-AP-IP18P-1TB-RD|iPhone 18 Pro 1 ТБ бургунди": 2100,
-  "PH-AP-IP18P-1TB-WH-ES|iPhone 18 Pro 1 ТБ серебристый eSim": 1900,
-  "PH-AP-IP18P-1TB-WH|iPhone 18 Pro 1 ТБ белый": 2100,
-  "PH-AP-IP18P-256-BK-ES|iPhone 18 Pro 256 gb черный eSim": 1300,
-  "PH-AP-IP18P-256-BK|iPhone 18 Pro 256 gb черный": 1360,
-  "PH-AP-IP18P-256-BL-ES|iPhone 18 Pro 256 gb голубой eSim": 1290,
-  "PH-AP-IP18P-256-BL|iPhone 18 Pro 256 gb голубой": 1360,
-  "PH-AP-IP18P-256-RD-ES|iPhone 18 Pro 256 gb бургунди eSim": 1300,
-  "PH-AP-IP18P-256-RD|iPhone 18 Pro 256 gb бургунди": 1360,
-  "PH-AP-IP18P-256-WH-ES|iPhone 18 Pro 256 gb серебристый eSim": 1290,
-  "PH-AP-IP18P-256-WH|iPhone 18 Pro 256 gb белый": 1360,
+  "PH-AP-IP18P-1TB-BK-ES|iPhone 18 Pro 1 ТБ черный eSim": 1930,
+  "PH-AP-IP18P-1TB-BK|iPhone 18 Pro 1 ТБ черный": 2080,
+  "PH-AP-IP18P-1TB-BL-ES|iPhone 18 Pro 1 ТБ голубой eSim": 1930,
+  "PH-AP-IP18P-1TB-BL|iPhone 18 Pro 1 ТБ голубой": 2080,
+  "PH-AP-IP18P-1TB-RD-ES|iPhone 18 Pro 1 ТБ бургунди eSim": 1930,
+  "PH-AP-IP18P-1TB-RD|iPhone 18 Pro 1 ТБ бургунди": 2080,
+  "PH-AP-IP18P-1TB-WH-ES|iPhone 18 Pro 1 ТБ серебристый eSim": 1930,
+  "PH-AP-IP18P-1TB-WH|iPhone 18 Pro 1 ТБ белый": 2080,
+  "PH-AP-IP18P-256-BK-ES|iPhone 18 Pro 256 gb черный eSim": 1310,
+  "PH-AP-IP18P-256-BK|iPhone 18 Pro 256 gb черный": 1370,
+  "PH-AP-IP18P-256-BL-ES|iPhone 18 Pro 256 gb голубой eSim": 1300,
+  "PH-AP-IP18P-256-BL|iPhone 18 Pro 256 gb голубой": 1370,
+  "PH-AP-IP18P-256-RD-ES|iPhone 18 Pro 256 gb бургунди eSim": 1310,
+  "PH-AP-IP18P-256-RD|iPhone 18 Pro 256 gb бургунди": 1370,
+  "PH-AP-IP18P-256-WH-ES|iPhone 18 Pro 256 gb серебристый eSim": 1300,
+  "PH-AP-IP18P-256-WH|iPhone 18 Pro 256 gb белый": 1370,
   "PH-AP-IP18P-512-BK-ES|iPhone 18 Pro 512 gb черный eSim": 1520,
-  "PH-AP-IP18P-512-BK|iPhone 18 Pro 512 gb черный": 1610,
-  "PH-AP-IP18P-512-BL-ES|iPhone 18 Pro 512 gb голубой eSim": 1520,
-  "PH-AP-IP18P-512-BL|iPhone 18 Pro 512 gb голубой": 1600,
-  "PH-AP-IP18P-512-RD-ES|iPhone 18 Pro 512 gb бургунди eSim": 1520,
-  "PH-AP-IP18P-512-RD|iPhone 18 Pro 512 gb бургунди": 1600,
-  "PH-AP-IP18P-512-WH-ES|iPhone 18 Pro 512 gb серебристый eSim": 1520,
-  "PH-AP-IP18P-512-WH|iPhone 18 Pro 512 gb белый": 1610,
+  "PH-AP-IP18P-512-BK|iPhone 18 Pro 512 gb черный": 1620,
+  "PH-AP-IP18P-512-BL-ES|iPhone 18 Pro 512 gb голубой eSim": 1530,
+  "PH-AP-IP18P-512-BL|iPhone 18 Pro 512 gb голубой": 1620,
+  "PH-AP-IP18P-512-RD-ES|iPhone 18 Pro 512 gb бургунди eSim": 1530,
+  "PH-AP-IP18P-512-RD|iPhone 18 Pro 512 gb бургунди": 1620,
+  "PH-AP-IP18P-512-WH-ES|iPhone 18 Pro 512 gb серебристый eSim": 1530,
+  "PH-AP-IP18P-512-WH|iPhone 18 Pro 512 gb белый": 1620,
   "PH-AP-IP18PM-1TB-BK-ES|iPhone 18 Pro Max 1 ТБ черный eSim": 2080,
-  "PH-AP-IP18PM-1TB-BK|iPhone 18 Pro Max 1 ТБ черный": 2230,
+  "PH-AP-IP18PM-1TB-BK|iPhone 18 Pro Max 1 ТБ черный": 2220,
   "PH-AP-IP18PM-1TB-BL-ES|iPhone 18 Pro Max 1 ТБ голубой eSim": 2080,
-  "PH-AP-IP18PM-1TB-BL|iPhone 18 Pro Max 1 ТБ голубой": 2230,
+  "PH-AP-IP18PM-1TB-BL|iPhone 18 Pro Max 1 ТБ голубой": 2220,
   "PH-AP-IP18PM-1TB-RD-ES|iPhone 18 Pro Max 1 ТБ бургунди eSim": 2080,
-  "PH-AP-IP18PM-1TB-RD|iPhone 18 Pro Max 1 ТБ бургунди": 2230,
+  "PH-AP-IP18PM-1TB-RD|iPhone 18 Pro Max 1 ТБ бургунди": 2220,
   "PH-AP-IP18PM-1TB-WH-ES|iPhone 18 Pro Max 1 ТБ серебристый eSim": 2080,
-  "PH-AP-IP18PM-1TB-WH|iPhone 18 Pro Max 1 ТБ серебристый": 2230,
+  "PH-AP-IP18PM-1TB-WH|iPhone 18 Pro Max 1 ТБ серебристый": 2220,
   "PH-AP-IP18PM-256-BK-ES|iPhone 18 Pro Max 256 gb черный eSim": 1380,
   "PH-AP-IP18PM-256-BK|iPhone 18 Pro Max 256 gb черный": 1470,
-  "PH-AP-IP18PM-256-BL-ES|iPhone 18 Pro Max 256 gb голубой eSim": 1370,
-  "PH-AP-IP18PM-256-BL|iPhone 18 Pro Max 256 gb голубой": 1480,
-  "PH-AP-IP18PM-256-RD-ES|iPhone 18 Pro Max 256 gb бургунди eSim": 1390,
+  "PH-AP-IP18PM-256-BL-ES|iPhone 18 Pro Max 256 gb голубой eSim": 1380,
+  "PH-AP-IP18PM-256-BL|iPhone 18 Pro Max 256 gb голубой": 1490,
+  "PH-AP-IP18PM-256-RD-ES|iPhone 18 Pro Max 256 gb бургунди eSim": 1400,
   "PH-AP-IP18PM-256-RD|iPhone 18 Pro Max 256 gb бургунди": 1490,
-  "PH-AP-IP18PM-256-WH-ES|iPhone 18 Pro Max 256 gb серебристый eSim": 1370,
+  "PH-AP-IP18PM-256-WH-ES|iPhone 18 Pro Max 256 gb серебристый eSim": 1380,
   "PH-AP-IP18PM-256-WH|iPhone 18 Pro Max 256 gb серебристый": 1480,
   "PH-AP-IP18PM-2TB-BK-ES|iPhone 18 Pro Max 2 ТБ черный eSim": 2690,
-  "PH-AP-IP18PM-2TB-BK|iPhone 18 Pro Max 2 ТБ черный": 2750,
-  "PH-AP-IP18PM-2TB-BL|iPhone 18 Pro Max 2 ТБ голубой": 2750,
+  "PH-AP-IP18PM-2TB-BK|iPhone 18 Pro Max 2 ТБ черный": 2990,
+  "PH-AP-IP18PM-2TB-BL|iPhone 18 Pro Max 2 ТБ голубой": 2990,
   "PH-AP-IP18PM-2TB-RD-ES|iPhone 18 Pro Max 2 ТБ бургунди eSim": 2800,
+  "PH-AP-IP18PM-2TB-RD|iPhone 18 Pro Max 2 ТБ бургунди": 2990,
+  "PH-AP-IP18PM-2TB-WH|iPhone 18 Pro Max 2 ТБ серебристый": 2990,
   "PH-AP-IP18PM-512-BK-ES|iPhone 18 Pro Max 512 gb черный eSim": 1600,
   "PH-AP-IP18PM-512-BK|iPhone 18 Pro Max 512 gb черный": 1700,
-  "PH-AP-IP18PM-512-BL-ES|iPhone 18 Pro Max 512 gb голубой eSim": 1610,
-  "PH-AP-IP18PM-512-BL|iPhone 18 Pro Max 512 gb голубой": 1740,
+  "PH-AP-IP18PM-512-BL-ES|iPhone 18 Pro Max 512 gb голубой eSim": 1600,
+  "PH-AP-IP18PM-512-BL|iPhone 18 Pro Max 512 gb голубой": 1760,
   "PH-AP-IP18PM-512-RD-ES|iPhone 18 Pro Max 512 gb бургунди eSim": 1610,
-  "PH-AP-IP18PM-512-RD|iPhone 18 Pro Max 512 gb бургунди": 1740,
-  "PH-AP-IP18PM-512-WH-ES|iPhone 18 Pro Max 512 gb серебристый eSim": 1610,
-  "PH-AP-IP18PM-512-WH|iPhone 18 Pro Max 512 gb серебристый": 1750,
-  "PH-AP-IPAIR-256-BK|iPhone Air 256 gb черный": 900,
+  "PH-AP-IP18PM-512-RD|iPhone 18 Pro Max 512 gb бургунди": 1750,
+  "PH-AP-IP18PM-512-WH-ES|iPhone 18 Pro Max 512 gb серебристый eSim": 1600,
+  "PH-AP-IP18PM-512-WH|iPhone 18 Pro Max 512 gb серебристый": 1740,
+  "PH-AP-IPAIR-256-BK|iPhone Air 256 gb черный": 920,
   "PH-AP-IPAIR-256-BL|iPhone Air 256 gb sky blue": 900,
   "PH-AP-IPAIR-256-WH|iPhone Air 256 gb белый": 900,
   "PH-CNON-PWSHT-G7MARK3|Canon PowerShot G7 X Mark III": 1220,
-  "PH-SMSN-S26U-256-BK|Samsung S26 Ultra 256gb чёрный": 970,
-  "PH-SMSN-S26U-256-WH|Samsung S26 Ultra 256gb белый": 970,
-  "PH-SMSN-S26U-512-BK|Samsung S26 Ultra 512gb чёрный": 1120,
-  "PH-SMSN-S26U-512-WH|Samsung S26 Ultra 512gb белый": 1120,
+  "PH-SMSN-S26U-256-BK|Samsung S26 Ultra 256gb чёрный": 990,
+  "PH-SMSN-S26U-256-WH|Samsung S26 Ultra 256gb белый": 990,
+  "PH-SMSN-S26U-512-BK|Samsung S26 Ultra 512gb чёрный": 1130,
+  "PH-SMSN-S26U-512-WH|Samsung S26 Ultra 512gb белый": 1130,
   "TB-AP-IPD-128-GY|iPad 11 128gb WiFi 2025 серый": 465,
   "TB-AP-IPD-128-PK|iPad 11 128gb WiFi 2025 розовый": 465,
   "TB-AP-IPDA-M4-256-WF-GY|iPad air 11 m4 256g WiFi серый": 835,
@@ -1402,7 +1396,7 @@
   "WA-AP-WSE3-44-SL|Se 3 Gen3 44 starlight": 275,
   "WA-GR-FOR970|Forerunner 970": 610,
   "WA-GR-GFX8-43-SB|Garmin Fenix 8 43 Amoled sapphire": 950,
-  "WA-GR-GFX8-47-OR|Garmin Fenix 8 47 Amoled sapphire": 800,
+  "WA-GR-GFX8-47-OR|Garmin Fenix 8 47 Amoled sapphire": 790,
   "|AirPods 5 ANC": 136,
   "|Apple Watch  ULTRA 4 49MM Natural": 790,
   "|Apple Watch 12 42mm Bronze": 400,
@@ -1416,9 +1410,9 @@
   "|Dyson Пылесос V16 Piston Animal": 730,
   "|Dyson Пылесос V16 Piston Animal Submarine": 870,
   "|Garmin Fenix 8 51 Amoled sapphire": 950,
-  "|Garmin Fenix 9 pro 43 mm Gold with silicone band": 1030,
-  "|Garmin Fenix 9 pro 43 mm Silver with silicone band": 1030,
-  "|Garmin Fenix 9 pro 47 mm Silver with silicone band": 1060,
+  "|Garmin Fenix 9 pro 43 mm Gold with silicone band": 1000,
+  "|Garmin Fenix 9 pro 43 mm Silver with silicone band": 1000,
+  "|Garmin Fenix 9 pro 47 mm Silver with silicone band": 1000,
   "|Garmin Venu 4 41mm Silver with silicone band": 470,
   "|Google Fitbit Air красный": 131,
   "|Google Fitbit Air синий": 131,
@@ -1441,14 +1435,14 @@
   "|Xiaomi Note 15 pro 8+256gb gray": 290,
   "|Xiaomi Note 17 8/256gb black": 260,
   "|iPhone 17 Pro 512 gb серебристый eSim": 1330,
-  "|iPhone Duo 1 TB белый": 3140,
-  "|iPhone Duo 1 TB синий": 3140,
+  "|iPhone Duo 1 TB белый": 3100,
+  "|iPhone Duo 1 TB синий": 3100,
   "|iPhone Duo 2 TB белый": 2250,
   "|iPhone Duo 2 TB синий": 2250,
-  "|iPhone Duo 256 gb белый": 2270,
-  "|iPhone Duo 256 gb синий": 2270,
-  "|iPhone Duo 512 gb белый": 2580,
-  "|iPhone Duo 512 gb синий": 2580,
+  "|iPhone Duo 256 gb белый": 2200,
+  "|iPhone Duo 256 gb синий": 2200,
+  "|iPhone Duo 512 gb белый": 2500,
+  "|iPhone Duo 512 gb синий": 2500,
   "чё|Dji osmo Pocket 4 Creator Combo": 522,
   "ы|Poco X8 pro 8/256gb чёрный": 420
  },
@@ -1469,37 +1463,13 @@
    "post": 438,
    "price": 435
   },
-  "18 pm 2tb duo 1tb": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 2TB · Duo 1TB",
-   "post": 447,
-   "price": 3130
-  },
-  "18 pm 2tb duo 256gb": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 2TB · Duo 256gb",
-   "post": 447,
-   "price": 2250
-  },
-  "18 pm 2tb duo 512gb": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 PM 2TB · Duo 512gb",
-   "post": 447,
-   "price": 2550
-  },
   "18 pro 1tb все цвета e sim": {
    "avail": true,
    "cat": "iPhone 18",
    "cur": "$",
    "name": "18 pro 1tb все цвета · (e sim)",
    "post": 447,
-   "price": 1900
+   "price": 1930
   },
   "18 pro 256gb e sim black": {
    "avail": true,
@@ -1507,7 +1477,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Black",
    "post": 447,
-   "price": 1300
+   "price": 1310
   },
   "18 pro 256gb e sim burgundy": {
    "avail": true,
@@ -1515,7 +1485,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Burgundy",
    "post": 447,
-   "price": 1300
+   "price": 1310
   },
   "18 pro 256gb e sim glacier": {
    "avail": true,
@@ -1523,7 +1493,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Glacier",
    "post": 447,
-   "price": 1290
+   "price": 1300
   },
   "18 pro 256gb e sim silver": {
    "avail": true,
@@ -1531,7 +1501,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Silver",
    "post": 447,
-   "price": 1290
+   "price": 1300
   },
   "18 pro 512gb e sim black": {
    "avail": true,
@@ -1547,7 +1517,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Burgundy",
    "post": 447,
-   "price": 1520
+   "price": 1530
   },
   "18 pro 512gb e sim glacier": {
    "avail": true,
@@ -1555,7 +1525,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Glacier",
    "post": 447,
-   "price": 1520
+   "price": 1530
   },
   "18 pro 512gb e sim silver": {
    "avail": true,
@@ -1563,7 +1533,7 @@
    "cur": "$",
    "name": "18 pro 512gb e sim · Silver",
    "post": 447,
-   "price": 1520
+   "price": 1530
   },
   "18 pro max 1tb e sim burgundy": {
    "avail": true,
@@ -1589,14 +1559,6 @@
    "post": 447,
    "price": 2690
   },
-  "18 pro max 2 tb e sim burgundy": {
-   "avail": true,
-   "cat": "iPhone 18",
-   "cur": "$",
-   "name": "18 pro max 2 tb e sim · Burgundy",
-   "post": 447,
-   "price": 2800
-  },
   "18 pro max 256gb e sim black": {
    "avail": true,
    "cat": "iPhone 18",
@@ -1611,7 +1573,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Burgundy",
    "post": 447,
-   "price": 1390
+   "price": 1400
   },
   "18 pro max 256gb e sim glacier": {
    "avail": true,
@@ -1619,7 +1581,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Glacier",
    "post": 447,
-   "price": 1370
+   "price": 1380
   },
   "18 pro max 256gb e sim silver": {
    "avail": true,
@@ -1627,7 +1589,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Silver",
    "post": 447,
-   "price": 1370
+   "price": 1380
   },
   "18 pro max 512gb e sim black": {
    "avail": true,
@@ -1651,7 +1613,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Glacier",
    "post": 447,
-   "price": 1610
+   "price": 1600
   },
   "18 pro max 512gb e sim silver": {
    "avail": true,
@@ -1659,7 +1621,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · silver",
    "post": 447,
-   "price": 1610
+   "price": 1600
   },
   "airpods 4": {
    "avail": true,
@@ -1731,7 +1693,7 @@
    "cur": "сом",
    "name": "AirPods Max 2",
    "post": 439,
-   "price": 40000
+   "price": 42800
   },
   "airpods pro 3": {
    "avail": true,
@@ -2085,14 +2047,6 @@
    "post": 441,
    "price": 1450
   },
-  "iphone 16e 128 gb sim": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "iPhone 16e 128 gb sim",
-   "post": 444,
-   "price": 560
-  },
   "iphone 16e 256gb sim": {
    "avail": true,
    "cat": "iPhone",
@@ -2115,15 +2069,7 @@
    "cur": "$",
    "name": "iPhone 17 256gb сим",
    "post": 444,
-   "price": 885
-  },
-  "iphone 17 512gb сим": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "iPhone 17 512gb сим",
-   "post": 444,
-   "price": 1050
+   "price": 890
   },
   "iphone 17e 256gb e sim": {
    "avail": true,
@@ -2133,13 +2079,13 @@
    "post": 444,
    "price": 750
   },
-  "iphone air 256gb": {
+  "iphone air 256gb blk": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "Iphone Air 256gb",
+   "name": "Iphone Air 256gb Blk",
    "post": 444,
-   "price": 900
+   "price": 920
   },
   "iphone аir 512gb": {
    "avail": true,
@@ -2699,7 +2645,7 @@
    "cur": "$",
    "name": "Samsung galaxy A- серия · Galaxy A36 8/256gb",
    "post": 443,
-   "price": 325
+   "price": 320
   },
   "samsung galaxy a серия galaxy a56 8/256gb": {
    "avail": true,
@@ -2707,7 +2653,7 @@
    "cur": "$",
    "name": "Samsung galaxy A- серия · Galaxy A56 8/256gb",
    "post": 443,
-   "price": 395
+   "price": 390
   },
   "samsung galaxy a серия galaxy a57 8/256gb все цвета": {
    "avail": true,
@@ -2715,7 +2661,7 @@
    "cur": "$",
    "name": "Samsung galaxy A- серия · Galaxy A57 8/256gb · все цвета",
    "post": 443,
-   "price": 440
+   "price": 450
   },
   "samsung galaxy s серия galaxy fold 8 ultra сим +е сим 256gb": {
    "avail": true,
@@ -2739,7 +2685,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy Fold 8 сим + е сим · 256gb",
    "post": 443,
-   "price": 1320
+   "price": 1300
   },
   "samsung galaxy s серия galaxy fold 8 сим + е сим 512gb": {
    "avail": true,
@@ -2787,21 +2733,13 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy S25gb 256gb (2sim)",
    "post": 443,
-   "price": 650
+   "price": 640
   },
   "samsung galaxy s серия galaxy s26 256gb black": {
    "avail": true,
    "cat": "SAMSUNG",
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy s26 256gb · Black",
-   "post": 443,
-   "price": 750
-  },
-  "samsung galaxy s серия galaxy s26 256gb violet": {
-   "avail": true,
-   "cat": "SAMSUNG",
-   "cur": "$",
-   "name": "SAMSUNG Galaxy S-серия · Galaxy s26 256gb · Violet",
    "post": 443,
    "price": 740
   },
@@ -2811,7 +2749,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy S26 ultra 256gb (2sim) · Все цвета вьетнам",
    "post": 443,
-   "price": 970
+   "price": 990
   },
   "samsung galaxy s серия galaxy s26 ultra 512gb 2 sim все цвета вьетнам": {
    "avail": true,
@@ -2819,7 +2757,7 @@
    "cur": "$",
    "name": "SAMSUNG Galaxy S-серия · Galaxy S26 ultra 512gb (2 sim) · Все цвета вьетнам",
    "post": 443,
-   "price": 1120
+   "price": 1130
   },
   "se3. 40mm все цвета": {
    "avail": true,
@@ -3106,7 +3044,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 1tb black",
    "post": 447,
-   "price": 2240
+   "price": 2220
   },
   "физическая сим + е сим 18 pm 1tb burgundy": {
    "avail": true,
@@ -3114,7 +3052,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 1tb Burgundy",
    "post": 447,
-   "price": 2230
+   "price": 2220
   },
   "физическая сим + е сим 18 pm 1tb glacier": {
    "avail": true,
@@ -3122,7 +3060,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 1tb Glacier",
    "post": 447,
-   "price": 2240
+   "price": 2220
   },
   "физическая сим + е сим 18 pm 1tb silver": {
    "avail": true,
@@ -3130,7 +3068,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 1tb silver",
    "post": 447,
-   "price": 2240
+   "price": 2220
   },
   "физическая сим + е сим 18 pm 256gb black": {
    "avail": true,
@@ -3154,7 +3092,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 256GB Glacier",
    "post": 447,
-   "price": 1480
+   "price": 1490
   },
   "физическая сим + е сим 18 pm 256gb silver": {
    "avail": true,
@@ -3163,6 +3101,14 @@
    "name": "Физическая СИМ + е сим · 18 PM 256GB Silver",
    "post": 447,
    "price": 1480
+  },
+  "физическая сим + е сим 18 pm 2tb burgundy": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · 18 PM 2TB burgundy",
+   "post": 447,
+   "price": 2990
   },
   "физическая сим + е сим 18 pm 512gb black": {
    "avail": true,
@@ -3178,7 +3124,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 512GB Burgundy",
    "post": 447,
-   "price": 1740
+   "price": 1750
   },
   "физическая сим + е сим 18 pm 512gb glacier": {
    "avail": true,
@@ -3186,7 +3132,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 512GB Glacier",
    "post": 447,
-   "price": 1740
+   "price": 1760
   },
   "физическая сим + е сим 18 pm 512gb silver": {
    "avail": true,
@@ -3194,7 +3140,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 512GB Silver",
    "post": 447,
-   "price": 1750
+   "price": 1740
   },
   "физическая сим + е сим 18 pro 1tb все цвета": {
    "avail": true,
@@ -3202,7 +3148,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 pro 1tb все цвета",
    "post": 447,
-   "price": 2100
+   "price": 2080
   },
   "физическая сим + е сим 18 pro 256gb black": {
    "avail": true,
@@ -3210,7 +3156,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Black",
    "post": 447,
-   "price": 1360
+   "price": 1370
   },
   "физическая сим + е сим 18 pro 256gb burgundy": {
    "avail": true,
@@ -3218,7 +3164,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Burgundy",
    "post": 447,
-   "price": 1360
+   "price": 1370
   },
   "физическая сим + е сим 18 pro 256gb glacier": {
    "avail": true,
@@ -3226,7 +3172,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Glacier",
    "post": 447,
-   "price": 1360
+   "price": 1370
   },
   "физическая сим + е сим 18 pro 256gb silver": {
    "avail": true,
@@ -3234,7 +3180,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 pro 256Gb silver",
    "post": 447,
-   "price": 1360
+   "price": 1370
   },
   "физическая сим + е сим 18 pro 512gb black": {
    "avail": true,
@@ -3242,7 +3188,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 512GB Black",
    "post": 447,
-   "price": 1610
+   "price": 1620
   },
   "физическая сим + е сим 18 pro 512gb burgundy": {
    "avail": true,
@@ -3250,7 +3196,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 512GB Burgundy",
    "post": 447,
-   "price": 1600
+   "price": 1620
   },
   "физическая сим + е сим 18 pro 512gb glacier": {
    "avail": true,
@@ -3258,7 +3204,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 pro 512GB Glacier",
    "post": 447,
-   "price": 1600
+   "price": 1620
   },
   "физическая сим + е сим 18 pro 512gb silver": {
    "avail": true,
@@ -3266,7 +3212,31 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 pro 512gb silver",
    "post": 447,
-   "price": 1610
+   "price": 1620
+  },
+  "физическая сим + е сим duo 1tb": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · Duo 1TB",
+   "post": 447,
+   "price": 3100
+  },
+  "физическая сим + е сим duo 256gb": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · Duo 256gb",
+   "post": 447,
+   "price": 2200
+  },
+  "физическая сим + е сим duo 512gb": {
+   "avail": true,
+   "cat": "iPhone 18",
+   "cur": "$",
+   "name": "Физическая СИМ + е сим · Duo 512gb",
+   "post": 447,
+   "price": 2500
   },
   "электронные сим esim 17 pro 256g 💙": {
    "avail": true,
@@ -3284,29 +3254,13 @@
    "post": 444,
    "price": 1140
   },
-  "электронные сим esim 17 pro 512g 🤍": {
+  "электронные сим esim 17 pro 256g 🧡": {
    "avail": true,
    "cat": "iPhone",
    "cur": "$",
-   "name": "электронные сим (eSIM) · 17 pro 512g 🤍",
+   "name": "электронные сим (eSIM) · 17 pro 256g 🧡",
    "post": 444,
-   "price": 1330
-  },
-  "электронные сим esim 17 pro max 256gb 💙": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "электронные сим (eSIM) · 17 pro max 256gb 💙",
-   "post": 444,
-   "price": 1190
-  },
-  "электронные сим esim 17 pro max 256gb 🤍": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "электронные сим (eSIM) · 17 pro max 256gb 🤍",
-   "post": 444,
-   "price": 1220
+   "price": 1100
   },
   "яндекс дуо макс зеленый": {
    "avail": true,
