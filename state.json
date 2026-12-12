@@ -694,7 +694,7 @@
    "cur": "сом",
    "name": "PS 5 Игры (Диск) в наличии · PS5 GTA 6 EU",
    "post": 340,
-   "price": 9400
+   "price": 8400
   },
   "samsung galaxy a57 / 256gb все цвета": {
    "avail": true,
@@ -2639,6 +2639,14 @@
    "name": "Samsung galaxy A- серия · Galaxy A57 8/256gb · все цвета",
    "post": 443,
    "price": 450
+  },
+  "samsung galaxy s серия galaxy flip 8 512gb": {
+   "avail": true,
+   "cat": "SAMSUNG",
+   "cur": "$",
+   "name": "SAMSUNG Galaxy S-серия · Galaxy flip 8 512gb",
+   "post": 443,
+   "price": 990
   },
   "samsung galaxy s серия galaxy fold 8 ultra сим +е сим 256gb": {
    "avail": true,
