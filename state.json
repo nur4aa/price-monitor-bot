@@ -22,7 +22,7 @@
    "cur": "$",
    "name": "17 Pro Max 512 E sim",
    "post": 351,
-   "price": 1430
+   "price": 1440
   },
   "airpods 4": {
    "avail": true,
@@ -78,7 +78,7 @@
    "cur": "сом",
    "name": "Apple Watch · 12/42 Bronze",
    "post": 346,
-   "price": 35200
+   "price": 33500
   },
   "apple watch 12/42 gold": {
    "avail": true,
@@ -86,7 +86,7 @@
    "cur": "сом",
    "name": "Apple Watch · 12/42 Gold",
    "post": 346,
-   "price": 35200
+   "price": 33500
   },
   "apple watch 12/46 black": {
    "avail": true,
@@ -94,7 +94,7 @@
    "cur": "сом",
    "name": "Apple Watch · 12/46 Black",
    "post": 346,
-   "price": 35200
+   "price": 38300
   },
   "apple watch se/3 40m все цвета": {
    "avail": true,
@@ -574,7 +574,7 @@
    "cur": "сом",
    "name": "Meta Quest 3 это автономная гарнитура виртуальной и смешанной реальности · Meta Quest 3 / 512gb",
    "post": 329,
-   "price": 52500
+   "price": 54900
   },
   "meta quest 3 это автономная гарнитура виртуальной и смешанной реальности meta quest 3s / 128gb": {
    "avail": true,
@@ -582,7 +582,7 @@
    "cur": "сом",
    "name": "Meta Quest 3 это автономная гарнитура виртуальной и смешанной реальности · Meta Quest 3s / 128gb",
    "post": 329,
-   "price": 33500
+   "price": 32500
   },
   "meta quest 3 это автономная гарнитура виртуальной и смешанной реальности meta quest 3s / 256gb": {
    "avail": true,
@@ -814,7 +814,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Osmo Pocket 4p · Standard",
    "post": 333,
-   "price": 48500
+   "price": 49500
   },
   "камера dji pokcet dji osmo pocket 4p vlog combo": {
    "avail": true,
@@ -822,7 +822,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Osmo Pocket 4p · Vlog Combo",
    "post": 333,
-   "price": 58500
+   "price": 59500
   },
   "камера dji pokcet dji pocket 3 creator combo": {
    "avail": true,
@@ -846,7 +846,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Pocket 4 · Creator Combo",
    "post": 333,
-   "price": 45900
+   "price": 46900
   },
   "камера dji pokcet dji pocket 4 standart": {
    "avail": true,
@@ -854,7 +854,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Pocket 4 · Standart",
    "post": 333,
-   "price": 37900
+   "price": 38500
   },
   "микрофонные системы dji dji mic mini 2 dual подключение к телефону type c": {
    "avail": true,
@@ -1296,9 +1296,9 @@
   "PH-AP-IP17PM-256-GR|iPhone 17 Pro Max 256 гб серебристый": 1325,
   "PH-AP-IP17PM-256-OR-ES|Phone 17 Рrо Мах 256 gb оранжевый eSim": 1240,
   "PH-AP-IP17PM-256-OR|iPhone 17 Pro Max 256 гб оранжевый": 1280,
-  "PH-AP-IP17PM-512-BL-ES|iPhone 17 Pro Мах 512 gb темно-синий eSim": 1430,
-  "PH-AP-IP17PM-512-GR-ES|iPhone 17 Рrо Мах 512 gb серебристый eSim": 1430,
-  "PH-AP-IP17PM-512-OR-ES|iPhone 17 Рrо Мах 512 gb оранжевый eSim": 1430,
+  "PH-AP-IP17PM-512-BL-ES|iPhone 17 Pro Мах 512 gb темно-синий eSim": 1440,
+  "PH-AP-IP17PM-512-GR-ES|iPhone 17 Рrо Мах 512 gb серебристый eSim": 1440,
+  "PH-AP-IP17PM-512-OR-ES|iPhone 17 Рrо Мах 512 gb оранжевый eSim": 1440,
   "PH-AP-IP18P-1TB-BK-ES|iPhone 18 Pro 1 ТБ черный eSim": 1930,
   "PH-AP-IP18P-1TB-BK|iPhone 18 Pro 1 ТБ черный": 2080,
   "PH-AP-IP18P-1TB-BL-ES|iPhone 18 Pro 1 ТБ голубой eSim": 1930,
@@ -1376,9 +1376,9 @@
   "WA-GR-GFX8-47-OR|Garmin Fenix 8 47 Amoled sapphire": 790,
   "|AirPods 5 ANC": 136,
   "|Apple Watch  ULTRA 4 49MM Natural": 790,
-  "|Apple Watch 12 42mm Bronze": 400,
+  "|Apple Watch 12 42mm Bronze": 381,
   "|Apple Watch 12 42mm Gold": 380,
-  "|Apple Watch 12 46mm Black": 400,
+  "|Apple Watch 12 46mm Black": 435,
   "|Beats Studio Pro black": 220,
   "|Beats Studio Pro white": 220,
   "|Dji osmo Pocket 4 Standart": 431,
