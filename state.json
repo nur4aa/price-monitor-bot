@@ -304,6 +304,14 @@
    "post": 339,
    "price": 1000
   },
+  "garmin fenix 9 pro 43m gold inreach 2 ремешокасиликон+кожа": {
+   "avail": true,
+   "cat": "Garmin",
+   "cur": "$",
+   "name": "GARMIN Fenix 9 Pro · 43m Gold INREACH (2 РемешокаСиликон+Кожа)",
+   "post": 339,
+   "price": 1200
+  },
   "garmin fenix 9 pro 47m black 1 ремешок силикон": {
    "avail": true,
    "cat": "Garmin",
@@ -320,11 +328,11 @@
    "post": 339,
    "price": 1000
   },
-  "garmin fenix 9 pro 47m silver inreach 2 ремешок силикон+кожа": {
+  "garmin fenix 9 pro 47m silver inreach 2 ремешокасиликон+кожа": {
    "avail": true,
    "cat": "Garmin",
    "cur": "$",
-   "name": "GARMIN Fenix 9 Pro · 47m Silver INREACH (2-Ремешок Силикон+Кожа)",
+   "name": "GARMIN Fenix 9 Pro · 47m Silver INREACH (2 РемешокаСиликон+Кожа)",
    "post": 339,
    "price": 1200
   },
@@ -334,7 +342,7 @@
    "cur": "$",
    "name": "GARMIN MARQ GEN 3 · COMMANDER",
    "post": 339,
-   "price": 4000
+   "price": 3800
   },
   "garmin marq gen 3 diver": {
    "avail": true,
@@ -342,7 +350,7 @@
    "cur": "$",
    "name": "GARMIN MARQ GEN 3 · DIVER",
    "post": 339,
-   "price": 4000
+   "price": 3700
   },
   "garmin tactix 8 / 51m cerakote slate gray": {
    "avail": true,
@@ -1365,7 +1373,7 @@
   "TB-AP-IPD-128-GY|iPad 11 128gb WiFi 2025 серый": 465,
   "TB-AP-IPD-128-PK|iPad 11 128gb WiFi 2025 розовый": 465,
   "TB-AP-IPDA-M4-256-WF-GY|iPad air 11 m4 256g WiFi серый": 835,
-  "TB-AP-IPDPR-M5-11-256-WF-BK|IPAD PRO 11\"M5 WIFI 256GB Чёрный": 1150,
+  "TB-AP-IPDPR-M5-11-256-WF-BK|IPAD PRO 11\"M5 WIFI 256GB Чёрный": 1140,
   "TB-AP-IPDPR-M5-13-256-5G-GY|ipad pro 13 m5 256g 5G серый": 1340,
   "WA-AP-WSE2-40-BK|Se 3 40 black": 245,
   "WA-AP-WSE2-40-ST|Se 3 40 starlight": 245,
@@ -1375,7 +1383,7 @@
   "WA-GR-GFX8-43-SB|Garmin Fenix 8 43 Amoled sapphire": 950,
   "WA-GR-GFX8-47-OR|Garmin Fenix 8 47 Amoled sapphire": 790,
   "|AirPods 5 ANC": 136,
-  "|Apple Watch  ULTRA 4 49MM Natural": 790,
+  "|Apple Watch  ULTRA 4 49MM Natural": 770,
   "|Apple Watch 12 42mm Bronze": 381,
   "|Apple Watch 12 42mm Gold": 380,
   "|Apple Watch 12 46mm Black": 435,
@@ -1396,7 +1404,7 @@
   "|Google Fitbit Air черный": 131,
   "|IPAD PRO 11\"M5 256GB Серый 5G": 1280,
   "|IPAD PRO 11\"M5 256GB Чёрный 5G": 1280,
-  "|IPAD PRO 11\"M5 WIFI 256GB Серый": 1150,
+  "|IPAD PRO 11\"M5 WIFI 256GB Серый": 1140,
   "|IPAD PRO 11\"M5 WIFI 512GB Серый": 1280,
   "|IPAD PRO 11\"M5 WIFI 512GB Чёрный": 1280,
   "|MACBOOK NEO 8/256 GB SILVER": 740,
@@ -1982,7 +1990,7 @@
    "cur": "$",
    "name": "ipad pro 11m5 256g wifi",
    "post": 441,
-   "price": 1150
+   "price": 1140
   },
   "ipad pro 11m5 512g wifi": {
    "avail": true,
@@ -2014,7 +2022,7 @@
    "cur": "$",
    "name": "Ipad pro 13 m5 512g 5g",
    "post": 441,
-   "price": 1520
+   "price": 1640
   },
   "ipad pro 13 m5 512g wifi": {
    "avail": true,
@@ -2022,7 +2030,7 @@
    "cur": "$",
    "name": "Ipad pro 13 m5 512g wifi",
    "post": 441,
-   "price": 1450
+   "price": 1480
   },
   "iphone 16e 256gb sim": {
    "avail": true,
@@ -2238,7 +2246,7 @@
    "cur": "$",
    "name": "Magic Клавиатура 11",
    "post": 441,
-   "price": 330
+   "price": 340
   },
   "magic клавиатура 13": {
    "avail": true,
@@ -2246,7 +2254,7 @@
    "cur": "$",
    "name": "Magic Клавиатура 13",
    "post": 441,
-   "price": 360
+   "price": 370
   },
   "meta oakley vanguard black / prizm 24k s52 0w8001": {
    "avail": true,
@@ -2814,7 +2822,7 @@
    "cur": "$",
    "name": "Watch ultra 4. black",
    "post": 438,
-   "price": 790
+   "price": 770
   },
   "watch ultra 4. natural": {
    "avail": true,
@@ -2822,7 +2830,7 @@
    "cur": "$",
    "name": "Watch ultra 4. natural",
    "post": 438,
-   "price": 790
+   "price": 770
   },
   "бритвы philips philips one blade x3": {
    "avail": true,
