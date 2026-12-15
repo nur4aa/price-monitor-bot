@@ -54,7 +54,7 @@
    "cur": "сом",
    "name": "AirPods Max 2",
    "post": 348,
-   "price": 40000
+   "price": 42500
   },
   "airpods pro 3": {
    "avail": true,
@@ -78,7 +78,7 @@
    "cur": "сом",
    "name": "Apple Watch · 12/42 Bronze",
    "post": 346,
-   "price": 33500
+   "price": 32600
   },
   "apple watch 12/42 gold": {
    "avail": true,
@@ -86,7 +86,7 @@
    "cur": "сом",
    "name": "Apple Watch · 12/42 Gold",
    "post": 346,
-   "price": 33500
+   "price": 32600
   },
   "apple watch 12/46 black": {
    "avail": true,
@@ -94,7 +94,7 @@
    "cur": "сом",
    "name": "Apple Watch · 12/46 Black",
    "post": 346,
-   "price": 38300
+   "price": 37000
   },
   "apple watch se/3 40m все цвета": {
    "avail": true,
@@ -118,7 +118,7 @@
    "cur": "сом",
    "name": "Apple Watch · Ultra 4/49m Black",
    "post": 346,
-   "price": 69500
+   "price": 67500
   },
   "apple watch ultra 4/49m natural": {
    "avail": true,
@@ -126,7 +126,7 @@
    "cur": "сом",
    "name": "Apple Watch · Ultra 4/49m Natural",
    "post": 346,
-   "price": 69500
+   "price": 67500
   },
   "beats studio pro": {
    "avail": true,
@@ -150,7 +150,7 @@
    "cur": "$",
    "name": "Dyson Утюжок Corrale · Coolshine HT02-B · Ceramic Pink",
    "post": 337,
-   "price": 380
+   "price": 370
   },
   "dyson утюжок corrale coolshine ht02 b jasper plum": {
    "avail": true,
@@ -422,7 +422,7 @@
    "cur": "$",
    "name": "iPad · iPad Pro11 M5 256 Wi-Fi",
    "post": 349,
-   "price": 1150
+   "price": 1140
   },
   "ipad ipad pro13 m5 256 5g": {
    "avail": true,
@@ -446,7 +446,7 @@
    "cur": "$",
    "name": "iPad · iPad Pro13 M5 512 Wi-Fi",
    "post": 349,
-   "price": 1450
+   "price": 1480
   },
   "ipad keyboard 11": {
    "avail": true,
@@ -454,7 +454,7 @@
    "cur": "$",
    "name": "iPad · Keyboard 11",
    "post": 349,
-   "price": 330
+   "price": 340
   },
   "ipad keyboard 13": {
    "avail": true,
@@ -462,7 +462,7 @@
    "cur": "$",
    "name": "iPad · Keyboard 13",
    "post": 349,
-   "price": 360
+   "price": 370
   },
   "iphone 17 256 sim цвета": {
    "avail": true,
@@ -544,21 +544,13 @@
    "post": 350,
    "price": 90
   },
-  "meta oakley vanguard black / prizm 24k": {
-   "avail": true,
-   "cat": "Meta Очки Ray•Ban / Oakley",
-   "cur": "сом",
-   "name": "Meta Oakley Vanguard · Black / Prizm 24K",
-   "post": 335,
-   "price": 47000
-  },
   "meta oakley vanguard white / prizm black": {
    "avail": true,
    "cat": "Meta Очки Ray•Ban / Oakley",
    "cur": "сом",
    "name": "Meta Oakley Vanguard · White / Prizm Black",
    "post": 335,
-   "price": 43000
+   "price": 42000
   },
   "meta oakley vanguard white / prizm sapphire": {
    "avail": true,
@@ -566,7 +558,7 @@
    "cur": "сом",
    "name": "Meta Oakley Vanguard · White / Prizm Sapphire",
    "post": 335,
-   "price": 43000
+   "price": 42000
   },
   "meta oukley hstn meta oukley hstn warm grey prizm 24k polarized": {
    "avail": true,
@@ -574,7 +566,7 @@
    "cur": "сом",
    "name": "Meta Oukley HSTN · Meta Oukley HSTN Warm Grey · Prizm 24K Polarized",
    "post": 335,
-   "price": 38000
+   "price": 37000
   },
   "meta quest 3 это автономная гарнитура виртуальной и смешанной реальности meta quest 3 / 512gb": {
    "avail": true,
@@ -606,7 +598,7 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Skyler Gen 2 · Оправа : Shiny Grey · Линзы : Transition Sapphire · Размер 52",
    "post": 335,
-   "price": 38000
+   "price": 37000
   },
   "meta ray ban wayfarar gen 2 оправа matt black линзы transition gray размер 50": {
    "avail": true,
@@ -614,7 +606,7 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarar Gen 2 · Оправа : Matt Black · Линзы : Transition Gray · Размер 50",
    "post": 335,
-   "price": 37500
+   "price": 35500
   },
   "meta ray ban wayfarar gen 2 оправа matt black линзы transition gray размер 53": {
    "avail": true,
@@ -622,7 +614,7 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarar Gen 2 · Оправа : Matt Black · Линзы : Transition Gray · Размер 53",
    "post": 335,
-   "price": 37500
+   "price": 35500
   },
   "meta ray ban wayfarar gen 3 оправа shiny black линзы transition gray размер 50": {
    "avail": true,
@@ -630,7 +622,23 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarar Gen 3 · Оправа : Shiny Black · Линзы : Transition Gray · Размер 50",
    "post": 335,
-   "price": 47500
+   "price": 44500
+  },
+  "meta ray ban wayfarar gen 3 оправа shiny black линзы transition gray размер 53": {
+   "avail": true,
+   "cat": "Meta Очки Ray•Ban / Oakley",
+   "cur": "сом",
+   "name": "Meta Ray•Ban Wayfarar Gen 3 · Оправа : Shiny Black · Линзы : Transition Gray · Размер 53",
+   "post": 335,
+   "price": 44500
+  },
+  "meta ray ban wayfarar gen 3 оправа transparent black линзы transition aquamarine размер 50": {
+   "avail": true,
+   "cat": "Meta Очки Ray•Ban / Oakley",
+   "cur": "сом",
+   "name": "Meta Ray•Ban Wayfarar Gen 3 · Оправа : Transparent Black · Линзы : Transition Aquamarine · Размер 50",
+   "post": 335,
+   "price": 44500
   },
   "meta ray ban wayfarar gen 3 оправа transparent black линзы transition aquamarine размер 53": {
    "avail": true,
@@ -638,7 +646,7 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarar Gen 3 · Оправа : Transparent Black · Линзы : Transition Aquamarine · Размер 53",
    "post": 335,
-   "price": 47500
+   "price": 44500
   },
   "meta starfire kylie edition оправа classic black линзы black": {
    "avail": true,
@@ -646,7 +654,7 @@
    "cur": "сом",
    "name": "Meta Starfire Kylie Edition · Оправа : Classic Black · Линзы : Black",
    "post": 335,
-   "price": 45000
+   "price": 44000
   },
   "meta starfire kylie edition оправа classic black линзы transition gray": {
    "avail": true,
@@ -1021,6 +1029,14 @@
    "post": 337,
    "price": 870
   },
+  "стайлер dyson hs09 airwrap coanda 2x 2026 год обновленная версия burgundy": {
+   "avail": true,
+   "cat": "Dyson",
+   "cur": "$",
+   "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2026 год) · Обновленная версия · Burgundy",
+   "post": 337,
+   "price": 530
+  },
   "стайлер dyson hs09 airwrap coanda 2x 2026 год обновленная версия burgundy +": {
    "avail": true,
    "cat": "Dyson",
@@ -1035,7 +1051,7 @@
    "cur": "$",
    "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2026 год) · Обновленная версия · Ceramic Pink",
    "post": 337,
-   "price": 530
+   "price": 500
   },
   "стайлер dyson hs09 airwrap coanda 2x 2026 год обновленная версия ceramic pink +": {
    "avail": true,
@@ -1051,7 +1067,7 @@
    "cur": "$",
    "name": "Стайлер Dyson HS09 · Airwrap Coanda 2X (2026 год) · Обновленная версия · Jasper Plum",
    "post": 337,
-   "price": 530
+   "price": 500
   },
   "стайлер dyson hs09 airwrap coanda 2x 2026 год обновленная версия jasper plum +": {
    "avail": true,
@@ -1074,14 +1090,6 @@
    "cat": "Яндекс станция Алиса",
    "cur": "сом",
    "name": "Умная Колонка · ндеск с Алисой · ндекс Лайт 2 с часами · Оранжевый",
-   "post": 334,
-   "price": 6500
-  },
-  "умная колонка ндеск с алисой ндекс лайт 2 с часами розовый": {
-   "avail": true,
-   "cat": "Яндекс станция Алиса",
-   "cur": "сом",
-   "name": "Умная Колонка · ндеск с Алисой · ндекс Лайт 2 с часами · Розовый",
    "post": 334,
    "price": 6500
   },
@@ -1189,6 +1197,30 @@
    "post": 334,
    "price": 9300
   },
+  "умная колонка ндеск с алисой яндекс лайт 2 без часов розовый": {
+   "avail": true,
+   "cat": "Яндекс станция Алиса",
+   "cur": "сом",
+   "name": "Умная Колонка · ндеск с Алисой · Яндекс Лайт 2 без часов · Розовый",
+   "post": 334,
+   "price": 5500
+  },
+  "умная колонка ндеск с алисой яндекс лайт 2 без часов фиолетовый": {
+   "avail": true,
+   "cat": "Яндекс станция Алиса",
+   "cur": "сом",
+   "name": "Умная Колонка · ндеск с Алисой · Яндекс Лайт 2 без часов · Фиолетовый",
+   "post": 334,
+   "price": 5500
+  },
+  "умная колонка ндеск с алисой яндекс лайт 2 без часов черный": {
+   "avail": true,
+   "cat": "Яндекс станция Алиса",
+   "cur": "сом",
+   "name": "Умная Колонка · ндеск с Алисой · Яндекс Лайт 2 без часов · Черный",
+   "post": 334,
+   "price": 5500
+  },
   "электронная esim + esim 18 pro 256": {
    "avail": true,
    "cat": "iPhone",
@@ -1260,9 +1292,9 @@
  "_reprice": {
   "AC-AP-AP4-ANC|AirPods 4 ANC": 170,
   "AC-AP-AP4|AirPods 4": 114,
-  "AC-AP-APM-BL|AirPods Max 2 синий": 455,
-  "AC-AP-APM-OR|AirPods Max 2 оранжевый": 455,
-  "AC-AP-APM-VL|AirPods Max 2 фиолетовый": 455,
+  "AC-AP-APM-BL|AirPods Max 2 синий": 483,
+  "AC-AP-APM-OR|AirPods Max 2 оранжевый": 483,
+  "AC-AP-APM-VL|AirPods Max 2 фиолетовый": 483,
   "AC-AP-APP2|AirPods Pro 2": 195,
   "AC-AP-APP3|AirPods Pro 3": 205,
   "AC-AP-MMC-BK|Mouse Tybe-C black": 110,
@@ -1279,9 +1311,9 @@
   "CN-SN-DLSNSE-WH|PS 5 Dual Sense белый": 66,
   "CN-SN-PSIM-1TB|Sony Playstation Slim 1TB": 965,
   "CN-SN-PSPR-2TB|Sony Playstation Pro 2TB": 1590,
-  "GLS-META-WFRGEN2-BKGRDNT-50|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 50": 392,
-  "GLS-META-WFRGEN2-BKGRDNT-53|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 53": 392,
-  "GLS-META-WFRGEN2-SHNYBKTRNSTN-GR-50|Meta RayBan Wayfarar Gen 2 Shiny Black Transition Graph Green 50": 409,
+  "GLS-META-WFRGEN2-BKGRDNT-50|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 50": 375,
+  "GLS-META-WFRGEN2-BKGRDNT-53|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 53": 375,
+  "GLS-META-WFRGEN2-SHNYBKTRNSTN-GR-50|Meta RayBan Wayfarar Gen 2 Shiny Black Transition Graph Green 50": 386,
   "LT-AP-MBA13M5-16-1TB-GY|MACBOOK AIR 13\" M5 16/1TB SILVER": 1570,
   "LT-AP-MBA13M5-16-512-SL|MACBOOK AIR 13\" M5 16/512GB Black": 1280,
   "LT-AP-MBN13M5-8-512-GY|MACBOOK NEO 8/512GB SILVER": 840,
@@ -1299,12 +1331,13 @@
   "PH-AP-IP17P-256-OR|iPhone 17 Pro 256 гб оранжевый": 1170,
   "PH-AP-IP17P-512-OR|iPhone 17 Pro 512 гб оранжевый": 1280,
   "PH-AP-IP17PM-256-BL-ES|iPhone 17 Рrо Мах 256 gb темно-синий eSim": 1240,
-  "PH-AP-IP17PM-256-BL|iPhone 17 Pro Max 256 гб темно-синий": 1290,
+  "PH-AP-IP17PM-256-BL|iPhone 17 Pro Max 256 гб темно-синий": 1280,
   "PH-AP-IP17PM-256-GR-ES|iPhone 17 Рrо Мах 256 gb серебристый eSim": 1240,
-  "PH-AP-IP17PM-256-GR|iPhone 17 Pro Max 256 гб серебристый": 1325,
+  "PH-AP-IP17PM-256-GR|iPhone 17 Pro Max 256 гб серебристый": 1320,
   "PH-AP-IP17PM-256-OR-ES|Phone 17 Рrо Мах 256 gb оранжевый eSim": 1240,
-  "PH-AP-IP17PM-256-OR|iPhone 17 Pro Max 256 гб оранжевый": 1280,
+  "PH-AP-IP17PM-256-OR|iPhone 17 Pro Max 256 гб оранжевый": 1260,
   "PH-AP-IP17PM-512-BL-ES|iPhone 17 Pro Мах 512 gb темно-синий eSim": 1440,
+  "PH-AP-IP17PM-512-BL|iPhone 17 Pro Max 512 гб темно-синий": 1520,
   "PH-AP-IP17PM-512-GR-ES|iPhone 17 Рrо Мах 512 gb серебристый eSim": 1440,
   "PH-AP-IP17PM-512-OR-ES|iPhone 17 Рrо Мах 512 gb оранжевый eSim": 1440,
   "PH-AP-IP18P-1TB-BK-ES|iPhone 18 Pro 1 ТБ черный eSim": 1930,
@@ -1365,7 +1398,7 @@
   "PH-AP-IPAIR-256-BK|iPhone Air 256 gb черный": 920,
   "PH-AP-IPAIR-256-BL|iPhone Air 256 gb sky blue": 900,
   "PH-AP-IPAIR-256-WH|iPhone Air 256 gb белый": 900,
-  "PH-CNON-PWSHT-G7MARK3|Canon PowerShot G7 X Mark III": 1220,
+  "PH-CNON-PWSHT-G7MARK3|Canon PowerShot G7 X Mark III": 1200,
   "PH-SMSN-S26U-256-BK|Samsung S26 Ultra 256gb чёрный": 990,
   "PH-SMSN-S26U-256-WH|Samsung S26 Ultra 256gb белый": 990,
   "PH-SMSN-S26U-512-BK|Samsung S26 Ultra 512gb чёрный": 1130,
@@ -1383,10 +1416,10 @@
   "WA-GR-GFX8-43-SB|Garmin Fenix 8 43 Amoled sapphire": 950,
   "WA-GR-GFX8-47-OR|Garmin Fenix 8 47 Amoled sapphire": 790,
   "|AirPods 5 ANC": 136,
-  "|Apple Watch  ULTRA 4 49MM Natural": 770,
-  "|Apple Watch 12 42mm Bronze": 381,
-  "|Apple Watch 12 42mm Gold": 380,
-  "|Apple Watch 12 46mm Black": 435,
+  "|Apple Watch  ULTRA 4 49MM Natural": 765,
+  "|Apple Watch 12 42mm Bronze": 370,
+  "|Apple Watch 12 42mm Gold": 370,
+  "|Apple Watch 12 46mm Black": 420,
   "|Beats Studio Pro black": 220,
   "|Beats Studio Pro white": 220,
   "|Dji osmo Pocket 4 Standart": 431,
@@ -1410,14 +1443,14 @@
   "|MACBOOK NEO 8/256 GB SILVER": 740,
   "|Meta Oakley Vanguard Black / Prizm 24K S52": 534,
   "|Meta Oakley Vanguard White / Prizm Black S52": 489,
-  "|Meta Starfire Kylie Edition 2026 Black": 511,
+  "|Meta Starfire Kylie Edition 2026 Black": 500,
   "|Meta Starfire Kylie Edition 2026 Transition Gray": 568,
   "|Poco X8 Pro max 12/512gb чёрный": 545,
   "|Samsung A57 5G 8/256 гб белый": 440,
   "|Samsung A57 5G 8/256 гб чёрный": 440,
   "|Sony WH-CH720N": 90,
-  "|Xiaomi Note 15 pro 8+256gb black": 290,
-  "|Xiaomi Note 15 pro 8+256gb gray": 290,
+  "|Xiaomi Note 15 pro 8+256gb black": 311,
+  "|Xiaomi Note 15 pro 8+256gb gray": 311,
   "|Xiaomi Note 17 8/256gb black": 260,
   "|iPhone 17 Pro 512 gb серебристый eSim": 1330,
   "|iPhone Duo 1 TB белый": 3100,
@@ -1438,7 +1471,7 @@
    "cur": "$",
    "name": "12 42 gold",
    "post": 438,
-   "price": 380
+   "price": 370
   },
   "12 46 blk": {
    "avail": true,
@@ -1446,7 +1479,7 @@
    "cur": "$",
    "name": "12 46 blk",
    "post": 438,
-   "price": 435
+   "price": 420
   },
   "18 pro 1tb все цвета e sim": {
    "avail": true,
@@ -1702,7 +1735,7 @@
    "cur": "$",
    "name": "Canon G7 X Mark III",
    "post": 398,
-   "price": 1230
+   "price": 1200
   },
   "cirqa mix colors": {
    "avail": true,
@@ -1904,19 +1937,11 @@
    "post": 437,
    "price": 1000
   },
-  "garmin marq gen 2 adventurer": {
+  "garmin marq gen 2 captain": {
    "avail": true,
    "cat": "GARMIN",
    "cur": "$",
-   "name": "GARMIN MARQ (Gen-2) · Adventurer",
-   "post": 437,
-   "price": 1650
-  },
-  "garmin marq gen 2 damascus": {
-   "avail": true,
-   "cat": "GARMIN",
-   "cur": "$",
-   "name": "GARMIN MARQ (Gen-2) · DAMASCUS",
+   "name": "GARMIN MARQ (Gen-2) · Captain",
    "post": 437,
    "price": 2300
   },
@@ -1925,14 +1950,6 @@
    "cat": "GARMIN",
    "cur": "$",
    "name": "Garmin MARQ (gen-3) · Commander",
-   "post": 437,
-   "price": 3800
-  },
-  "garmin marq gen 3 diver": {
-   "avail": true,
-   "cat": "GARMIN",
-   "cur": "$",
-   "name": "Garmin MARQ (gen-3) · Diver",
    "post": 437,
    "price": 3700
   },
@@ -2256,29 +2273,13 @@
    "post": 441,
    "price": 370
   },
-  "meta oakley vanguard black / prizm 24k s52 0w8001": {
-   "avail": true,
-   "cat": "Ray Ban, Oakley Meta glasses",
-   "cur": "сом",
-   "name": "Meta Oakley Vanguard Black / Prizm 24K · S52 (0W8001)",
-   "post": 432,
-   "price": 47000
-  },
-  "meta oakley vanguard white prizm black s52 0w8001": {
-   "avail": true,
-   "cat": "Ray Ban, Oakley Meta glasses",
-   "cur": "сом",
-   "name": "Meta Oakley Vanguard White Prizm Black · S52 (0W8001)",
-   "post": 432,
-   "price": 43000
-  },
   "meta ray ban wayfarar gen 2 matt black transition graph gray размер 50": {
    "avail": true,
    "cat": "Ray Ban, Oakley Meta glasses",
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarar Gen 2 · Matt Black Transition Graph Gray · Размер 50",
    "post": 432,
-   "price": 37500
+   "price": 35500
   },
   "meta ray ban wayfarar gen 2 matt black transition graph gray размер 53": {
    "avail": true,
@@ -2286,7 +2287,7 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarar Gen 2 · Matt Black Transition Graph Gray · Размер 53",
    "post": 432,
-   "price": 37500
+   "price": 35500
   },
   "meta ray ban wayfarar gen 2 shiny black transition graph green размер 50": {
    "avail": true,
@@ -2294,7 +2295,7 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarar Gen 2 · Shiny Black Transition Graph Green · Размер 50",
    "post": 432,
-   "price": 36000
+   "price": 34000
   },
   "meta ray ban wayfarar gen 2 shiny black transition graph green размер 53": {
    "avail": true,
@@ -2302,7 +2303,23 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarar Gen 2 · Shiny Black Transition Graph Green · Размер 53",
    "post": 432,
-   "price": 36000
+   "price": 34000
+  },
+  "meta ray ban wayfarar gen 3 matt black transition graph gray размер 50": {
+   "avail": true,
+   "cat": "Ray Ban, Oakley Meta glasses",
+   "cur": "сом",
+   "name": "Meta Ray•Ban Wayfarar Gen 3 · Matt Black Transition Graph Gray · Размер 50",
+   "post": 432,
+   "price": 44500
+  },
+  "meta ray ban wayfarar gen 3 matt black transition graph gray размер 53": {
+   "avail": true,
+   "cat": "Ray Ban, Oakley Meta glasses",
+   "cur": "сом",
+   "name": "Meta Ray•Ban Wayfarar Gen 3 · Matt Black Transition Graph Gray · Размер 53",
+   "post": 432,
+   "price": 44500
   },
   "meta ray ban wayfarer gen 2 matte black gradient graphite размер 50": {
    "avail": true,
@@ -2310,7 +2327,7 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarer Gen 2 · Matte Black Gradient Graphite · Размер 50",
    "post": 432,
-   "price": 34500
+   "price": 33000
   },
   "meta ray ban wayfarer gen 2 matte black gradient graphite размер 53": {
    "avail": true,
@@ -2318,7 +2335,7 @@
    "cur": "сом",
    "name": "Meta Ray•Ban Wayfarer Gen 2 · Matte Black Gradient Graphite · Размер 53",
    "post": 432,
-   "price": 34500
+   "price": 33000
   },
   "meta starfire kylie edition 2026 black": {
    "avail": true,
@@ -2326,7 +2343,7 @@
    "cur": "сом",
    "name": "Meta Starfire Kylie Edition 2026 · Black",
    "post": 432,
-   "price": 45000
+   "price": 44000
   },
   "meta starfire kylie edition 2026 transition gray": {
    "avail": true,
@@ -2335,38 +2352,6 @@
    "name": "Meta Starfire Kylie Edition 2026 · Transition gray",
    "post": 432,
    "price": 50000
-  },
-  "note 15 pro 8+256 black": {
-   "avail": true,
-   "cat": "XIAOMI",
-   "cur": "сом",
-   "name": "Note 15 Pro 8+256 Black",
-   "post": 442,
-   "price": 25500
-  },
-  "note 15 pro 8+256 titan": {
-   "avail": true,
-   "cat": "XIAOMI",
-   "cur": "сом",
-   "name": "Note 15 Pro 8+256 Titan",
-   "post": 442,
-   "price": 25500
-  },
-  "note 17 8+256 black": {
-   "avail": true,
-   "cat": "XIAOMI",
-   "cur": "сом",
-   "name": "Note 17 8+256 Black",
-   "post": 442,
-   "price": 23200
-  },
-  "note 17 8+256 purple": {
-   "avail": true,
-   "cat": "XIAOMI",
-   "cur": "сом",
-   "name": "Note 17 8+256 Purple",
-   "post": 442,
-   "price": 23200
   },
   "pencil pro": {
    "avail": true,
@@ -2391,14 +2376,6 @@
    "name": "Poco X8 Pro 8+256",
    "post": 442,
    "price": 37000
-  },
-  "poco x8 pro max 12+512": {
-   "avail": true,
-   "cat": "XIAOMI",
-   "cur": "сом",
-   "name": "Poco X8 Pro Max 12+512",
-   "post": 442,
-   "price": 48000
   },
   "ps 5 dual sense джойстик": {
    "avail": true,
@@ -2822,7 +2799,7 @@
    "cur": "$",
    "name": "Watch ultra 4. black",
    "post": 438,
-   "price": 770
+   "price": 765
   },
   "watch ultra 4. natural": {
    "avail": true,
@@ -2830,7 +2807,7 @@
    "cur": "$",
    "name": "Watch ultra 4. natural",
    "post": 438,
-   "price": 770
+   "price": 765
   },
   "бритвы philips philips one blade x3": {
    "avail": true,
@@ -2877,7 +2854,7 @@
    "cur": "$",
    "name": "Одна физ сим + eSIM · 17 pro max 256g 🤍",
    "post": 444,
-   "price": 1325
+   "price": 1320
   },
   "одна физ сим + esim 17 pro max 256g 🧡": {
    "avail": true,
@@ -2885,7 +2862,7 @@
    "cur": "$",
    "name": "Одна физ сим + eSIM · 17 pro max 256g 🧡",
    "post": 444,
-   "price": 1280
+   "price": 1260
   },
   "одна физ сим + esim 17 pro max 256gb 💙": {
    "avail": true,
@@ -2893,7 +2870,15 @@
    "cur": "$",
    "name": "Одна физ сим + eSIM · 17 pro max 256gb 💙",
    "post": 444,
-   "price": 1290
+   "price": 1280
+  },
+  "одна физ сим + esim 17 pro max 512g 💙": {
+   "avail": true,
+   "cat": "iPhone",
+   "cur": "$",
+   "name": "Одна физ сим + eSIM · 17 pro max 512g 💙",
+   "post": 444,
+   "price": 1520
   },
   "стайлер hs 08 long ceramic pink": {
    "avail": true,
