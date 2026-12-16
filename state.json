@@ -1323,11 +1323,11 @@
   "PH-AP-IP17-256-BK|iPhone 17 256 gb черный": 870,
   "PH-AP-IP17-256-LV-ES|iPhone 17 256 gb лавандовый": 870,
   "PH-AP-IP17-256-WH|iPhone 17 256 gb белый": 870,
-  "PH-AP-IP17P-256-BL-ES|iPhone 17 Рro 256 gb темно-синий eSim": 1140,
+  "PH-AP-IP17P-256-BL-ES|iPhone 17 Рro 256 gb темно-синий eSim": 1150,
   "PH-AP-IP17P-256-BL|iPhone 17 Pro 256 гб темно-синий": 1200,
-  "PH-AP-IP17P-256-GR-ES|iPhone 17 Pro 256 gb серебристый eSim": 1140,
+  "PH-AP-IP17P-256-GR-ES|iPhone 17 Pro 256 gb серебристый eSim": 1150,
   "PH-AP-IP17P-256-GR|iPhone 17 Pro 256 гб серебристый": 1230,
-  "PH-AP-IP17P-256-OR-ES|iPhone 17 pro 256 gb оранжевый eSim": 1100,
+  "PH-AP-IP17P-256-OR-ES|iPhone 17 pro 256 gb оранжевый eSim": 1150,
   "PH-AP-IP17P-256-OR|iPhone 17 Pro 256 гб оранжевый": 1170,
   "PH-AP-IP17P-512-OR|iPhone 17 Pro 512 гб оранжевый": 1280,
   "PH-AP-IP17PM-256-BL-ES|iPhone 17 Рrо Мах 256 gb темно-синий eSim": 1240,
@@ -1377,7 +1377,7 @@
   "PH-AP-IP18PM-256-BK|iPhone 18 Pro Max 256 gb черный": 1480,
   "PH-AP-IP18PM-256-BL-ES|iPhone 18 Pro Max 256 gb голубой eSim": 1390,
   "PH-AP-IP18PM-256-BL|iPhone 18 Pro Max 256 gb голубой": 1490,
-  "PH-AP-IP18PM-256-RD-ES|iPhone 18 Pro Max 256 gb бургунди eSim": 1400,
+  "PH-AP-IP18PM-256-RD-ES|iPhone 18 Pro Max 256 gb бургунди eSim": 1390,
   "PH-AP-IP18PM-256-RD|iPhone 18 Pro Max 256 gb бургунди": 1490,
   "PH-AP-IP18PM-256-WH-ES|iPhone 18 Pro Max 256 gb серебристый eSim": 1390,
   "PH-AP-IP18PM-256-WH|iPhone 18 Pro Max 256 gb серебристый": 1490,
@@ -1591,7 +1591,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Burgundy",
    "post": 447,
-   "price": 1400
+   "price": 1390
   },
   "18 pro max 256gb e sim glacier": {
    "avail": true,
@@ -3215,30 +3215,6 @@
    "name": "Физическая СИМ + е сим · Duo 512gb",
    "post": 447,
    "price": 2500
-  },
-  "электронные сим esim 17 pro 256g 💙": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "электронные сим (eSIM) · 17 pro 256g 💙",
-   "post": 444,
-   "price": 1140
-  },
-  "электронные сим esim 17 pro 256g 🤍": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "электронные сим (eSIM) · 17 pro 256g 🤍",
-   "post": 444,
-   "price": 1140
-  },
-  "электронные сим esim 17 pro 256g 🧡": {
-   "avail": true,
-   "cat": "iPhone",
-   "cur": "$",
-   "name": "электронные сим (eSIM) · 17 pro 256g 🧡",
-   "post": 444,
-   "price": 1100
   },
   "яндекс дуо макс зеленый": {
    "avail": true,
