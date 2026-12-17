@@ -1352,7 +1352,7 @@
   "PH-AP-IP18P-256-BK|iPhone 18 Pro 256 gb черный": 1370,
   "PH-AP-IP18P-256-BL-ES|iPhone 18 Pro 256 gb голубой eSim": 1310,
   "PH-AP-IP18P-256-BL|iPhone 18 Pro 256 gb голубой": 1370,
-  "PH-AP-IP18P-256-RD-ES|iPhone 18 Pro 256 gb бургунди eSim": 1310,
+  "PH-AP-IP18P-256-RD-ES|iPhone 18 Pro 256 gb бургунди eSim": 1300,
   "PH-AP-IP18P-256-RD|iPhone 18 Pro 256 gb бургунди": 1370,
   "PH-AP-IP18P-256-WH-ES|iPhone 18 Pro 256 gb серебристый eSim": 1310,
   "PH-AP-IP18P-256-WH|iPhone 18 Pro 256 gb белый": 1370,
@@ -1503,7 +1503,7 @@
    "cur": "$",
    "name": "18 pro 256gb e sim · Burgundy",
    "post": 447,
-   "price": 1310
+   "price": 1300
   },
   "18 pro 256gb e sim glacier": {
    "avail": true,
