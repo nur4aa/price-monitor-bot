@@ -1315,7 +1315,7 @@
   "GLS-META-WFRGEN2-BKGRDNT-53|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 53": 375,
   "GLS-META-WFRGEN2-SHNYBKTRNSTN-GR-50|Meta RayBan Wayfarar Gen 2 Shiny Black Transition Graph Green 50": 386,
   "LT-AP-MBA13M5-16-1TB-GY|MACBOOK AIR 13\" M5 16/1TB SILVER": 1570,
-  "LT-AP-MBA13M5-16-512-SL|MACBOOK AIR 13\" M5 16/512GB Black": 1280,
+  "LT-AP-MBA13M5-16-512-SL|MACBOOK AIR 13\" M5 16/512GB Black": 1250,
   "LT-AP-MBN13M5-8-512-GY|MACBOOK NEO 8/512GB SILVER": 840,
   "LT-AP-MBP14M5-16-1TB-GY|MacBook Pro 14 / M5 / 16 /1TB серый": 1900,
   "LT-AP-MBP14M5-24-1TB-GY|MacBook Pro 14 / M5 / 24/1TB серый": 2200,
@@ -2119,7 +2119,7 @@
    "cur": "$",
    "name": "MacBook · Air Mac 13.6 m5 16/512gb · Air Mac 13.6 m5 16/1tb · все цвета",
    "post": 440,
-   "price": 1570
+   "price": 1550
   },
   "macbook air mac 13.6 m5 16/512gb все цвета": {
    "avail": true,
@@ -2127,7 +2127,7 @@
    "cur": "$",
    "name": "MacBook · Air Mac 13.6 m5 16/512gb · Все цвета",
    "post": 440,
-   "price": 1280
+   "price": 1250
   },
   "macbook air mac 15.2 m5 16/512gb air mac 15.2 m5 16/1tb все цвета": {
    "avail": true,
@@ -2135,7 +2135,7 @@
    "cur": "$",
    "name": "MacBook · Air mac 15.2 m5 16/512gb · Air Mac 15.2 m5 16/1tb · Все цвета",
    "post": 440,
-   "price": 1790
+   "price": 1750
   },
   "macbook air mac 15.2 m5 16/512gb все цвета": {
    "avail": true,
@@ -2143,7 +2143,7 @@
    "cur": "$",
    "name": "MacBook · Air mac 15.2 m5 16/512gb · Все цвета",
    "post": 440,
-   "price": 1490
+   "price": 1450
   },
   "macbook macbook neo 2026 8/256g": {
    "avail": true,
