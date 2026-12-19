@@ -1197,6 +1197,14 @@
    "post": 334,
    "price": 9300
   },
+  "умная колонка ндеск с алисой яндекс доробс": {
+   "avail": true,
+   "cat": "Яндекс станция Алиса",
+   "cur": "сом",
+   "name": "Умная Колонка · ндеск с Алисой · Яндекс Доробс",
+   "post": 334,
+   "price": 7400
+  },
   "умная колонка ндеск с алисой яндекс лайт 2 без часов розовый": {
    "avail": true,
    "cat": "Яндекс станция Алиса",
@@ -1381,13 +1389,13 @@
   "PH-AP-IP18PM-256-RD|iPhone 18 Pro Max 256 gb бургунди": 1490,
   "PH-AP-IP18PM-256-WH-ES|iPhone 18 Pro Max 256 gb серебристый eSim": 1390,
   "PH-AP-IP18PM-256-WH|iPhone 18 Pro Max 256 gb серебристый": 1490,
-  "PH-AP-IP18PM-2TB-BK-ES|iPhone 18 Pro Max 2 ТБ черный eSim": 2690,
+  "PH-AP-IP18PM-2TB-BK-ES|iPhone 18 Pro Max 2 ТБ черный eSim": 2670,
   "PH-AP-IP18PM-2TB-BK|iPhone 18 Pro Max 2 ТБ черный": 2990,
   "PH-AP-IP18PM-2TB-BL|iPhone 18 Pro Max 2 ТБ голубой": 2990,
   "PH-AP-IP18PM-2TB-RD-ES|iPhone 18 Pro Max 2 ТБ бургунди eSim": 2800,
   "PH-AP-IP18PM-2TB-RD|iPhone 18 Pro Max 2 ТБ бургунди": 2990,
   "PH-AP-IP18PM-2TB-WH|iPhone 18 Pro Max 2 ТБ серебристый": 2990,
-  "PH-AP-IP18PM-512-BK-ES|iPhone 18 Pro Max 512 gb черный eSim": 1610,
+  "PH-AP-IP18PM-512-BK-ES|iPhone 18 Pro Max 512 gb черный eSim": 1620,
   "PH-AP-IP18PM-512-BK|iPhone 18 Pro Max 512 gb черный": 1720,
   "PH-AP-IP18PM-512-BL-ES|iPhone 18 Pro Max 512 gb голубой eSim": 1620,
   "PH-AP-IP18PM-512-BL|iPhone 18 Pro Max 512 gb голубой": 1760,
@@ -1575,7 +1583,7 @@
    "cur": "$",
    "name": "18 pro max 2 tb e sim · Black",
    "post": 447,
-   "price": 2690
+   "price": 2670
   },
   "18 pro max 256gb e sim black": {
    "avail": true,
@@ -1583,7 +1591,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Black",
    "post": 447,
-   "price": 1380
+   "price": 1390
   },
   "18 pro max 256gb e sim burgundy": {
    "avail": true,
@@ -1615,7 +1623,7 @@
    "cur": "$",
    "name": "18 Pro max 512gb e-sim · Black",
    "post": 447,
-   "price": 1610
+   "price": 1620
   },
   "18 pro max 512gb e sim burgundy": {
    "avail": true,
@@ -3086,7 +3094,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 512GB Black",
    "post": 447,
-   "price": 1720
+   "price": 1750
   },
   "физическая сим + е сим 18 pm 512gb burgundy": {
    "avail": true,
