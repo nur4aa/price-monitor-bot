@@ -64,13 +64,13 @@
    "post": 348,
    "price": 18000
   },
-  "apple watch 11/42m gold milanesse": {
+  "apple watch 11/42m ti milanesse": {
    "avail": true,
    "cat": "Apple Watch",
    "cur": "сом",
-   "name": "Apple Watch · 11/42m Gold Milanesse",
+   "name": "Apple Watch · 11/42m Ti Milanesse",
    "post": 346,
-   "price": 64900
+   "price": 59400
   },
   "apple watch 12/42 bronze": {
    "avail": true,
@@ -254,7 +254,7 @@
    "cur": "$",
    "name": "Garmin Fenix 8 · 47m Amoled/Sapphire (1-Ремешок Силикон)",
    "post": 339,
-   "price": 790
+   "price": 780
   },
   "garmin fenix 8 47m amoled/sapphire два ремешка титан + силикон": {
    "avail": true,
@@ -326,7 +326,7 @@
    "cur": "$",
    "name": "GARMIN MARQ GEN 3 · COMMANDER",
    "post": 339,
-   "price": 3800
+   "price": 3700
   },
   "garmin marq gen 3 diver": {
    "avail": true,
@@ -334,15 +334,7 @@
    "cur": "$",
    "name": "GARMIN MARQ GEN 3 · DIVER",
    "post": 339,
-   "price": 3700
-  },
-  "garmin tactix 8 / 51m cerakote slate gray": {
-   "avail": true,
-   "cat": "Garmin",
-   "cur": "$",
-   "name": "GARMIN TACTIX 8 / 51m · (Cerakote) Slate Gray",
-   "post": 339,
-   "price": 1190
+   "price": 3400
   },
   "google fitbit air все цвета": {
    "avail": true,
@@ -406,7 +398,7 @@
    "cur": "$",
    "name": "iPad · iPad Pro11 M5 256 Wi-Fi",
    "post": 349,
-   "price": 1140
+   "price": 1180
   },
   "ipad ipad pro13 m5 256 5g": {
    "avail": true,
@@ -415,14 +407,6 @@
    "name": "iPad · iPad Pro13 M5 256 5G",
    "post": 349,
    "price": 1340
-  },
-  "ipad ipad pro13 m5 256 wi fi": {
-   "avail": true,
-   "cat": "IPad",
-   "cur": "$",
-   "name": "iPad · iPad Pro13 M5 256 Wi-Fi",
-   "post": 349,
-   "price": 1280
   },
   "ipad ipad pro13 m5 512 wi fi": {
    "avail": true,
@@ -462,7 +446,7 @@
    "cur": "$",
    "name": "MacBook · MacBook Air 13.6 inch · M5 16/1TB Все Цвета",
    "post": 350,
-   "price": 1570
+   "price": 1550
   },
   "macbook macbook air 13.6 inch m5 16/512 все цвета": {
    "avail": true,
@@ -470,7 +454,7 @@
    "cur": "$",
    "name": "MacBook · MacBook Air 13.6 inch · M5 16/512 Все Цвета",
    "post": 350,
-   "price": 1280
+   "price": 1250
   },
   "macbook macbook air 15.2 inch m5 16/512 все цвета": {
    "avail": true,
@@ -478,7 +462,7 @@
    "cur": "$",
    "name": "MacBook · MacBook Air 15.2 inch · M5 16/512 Все Цвета",
    "post": 350,
-   "price": 1490
+   "price": 1450
   },
   "macbook macbook neo a18 pro 8/512": {
    "avail": true,
@@ -504,13 +488,13 @@
    "post": 350,
    "price": 1900
   },
-  "macbook macbook pro 14 inch m5 24 / 1tb": {
+  "macbook macbook pro 14 inch m6 16 / 1tb": {
    "avail": true,
    "cat": "MacBook",
    "cur": "$",
-   "name": "MacBook · MacBook Pro 14 inch · M5 24 / 1TB",
+   "name": "MacBook · MacBook Pro 14 inch · M6 16 / 1TB",
    "post": 350,
-   "price": 2200
+   "price": 2100
   },
   "macbook mouse type c black": {
    "avail": true,
@@ -566,7 +550,7 @@
    "cur": "сом",
    "name": "Meta Quest 3 это автономная гарнитура виртуальной и смешанной реальности · Meta Quest 3s / 128gb",
    "post": 329,
-   "price": 32500
+   "price": 33500
   },
   "meta quest 3 это автономная гарнитура виртуальной и смешанной реальности meta quest 3s / 256gb": {
    "avail": true,
@@ -688,11 +672,11 @@
    "post": 332,
    "price": 37100
   },
-  "ps 5 игры диск в наличии ps5 gta 6 eu": {
+  "ps 5 игры диск в наличии ps5 игра gta 6 eu": {
    "avail": true,
    "cat": "Sony PlayStation 5 / 5 Pro",
    "cur": "сом",
-   "name": "PS 5 Игры (Диск) в наличии · PS5 GTA 6 EU",
+   "name": "PS 5 Игры (Диск) в наличии · PS5 Игра GTA 6 EU",
    "post": 340,
    "price": 8400
   },
@@ -734,7 +718,7 @@
    "cur": "сом",
    "name": "Sony PlayStation · PS 5 PRO 2 TB",
    "post": 340,
-   "price": 139900
+   "price": 141900
   },
   "sony playstation ps 5 pulse elite": {
    "avail": true,
@@ -971,7 +955,7 @@
    "cur": "$",
    "name": "Популярная камера · Canon PowerShot G7 X Mark III",
    "post": 317,
-   "price": 1220
+   "price": 1300
   },
   "прайс на продукцию dyson dyson очиститель воздуха hepa big+quiet formaldehyde bp06": {
    "avail": true,
@@ -1270,11 +1254,11 @@
   "AC-YA-YMN3-PR|Яндекс Мини 3 Лиловый": 106,
   "CN-SN-DLSNSE-WH|PS 5 Dual Sense белый": 66,
   "CN-SN-PSIM-1TB|Sony Playstation Slim 1TB": 965,
-  "CN-SN-PSPR-2TB|Sony Playstation Pro 2TB": 1590,
+  "CN-SN-PSPR-2TB|Sony Playstation Pro 2TB": 1612,
   "GLS-META-WFRGEN2-BKGRDNT-50|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 50": 375,
   "GLS-META-WFRGEN2-BKGRDNT-53|Meta RayBan Wayfarer Gen 2 Matte Black Gradient Graphite 53": 375,
   "GLS-META-WFRGEN2-SHNYBKTRNSTN-GR-50|Meta RayBan Wayfarar Gen 2 Shiny Black Transition Graph Green 50": 386,
-  "LT-AP-MBA13M5-16-1TB-GY|MACBOOK AIR 13\" M5 16/1TB SILVER": 1570,
+  "LT-AP-MBA13M5-16-1TB-GY|MACBOOK AIR 13\" M5 16/1TB SILVER": 1550,
   "LT-AP-MBA13M5-16-512-SL|MACBOOK AIR 13\" M5 16/512GB Black": 1250,
   "LT-AP-MBN13M5-8-512-GY|MACBOOK NEO 8/512GB SILVER": 840,
   "LT-AP-MBP14M5-16-1TB-GY|MacBook Pro 14 / M5 / 16 /1TB серый": 1900,
@@ -1369,7 +1353,7 @@
   "TB-AP-IPD-128-GY|iPad 11 128gb WiFi 2025 серый": 465,
   "TB-AP-IPD-128-PK|iPad 11 128gb WiFi 2025 розовый": 465,
   "TB-AP-IPDA-M4-256-WF-GY|iPad air 11 m4 256g WiFi серый": 835,
-  "TB-AP-IPDPR-M5-11-256-WF-BK|IPAD PRO 11\"M5 WIFI 256GB Чёрный": 1140,
+  "TB-AP-IPDPR-M5-11-256-WF-BK|IPAD PRO 11\"M5 WIFI 256GB Чёрный": 1180,
   "TB-AP-IPDPR-M5-13-256-5G-GY|ipad pro 13 m5 256g 5G серый": 1340,
   "WA-AP-WSE2-40-BK|Se 3 40 black": 245,
   "WA-AP-WSE2-40-ST|Se 3 40 starlight": 245,
@@ -1386,8 +1370,8 @@
   "|Beats Studio Pro black": 220,
   "|Beats Studio Pro white": 220,
   "|Dji osmo Pocket 4 Standart": 431,
-  "|Dji osmo Pocket 4p Standart": 551,
-  "|Dji osmo Pocket 4p Vlog Combo": 653,
+  "|Dji osmo Pocket 4p Standart": 562,
+  "|Dji osmo Pocket 4p Vlog Combo": 676,
   "|Dyson Пылесос V16 Piston Animal": 730,
   "|Dyson Пылесос V16 Piston Animal Submarine": 870,
   "|Garmin Fenix 8 51 Amoled sapphire": 950,
@@ -1400,7 +1384,7 @@
   "|Google Fitbit Air черный": 131,
   "|IPAD PRO 11\"M5 256GB Серый 5G": 1280,
   "|IPAD PRO 11\"M5 256GB Чёрный 5G": 1280,
-  "|IPAD PRO 11\"M5 WIFI 256GB Серый": 1140,
+  "|IPAD PRO 11\"M5 WIFI 256GB Серый": 1180,
   "|IPAD PRO 11\"M5 WIFI 512GB Серый": 1280,
   "|IPAD PRO 11\"M5 WIFI 512GB Чёрный": 1280,
   "|MACBOOK NEO 8/256 GB SILVER": 740,
@@ -1700,22 +1684,6 @@
    "post": 437,
    "price": 22000
   },
-  "dji mic mini 2 dual камера+телефон": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "DJI Mic Mini 2 Dual (Камера+Телефон)",
-   "post": 452,
-   "price": 9000
-  },
-  "dji mic mini 2 dual подключение к телефону type c": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "DJI Mic Mini 2 Dual (Подключение к телефону Type-C)",
-   "post": 452,
-   "price": 7500
-  },
   "dji osmo 360 gen 2 adventure combo": {
    "avail": true,
    "cat": "DJI & Insta360",
@@ -1723,62 +1691,6 @@
    "name": "DJI Osmo 360 gen-2 · Adventure Combo",
    "post": 452,
    "price": 47900
-  },
-  "dji osmo nano 128gb": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "DJI Osmo · Nano 128gb",
-   "post": 452,
-   "price": 28900
-  },
-  "dji osmo pocket 3 creator combo": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Dji Osmo Pocket 3 · Creator Combo",
-   "post": 452,
-   "price": 35900
-  },
-  "dji osmo pocket 3 standart": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Dji Osmo Pocket 3 · Standart",
-   "post": 452,
-   "price": 29000
-  },
-  "dji osmo pocket 4 creator combo": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Dji Osmo Pocket 4 · Creator Combo",
-   "post": 452,
-   "price": 45900
-  },
-  "dji osmo pocket 4 standart": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Dji Osmo Pocket 4 · Standart",
-   "post": 452,
-   "price": 37900
-  },
-  "dji osmo pocket 4p standard": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Dji Osmo Pocket 4p · Standard",
-   "post": 452,
-   "price": 48500
-  },
-  "dji osmo pocket 4p vlog combo": {
-   "avail": true,
-   "cat": "DJI & Insta360",
-   "cur": "сом",
-   "name": "Dji Osmo Pocket 4p · Vlog Combo",
-   "post": 452,
-   "price": 57500
   },
   "dyson утюжок corrale coolshine ht02 b ceramic pink": {
    "avail": true,
@@ -2794,6 +2706,78 @@
    "name": "В наличии · Рlаud Nоtе AI Vоicе Rесоrdеr с Chаt GPT · PLAUD NOTE самый передовой в мире диктофон, идеально подходящий для записи встреч, лекций, телефонных звонков и многого другого. Айфон среди диктофонов",
    "post": 384,
    "price": 200
+  },
+  "камера dji osmo nano 128gb": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Камера DJI Osmo · Nano 128gb",
+   "post": 452,
+   "price": 29500
+  },
+  "камера dji pokcet dji osmo pocket 4p standard": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Камера DJI Pokcet · Dji Osmo Pocket 4p · Standard",
+   "post": 452,
+   "price": 49500
+  },
+  "камера dji pokcet dji osmo pocket 4p vlog combo": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Камера DJI Pokcet · Dji Osmo Pocket 4p · Vlog Combo",
+   "post": 452,
+   "price": 59500
+  },
+  "камера dji pokcet dji pocket 3 creator combo": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Камера DJI Pokcet · Dji Pocket 3 · Creator Combo",
+   "post": 452,
+   "price": 35900
+  },
+  "камера dji pokcet dji pocket 3 standart": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Камера DJI Pokcet · Dji Pocket 3 · Standart",
+   "post": 452,
+   "price": 29000
+  },
+  "камера dji pokcet dji pocket 4 creator combo": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Камера DJI Pokcet · Dji Pocket 4 · Creator Combo",
+   "post": 452,
+   "price": 46900
+  },
+  "камера dji pokcet dji pocket 4 standart": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Камера DJI Pokcet · Dji Pocket 4 · Standart",
+   "post": 452,
+   "price": 38500
+  },
+  "микрофонные системы dji dji mic mini 2 dual подключение к телефону type c": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Микрофонные системы DJI · DJI Mic Mini 2 Dual (Подключение к телефону Type-C)",
+   "post": 452,
+   "price": 7500
+  },
+  "микрофонные системы dji dji mic mini 2 dual подключение камера+тел": {
+   "avail": true,
+   "cat": "DJI & Insta360",
+   "cur": "сом",
+   "name": "Микрофонные системы DJI · DJI Mic Mini 2 Dual (Подключение Камера+Тел)",
+   "post": 452,
+   "price": 9000
   },
   "одна физ сим + esim 17 pro 256gb 💙": {
    "avail": true,
