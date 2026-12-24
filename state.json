@@ -814,15 +814,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Pocket 3 · Creator Combo",
    "post": 333,
-   "price": 35900
-  },
-  "камера dji pokcet dji pocket 3 standart": {
-   "avail": true,
-   "cat": "DJI Mic / DJI Osmo Pocket",
-   "cur": "сом",
-   "name": "Камера DJI Pokcet · Dji Pocket 3 · Standart",
-   "post": 333,
-   "price": 29000
+   "price": 35800
   },
   "камера dji pokcet dji pocket 4 creator combo": {
    "avail": true,
@@ -830,7 +822,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Pocket 4 · Creator Combo",
    "post": 333,
-   "price": 46900
+   "price": 45800
   },
   "камера dji pokcet dji pocket 4 standart": {
    "avail": true,
@@ -838,7 +830,7 @@
    "cur": "сом",
    "name": "Камера DJI Pokcet · Dji Pocket 4 · Standart",
    "post": 333,
-   "price": 38500
+   "price": 37800
   },
   "микрофонные системы dji dji mic mini 2 dual подключение к телефону type c": {
    "avail": true,
@@ -964,14 +956,6 @@
    "name": "Прайс на продукцию Dyson · Dyson Очиститель воздуха · hepa big+quiet formaldehyde BP06",
    "post": 337,
    "price": 920
-  },
-  "прайс на продукцию dyson пылесос dyson sv50 pencil vac": {
-   "avail": true,
-   "cat": "Dyson",
-   "cur": "$",
-   "name": "Прайс на продукцию Dyson · Пылесос Dyson · SV50 Pencil Vac",
-   "post": 337,
-   "price": 530
   },
   "прайс на продукцию dyson пылесос dyson v16 piston animal": {
    "avail": true,
@@ -1362,7 +1346,8 @@
   "WA-GR-FOR970|Forerunner 970": 610,
   "WA-GR-GFX8-43-SB|Garmin Fenix 8 43 Amoled sapphire": 950,
   "WA-GR-GFX8-47-OR|Garmin Fenix 8 47 Amoled sapphire": 790,
-  "|AirPods 5 ANC": 136,
+  "|AirPods 5": 136,
+  "|AirPods 5 ANC": 159,
   "|Apple Watch  ULTRA 4 49MM Natural": 765,
   "|Apple Watch 12 42mm Bronze": 370,
   "|Apple Watch 12 42mm Gold": 370,
@@ -1834,7 +1819,7 @@
    "cur": "$",
    "name": "Garmin MARQ (gen-3) · Commander",
    "post": 437,
-   "price": 3700
+   "price": 3250
   },
   "ht03 airstrait утюг+ фен burgundy + кейс+ чехол": {
    "avail": true,
