@@ -1,5 +1,6 @@
 """
 Автообновление нашей цены E в боевой таблице: E = минимальная цена поставщика (Mostovoy / INNOVA) + 20$.
+Исключение — наушники: E = минимальная цена поставщика как есть, без наценки (см. is_headphones).
 
 Когда срабатывает: только если у поставщиков ИЗМЕНИЛАСЬ минимальная цена по нашему товару
 (по сравнению с прошлым запуском). Первый запуск лишь запоминает текущие минимумы.
@@ -15,6 +16,7 @@ import collections
 import html
 import json
 import os
+import re
 from datetime import datetime
 
 import requests
@@ -24,6 +26,27 @@ import sheets
 MARKUP = float(os.getenv("MARKUP_USD", "20"))     # наценка к цене поставщика, $
 MAX_JUMP = 0.30                                   # больше — не меняем, просим проверить
 CH = sheets.CH
+
+# Наушники узнаём по названию из столбца B: линейки, которые продаём, и их будущие модели.
+# Колонки (Marshall Acton, Sony ULT Power Sound, Beats Pill) сюда не входят.
+HEADPHONES_RE = re.compile(
+    r"наушник|headphone|earbuds|airpods|earpods"
+    r"|\bbeats\b(?!\s+pill)"
+    r"|\bsony\s+w[hf]-?\s?(?:ch?)?\d"             # Sony WH-1000XM 6, WH-CH720N, WF-1000XM5, WF-C700N
+    r"|\bmarshall\s+(?:major|minor|monitor|motif|mid)\b"
+    r"|\bpulse\s+(?:elite|explore|3d)\b", re.I)
+# Аксессуар к наушникам — не наушники, на него наценка остаётся
+HEADPHONES_ACCESSORY_RE = re.compile(r"чехол|амбушюр|кабель|переходник|подставк|\bcover\b", re.I)
+RULE = f"E = поставщик + {MARKUP:g}$, наушники без наценки"
+
+
+def is_headphones(name):
+    return bool(HEADPHONES_RE.search(name)) and not HEADPHONES_ACCESSORY_RE.search(name)
+
+
+def price_by_rule(name, supplier_min):
+    """Наша цена E по правилу: поставщик + наценка, а для наушников — цена поставщика как есть."""
+    return round(supplier_min + (0 if is_headphones(name) else MARKUP))
 
 
 def _key(o):
@@ -66,7 +89,7 @@ def plan(prev, tg):
         memory[k] = t["min"]
         if old_min is None or old_min == t["min"]:
             continue                                   # поставщик не менял цену — не трогаем
-        new_e = round(t["min"] + MARKUP)
+        new_e = price_by_rule(t["name"], t["min"])
         info = {**t, "old_min": old_min, "new_e": new_e}
         if not t["sure"]:
             check.append({**info, "why": "сопоставление неоднозначное"})
@@ -127,7 +150,7 @@ def run(state, data, links, send, quiet=False, today=""):
                      f'по правилу было бы {fmt(c["new_e"])}, сейчас E {fmt(c["e"] or 0)} — '
                      f'<i>не менял: {c["why"]}</i>')
     if lines:
-        send(f"💲 <b>Цены в боевой (E = поставщик + {MARKUP:g}$)</b> — {today}\n\n" + "\n".join(lines))
+        send(f"💲 <b>Цены в боевой ({RULE})</b> — {today}\n\n" + "\n".join(lines))
     print(f"Переоценка: {'первый запуск, запомнил минимумы' if first else ''} "
           f"изменено {len(done)}, на проверку {len(check)}, не записано {len(missed)}")
     if not quiet or first:      # базу минимумов можно запомнить и в тихом запуске — она ничего не меняет
@@ -143,7 +166,7 @@ def journal_rows(done, check, now):
     return rows
 
 
-# ─────────── разовое выравнивание: все точные сопоставления → E = мин + 20$ ───────────
+# ─────────── разовое выравнивание: все точные сопоставления → E по правилу ───────────
 def align_all(send, quiet=False):
     """Запуск вручную (кнопка «Align prices» в GitHub Actions): привести E к правилу сразу,
     а не только при изменении у поставщика. Сомнительные и скачки > 30% не трогает."""
@@ -154,7 +177,7 @@ def align_all(send, quiet=False):
     tg = targets(state, data, links)
     updates, skipped = [], 0
     for t in tg.values():
-        new_e = round(t["min"] + MARKUP)
+        new_e = price_by_rule(t["name"], t["min"])
         if not t["sure"]:
             skipped += 1
             continue
@@ -184,7 +207,7 @@ def align_all(send, quiet=False):
     e = html.escape
     up = [u for u in done if (u["e"] or 0) < u["new_e"]]
     down = [u for u in done if u["e"] and u["e"] > u["new_e"]]
-    lines = [f"💲 <b>Выравнивание цен E = поставщик + {MARKUP:g}$</b> — {now}",
+    lines = [f"💲 <b>Выравнивание цен: {RULE}</b> — {now}",
              f"Изменено {len(done)}: ⬆️ {len(up)}, ⬇️ {len(down)}. Ячейки E отмечены оранжевым, "
              f"старые цены — в «Журнале цен».", ""]
     for u in sorted(done, key=lambda u: u["name"]):

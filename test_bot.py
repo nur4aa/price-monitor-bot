@@ -239,3 +239,64 @@ names4 = [i["name"] for i in bot.parse_post(V4)]
 assert names4 == ["18 pro 256gb e sim · Black", "18 pro 1tb burgundy · (e sim)",
                   "Физическая СИМ + е сим · 18 Pro 256GB Black", "Физическая СИМ + е сим · 18 PM 512GB Black"], names4
 print("v4 разделы SIM: OK")
+
+# ── v5: наушники — цена поставщика как есть, остальное — поставщик + 20$ ──
+import repricing  # noqa: E402
+
+HEADPHONES = ["AirPods 4", "AirPods 4 ANC", "AirPods 5", "AirPods 5 ANC", "AirPods Pro 2", "AirPods Pro 3",
+              "AirPods Max 2 оранжевый", "Beats Studio Pro black", "Beats Flex", "Marshall Major V Wireless",
+              "Sony WH-1000XM 4", "Sony WH-1000XM 5", "Sony WH-1000XM 6", "Sony WH-CH720N",
+              "Sony Pulse Elite (PS5, Беспровод, Black) наушники",
+              "AirPods Pro 4", "Sony WH-1000XM7", "Sony WH-CH520", "Sony WF-1000XM5", "Sony WF-C700N"]
+NOT_HEADPHONES = ["Marshall Acton III Wireless Bluetooth Stereo Speaker - Brown", "Sony ULT Power Sound", "Beats Pill",
+                  "Sony Playstation Slim 1TB", "PS 5 Dual Sense белый", "Стиральная машина Hansa WHB10140G",
+                  "Whoop 5.0 life", "iPhone 18 Pro 256 gb черный", "Чехол для AirPods Pro 3", "Sony Bravia 65X80L"]
+assert [n for n in HEADPHONES if not repricing.is_headphones(n)] == []
+assert [n for n in NOT_HEADPHONES if repricing.is_headphones(n)] == []
+
+
+def target(row, name, e, mn, sure=True):
+    return {"row": row, "name": name, "sku": "", "e": e, "min": mn, "who": "INNOVA", "sure": sure}
+
+
+# ежедневный запуск: поставщик изменил цену
+tg = {"a": target(4, "AirPods Pro 3", 205, 210), "i": target(5, "iPhone 18 Pro 256 gb черный", 1390, 1380),
+      "s": target(6, "Sony WH-1000XM 6", 325, 325), "m": target(7, "AirPods Max 2 синий", 483, 470, sure=False)}
+upd, chk, mem = repricing.plan({"a": 205, "i": 1370, "s": 325, "m": 483}, tg)
+assert {u["name"]: u["new_e"] for u in upd} == {"AirPods Pro 3": 210, "iPhone 18 Pro 256 gb черный": 1400}, upd
+assert [(c["name"], c["new_e"]) for c in chk] == [("AirPods Max 2 синий", 470)], chk
+assert mem == {"a": 210, "i": 1380, "s": 325, "m": 470}
+
+# сообщение в группу и «Журнал цен» показывают те же цены
+sent, real_write = [], repricing.write_e
+real_targets = repricing.targets
+repricing.write_e = lambda ups: {u["row"] for u in ups}
+repricing.targets = lambda *a: tg
+try:
+    done, check = repricing.run({"_reprice": {"a": 205, "i": 1370, "s": 325, "m": 483}}, {"ours": []}, {},
+                                sent.append, today="24.12.2026")
+finally:
+    repricing.write_e, repricing.targets = real_write, real_targets
+assert "наушники без наценки" in sent[0] and "AirPods Pro 3: E 205$ → <b>210$</b>" in sent[0], sent
+assert "по правилу было бы 470$" in sent[0], sent
+assert [(r[1], r[4], r[6]) for r in repricing.journal_rows(done, check, "")] == [
+    ("AirPods Pro 3", 210, 210), ("iPhone 18 Pro 256 gb черный", 1400, 1380), ("AirPods Max 2 синий", 470, 470)]
+
+
+# кнопка «Align prices» в режиме «только показать»
+import contextlib  # noqa: E402
+import io  # noqa: E402
+
+real = repricing.sheets.load, repricing.sheets.link_items, repricing.targets
+repricing.sheets.load, repricing.sheets.link_items = lambda: {}, lambda *a: {}
+repricing.targets = lambda *a: {"a": target(4, "AirPods 4", 134, 114), "b": target(5, "AirPods 5", 136, 136),
+                                "i": target(6, "iPhone Air 256 gb белый", 900, 900)}
+out = io.StringIO()
+try:
+    with contextlib.redirect_stdout(out):
+        repricing.align_all(lambda t: (_ for _ in ()).throw(AssertionError("отправил в группу")), quiet=True)
+finally:
+    repricing.sheets.load, repricing.sheets.link_items, repricing.targets = real
+assert "AirPods 4: 134 → 114\n" in out.getvalue() and "AirPods 5:" not in out.getvalue(), out.getvalue()
+assert "iPhone Air 256 gb белый: 900 → 920\n" in out.getvalue(), out.getvalue()
+print("v5 наушники без наценки: OK")

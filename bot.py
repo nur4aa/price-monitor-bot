@@ -42,7 +42,7 @@ MAX_PAGES = int(os.getenv("MAX_PAGES", "6"))          # 1 страница ≈ 2
 SEND_NO_CHANGES = os.getenv("SEND_NO_CHANGES", "true").lower() == "true"
 DRY_RUN = os.getenv("DRY_RUN", "").lower() == "true"  # печатать вместо отправки
 QUIET = os.getenv("QUIET", "").lower() == "true"      # тестовый запуск: ничего не слать в группу
-REPRICE = os.getenv("REPRICE", "true").lower() == "true"  # E = поставщик + 20$ при изменении цены
+REPRICE = os.getenv("REPRICE", "true").lower() == "true"  # менять E по правилу при изменении цены
 BISHKEK = timezone(timedelta(hours=6))
 
 # ─────────────────────────── 1. загрузка ───────────────────────────
