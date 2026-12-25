@@ -1232,6 +1232,7 @@
   "AC-DY-DAWP-HS09-CNDA2X-CP|Dyson Airwrap Стайлер HS09 BT Coanda 2X Ceramic Pink": 500,
   "AC-DY-DAWP-HS09-CNDA2X-JP|Dyson Airwrap Стайлер HS09 BT Coanda 2X Jasper Blum": 500,
   "AC-DY-VCV15-ABSSBMRNE|Dyson Пылесос V15 Absolute Submarine": 600,
+  "AC-SNY-WH1000-XM6|Sony WH-1000XM 6": 325,
   "AC-YA-YMDI-GR|Яндекс станция Макс изумрудный": 362,
   "AC-YA-YMDI-OR|Яндекс Миди Оранжевый": 165,
   "AC-YA-YMN3-GY|Яндекс Мини 3 Серый": 106,
@@ -1304,13 +1305,13 @@
   "PH-AP-IP18PM-1TB-RD|iPhone 18 Pro Max 1 ТБ бургунди": 2230,
   "PH-AP-IP18PM-1TB-WH-ES|iPhone 18 Pro Max 1 ТБ серебристый eSim": 2070,
   "PH-AP-IP18PM-1TB-WH|iPhone 18 Pro Max 1 ТБ серебристый": 2230,
-  "PH-AP-IP18PM-256-BK-ES|iPhone 18 Pro Max 256 gb черный eSim": 1375,
+  "PH-AP-IP18PM-256-BK-ES|iPhone 18 Pro Max 256 gb черный eSim": 1380,
   "PH-AP-IP18PM-256-BK|iPhone 18 Pro Max 256 gb черный": 1475,
   "PH-AP-IP18PM-256-BL-ES|iPhone 18 Pro Max 256 gb голубой eSim": 1390,
   "PH-AP-IP18PM-256-BL|iPhone 18 Pro Max 256 gb голубой": 1475,
-  "PH-AP-IP18PM-256-RD-ES|iPhone 18 Pro Max 256 gb бургунди eSim": 1390,
-  "PH-AP-IP18PM-256-RD|iPhone 18 Pro Max 256 gb бургунди": 1475,
-  "PH-AP-IP18PM-256-WH-ES|iPhone 18 Pro Max 256 gb серебристый eSim": 1375,
+  "PH-AP-IP18PM-256-RD-ES|iPhone 18 Pro Max 256 gb бургунди eSim": 1385,
+  "PH-AP-IP18PM-256-RD|iPhone 18 Pro Max 256 gb бургунди": 1480,
+  "PH-AP-IP18PM-256-WH-ES|iPhone 18 Pro Max 256 gb серебристый eSim": 1380,
   "PH-AP-IP18PM-256-WH|iPhone 18 Pro Max 256 gb серебристый": 1480,
   "PH-AP-IP18PM-2TB-BK-ES|iPhone 18 Pro Max 2 ТБ черный eSim": 2650,
   "PH-AP-IP18PM-2TB-BK|iPhone 18 Pro Max 2 ТБ черный": 2990,
@@ -1507,7 +1508,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Black",
    "post": 447,
-   "price": 1375
+   "price": 1380
   },
   "18 pro max 256gb e sim burgundy": {
    "avail": true,
@@ -1515,7 +1516,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Burgundy",
    "post": 447,
-   "price": 1390
+   "price": 1385
   },
   "18 pro max 256gb e sim glacier": {
    "avail": true,
@@ -1531,7 +1532,7 @@
    "cur": "$",
    "name": "18 Pro max 256gb e-sim · Silver",
    "post": 447,
-   "price": 1375
+   "price": 1380
   },
   "18 pro max 512gb e sim black": {
    "avail": true,
@@ -2994,7 +2995,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 PM 256GB Burgundy",
    "post": 447,
-   "price": 1475
+   "price": 1480
   },
   "физическая сим + е сим 18 pm 256gb glacier": {
    "avail": true,
@@ -3074,7 +3075,7 @@
    "cur": "$",
    "name": "Физическая СИМ + е сим · 18 Pro 256GB Burgundy",
    "post": 447,
-   "price": 1370
+   "price": 1380
   },
   "физическая сим + е сим 18 pro 256gb glacier": {
    "avail": true,
@@ -3210,7 +3211,7 @@
    "cur": "сом",
    "name": "Яндекс Миди · Черный",
    "post": 433,
-   "price": 14500
+   "price": 14900
   },
   "яндекс мини 3 бирюзовый": {
    "avail": true,
